@@ -1,7 +1,7 @@
 Tagesbrief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Kurzzeit. What matters in the next hours.
-Updated: 2026-12-09T23:15:04.187Z
+Updated: 2026-12-09T23:30:06.926Z
 
 Topic
 Next hours only. Bitcoin posts cluster on quantum risk, a reported developer response, and a reported old coin move. Tesla stays a separate item.
