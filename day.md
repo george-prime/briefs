@@ -1,7 +1,7 @@
 Tagesbrief
 Window start: 2026-12-09 Europe/Zurich
 Horizon: Kurzzeit. What matters in the next hours.
-Updated: 2026-12-09T20:45:07.044Z
+Updated: 2026-12-09T21:00:06.453Z
 
 Topic
 Next hours only. Bitcoin posts cluster on quantum risk, a reported developer response, and a reported old coin move. Tesla stays a separate item.
@@ -27,39 +27,39 @@ Bitcoin viral originals since 2026-12-09, views at least 8000:
 AI will take your job long before it takes your Bitcoin.
 https://x.com/saylor/status/2130676081732788502
 
-@adam3us 2026-12-09 09:29 views=129750
+@adam3us 2026-12-09 09:29 views=130514
 bitcoin was early, pre-emptive on quantum, with an intense 18mo R&D drive. SHRINCS has been live on BTC layer2 for 9m already. bitcoin is ahead, which is how despite being the highest value, most conservative bitcoin lea
 https://x.com/adam3us/status/2130595727034179690
 
-@BitcoinMagazine 2026-12-09 13:06 views=114105
+@BitcoinMagazine 2026-12-09 13:06 views=114967
 JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀
 https://x.com/BitcoinMagazine/status/2130650193112477887
 
-@DocumentingBTC 2026-12-09 12:50 views=102063
+@DocumentingBTC 2026-12-09 12:50 views=102947
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Google researches discover it would take 13 quantum computers, that do not exist yet, connected together to break a single Bitcoin key.
 https://x.com/DocumentingBTC/status/2130646233857638692
 
-@adam3us 2026-12-09 13:15 views=65350
+@adam3us 2026-12-09 13:15 views=66016
 for investors interested in bitcoin security, follow the industry association providing guidance and information on bitcoin security, post-quantum, AI from an institutional outlook. follow @BTCconsortium launch members w
 https://x.com/adam3us/status/2130652434112381070
 
-@BitcoinMagazine 2026-12-09 12:13 views=52186
+@BitcoinMagazine 2026-12-09 12:13 views=52470
 JUST IN: Bitcoin developers release a revised quantum upgrade plan, to keep the original secp256k1 curve in hybrid signatures for "additive security" 👀
 https://x.com/BitcoinMagazine/status/2130636965905412555
 
-@BitcoinMagazine 2026-12-09 15:35 views=46110
+@BitcoinMagazine 2026-12-09 15:35 views=47061
 JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.  "Transfers appear consistent with moving coins into newer wallets amid quantum securi
 https://x.com/BitcoinMagazine/status/2130687726211252236
 
-@Strategy 2026-12-09 16:12 views=43745
+@Strategy 2026-12-09 16:12 views=44341
 In an age of abundance, the hardest asset prevails. $BTC
 https://x.com/Strategy/status/2130697039063437705
 
-@BitcoinMagazine 2026-12-09 16:38 views=41655
+@BitcoinMagazine 2026-12-09 16:38 views=43236
 JUST IN: 🇺🇸 U.S. Spot Bitcoin ETFs recorded $632 million in net inflows over the past two trading sessions, as BTC jumps back above $50,000. 👀  Bullish! 🚀
 https://x.com/BitcoinMagazine/status/2130703588384977346
 
-@BitcoinMagazine 2026-12-09 14:27 views=41421
+@BitcoinMagazine 2026-12-09 14:27 views=41908
 JUST IN: 🇺🇸 U.S. Spot Bitcoin ETFs took in $418.2 million in net inflows yesterday 🚀
 https://x.com/BitcoinMagazine/status/2130670799656772093
 
@@ -67,19 +67,19 @@ https://x.com/BitcoinMagazine/status/2130670799656772093
 Additive security with time-tested secp256k1 makes sense.
 https://x.com/darosior/status/2130508590343725497
 
-@TheBlueMatt 2026-12-09 14:37 views=37499
+@TheBlueMatt 2026-12-09 14:37 views=38229
 Regarding the desires for a “choose your own adventure” approach to Bitcoin cryptography migration:  We want people to migrate to safety. We can’t just look at the “let me make my own decisions” response but also have to
 https://x.com/TheBlueMatt/status/2130673100710924623
 
-@TheBlueMatt 2026-12-09 11:11 views=35126
+@TheBlueMatt 2026-12-09 11:11 views=35532
 I appreciate all the bitcoiners who’ve been reaching out to ask how they can help with our proposal.  While we don’t know the details, I think it would be a *massive* unnecessary risk to ignore statements claiming to, an
 https://x.com/TheBlueMatt/status/2130621271125926290
 
-@CaitlinLong_ 2026-12-09 16:45 views=30287
+@CaitlinLong_ 2026-12-09 16:45 views=31185
 holy cow!
 https://x.com/CaitlinLong_/status/2130705406683140559
 
-@DocumentingBTC 2026-12-09 11:44 views=29742
+@DocumentingBTC 2026-12-09 11:44 views=30015
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: 5,000 new quantum secure Bitcoin transactions have been sent on the blockchain.
 https://x.com/DocumentingBTC/status/2130629722115899903
 
@@ -91,23 +91,23 @@ https://x.com/DocumentingBTC/status/2130485129336225936
 They are going to print so much damn money.  This is a bitcoin commercial and most people just don’t realize it yet.
 https://x.com/APompliano/status/2130502787469553722
 
-@APompliano 2026-12-09 15:16 views=24001
-I sat down with @polinapompliano and talked through the quantum and AI cyber fears behind bitcoin's sell-off, ETF outflows, the Fed's expected rate hike under Kevin Warsh, and Elon Musk's push to merge SpaceX and Tesla. 
-https://x.com/APompliano/status/2130682931295215897
-
-@Strategy 2026-12-09 18:17 views=23869
+@Strategy 2026-12-09 18:17 views=24978
 Our Reserve is nearly 7x our convertible debt. Our nearest put, $1.0B in September 2027, is covered over 40x. $MSTR
 https://x.com/Strategy/status/2130728468769890726
 
-@pete_rizzo_ 2026-12-09 17:50 views=19236
+@APompliano 2026-12-09 15:16 views=24325
+I sat down with @polinapompliano and talked through the quantum and AI cyber fears behind bitcoin's sell-off, ETF outflows, the Fed's expected rate hike under Kevin Warsh, and Elon Musk's push to merge SpaceX and Tesla. 
+https://x.com/APompliano/status/2130682931295215897
+
+@pete_rizzo_ 2026-12-09 17:50 views=19783
 BREAKING: 🇸🇪 SWEDEN’S NATIONAL CYBER SECURITY AGENCY AND ARMED FORCES JUST CO-AUTHORED A PAPER ON #BITCOIN QUANTUM  THEY REVEALED A SINGLE QUANTUM COMPUTER IS STILL TOO SLOW TO BREAK BTC  THE SWEDISH MILITARY IS OFFICIAL
 https://x.com/pete_rizzo_/status/2130721869141553161
 
-@DocumentingBTC 2026-12-09 14:55 views=17931
+@DocumentingBTC 2026-12-09 14:55 views=18145
 You NEED to understand how Bitcoin updates
 https://x.com/DocumentingBTC/status/2130677816865817029
 
-@phongle 2026-12-09 14:15 views=17243
+@phongle 2026-12-09 14:15 views=17351
 Hyperscalers, AI labs, and quantum startups have every incentive to amplify the AI and quantum hype cycles. Hype attracts attention, drives valuations, and draws capital.  But theoretical possibilities are not technologi
 https://x.com/phongle/status/2130667720513647052
 
@@ -115,7 +115,7 @@ https://x.com/phongle/status/2130667720513647052
 JUST IN: 🇪🇺  ECB PRESIDENT CHRISTINE LAGARDE JUST SAID THE EU’S CBDC WILL CAP EACH PERSON AT AROUND 3,000 EUROS - REUTERS  “THE AMOUNT OF DIGITAL EURO THAT IS HELD BY ANY ACCOUNT OR ANY PERSON WILL BE CAPPED”  THE ECB WI
 https://x.com/pete_rizzo_/status/2130671232097939804
 
-@pete_rizzo_ 2026-12-09 15:59 views=10988
+@pete_rizzo_ 2026-12-09 15:59 views=11178
 BREAKING: 🇺🇸 THE CFTC JUST ANNOUNCED IT WILL PROTECT #BITCOIN AND CRYPTO DEVELOPERS FROM BEING REGULATED LIKE BROKERS  "WE DON'T INTEND TO GO AFTER SOFTWARE DEVELOPERS"  THIS IS EXACTLY WHAT THE INDUSTRY NEEDS RIGHT NOW 
 https://x.com/pete_rizzo_/status/2130693903867158826
 
@@ -123,7 +123,7 @@ https://x.com/pete_rizzo_/status/2130693903867158826
 JUST IN: THE 10 #BITCOIN DEVELOPERS BEHIND THE NEW QUANTUM UPGRADE DESIGN JUST UPDATED IT TO KEEP SATOSHI'S ORIGINAL SECP256K1 CRYPTOGRAPHY  THE NEW QUANTUM-SAFE SIGNATURES WOULD BE ADDED ON TOP OF IT  HOLDERS CAN CHOOSE
 https://x.com/pete_rizzo_/status/2130576416395706580
 
-@blocktrainer 2026-12-09 12:42 views=9545
+@blocktrainer 2026-12-09 12:42 views=9646
 Das Unternehmen @GameStop hat die Bitcoin-Position komplett aufgelöst. 📉  Dabei wurde ein Verlust von 150 Mio. $ verbucht, doch der Verkauf ereignete sich vor dem Crash. 👀  Immer mehr Aktiengesellschaften stoßen ihre Bes
 https://x.com/blocktrainer/status/2130644264325435596
 
@@ -139,63 +139,63 @@ https://x.com/pete_rizzo_/status/2130467477402308611
 LEGENDARY #BITCOIN CRYPTOGRAPHER ANDREW POELSTRA JUST ANNOUNCED HE IS WORKING FULL TIME TO PROTECT BTC FROM QUANTUM  HE CO-AUTHORED A DETAILED DESIGN TO MAKE EVERY COIN QUANTUM-SAFE  THE PLAN USES HASH-BASED SHRINCS SIGN
 https://x.com/pete_rizzo_/status/2130501439390933097
 
-@stephanlivera 2026-12-09 04:23 views=8216
+@stephanlivera 2026-12-09 04:23 views=8235
 They've updated structure on the Bitcoin PQ upgrade proposal, now people would have the choice of ECC leaves with P-521 AND secp256k1 for additive security. Obviously the expectation remains that you must also have PQC l
 https://x.com/stephanlivera/status/2130518798256271760
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-09 18:33Z views=140785
+@SawyerMerritt 2026-12-09 18:33Z views=152452
 Rivian has just officially unveiled its point to point self-driving system. • No geofence • Handles city streets, back roads, acceleration, steering, traffic lights, and intersections while navigating to a destination. • Latest driving model has 4x more parameters and is https://t.co/H472EMSX2w
 https://x.com/SawyerMerritt/status/2130732677833568446
 
-@SawyerMerritt 2026-12-09 15:13Z views=140123
+@SawyerMerritt 2026-12-09 15:13Z views=141995
 Rivian has unveiled the D2, a modified version of its R2 SUV for driverless robotaxi rides on Uber’s platform. Specs & features: • LiDAR integrated above the windshield • Full-color RGB front & rear light bars • Motorized, automatically closing doors • Doors can also be https://t.co/oQti1OAnZx
 https://x.com/SawyerMerritt/status/2130682340275900868
 
-@SawyerMerritt 2026-12-09 04:39Z views=137228
+@SawyerMerritt 2026-12-09 04:39Z views=138228
 Today, Tesla FSD V15 pulled up to my closed garage door, waited for me to open it, and then parked perfectly on the left side of my two-car garage, all on its own. It knew that I prefer to park in the garage. My Model Y could never do this on V14.
 https://x.com/SawyerMerritt/status/2130522789908214145
 
-@SawyerMerritt 2026-12-09 18:19Z views=115087
+@SawyerMerritt 2026-12-09 18:19Z views=123031
 Rivian and Uber’s CEOs just showed off the new Rivian D2 robotaxi, developed in partnership with Uber. It’s a modified version of the R2 SUV for driverless robotaxi rides on Uber’s platform: • The interior has multiple cameras that make sure you don’t leave anything behind. • https://t.co/vz9N4gI2oh
 https://x.com/SawyerMerritt/status/2130729131742806289
 
-@SawyerMerritt 2026-12-09 18:55Z views=85623
+@SawyerMerritt 2026-12-09 18:55Z views=96743
 Rivian has just announced that they are partnering with @AnthropicAI to bring Claude directly into Rivian vehicles. You’ll be able to access your email, calendar, Slack, manage tasks, and more, through Claude in the car using your voice. https://t.co/krnXHo95HF
 https://x.com/SawyerMerritt/status/2130738132643430579
 
-@SawyerMerritt 2026-12-09 17:23Z views=79752
+@SawyerMerritt 2026-12-09 17:23Z views=82763
 Morgan Stanley’s Adam Jonas in new note on @SpaceX and @Tesla merger discussions ending: “The termination of a merger is an exercise of price discovery and control. We may need to see as much as a $1T market cap gap (SPCX minus TSLA) re-establish before potentially revisiting https://t.co/GR0DJYkz5S
 https://x.com/SawyerMerritt/status/2130714850883936505
 
-@SawyerMerritt 2026-12-09 18:46Z views=32223
+@SawyerMerritt 2026-12-09 18:46Z views=33768
 Rivian will now let you customize your driver's display even more by moving things from the main display to the driver display. https://t.co/YvcjSt5SPC
 https://x.com/SawyerMerritt/status/2130735760269554015
 
-@SawyerMerritt 2026-12-09 16:57Z views=30962
+@SawyerMerritt 2026-12-09 16:57Z views=31446
 Great Neuralink documentary. On the surgical robot inserting the threads into the brain: “Think a tower crane trying to put a pencil in a pencil sharpener, is about the size and scale we’re working with here.”
 https://x.com/SawyerMerritt/status/2130708427630633294
 
-@TeslaNerdDE 2026-12-09 12:28Z views=17150
+@TeslaNerdDE 2026-12-09 12:28Z views=17533
 🚨 BREAKING 🇭🇷 Jetzt ist es offiziell bestätigt, die Abstimmung über TAD ist für den 15. Dezember angesetzt 🔥 Das hat die kroatische Behörde DZM direkt auf Anfrage geschrieben, und mitgeliefert wurden sogar Teslas kompletter Antrag und das Anerkennungsschreiben 📩 Besonders https://t.co/jfeMfP59PH
 https://x.com/TeslaNerdDE/status/2130640824647942392
 
-@Teslarati 2026-12-09 11:33Z views=15713
+@Teslarati 2026-12-09 11:33Z views=15895
 Now that so many of you have v15, I’m really excited to hear what your thoughts are… What do you think about: -Reality View, -General Performance, and -Better or Worse than v14?
 https://x.com/Teslarati/status/2130626871884968429
 
-@Teslarati 2026-12-09 01:04Z views=15212
+@Teslarati 2026-12-09 01:04Z views=15241
 A lot of replies from those who are receiving v15 today about slow downloading times It took v15 much longer than normal to download on my car a few weeks back, and some others also said the same. Be patient! Enjoy!! https://t.co/60RveZuHu9
 https://x.com/Teslarati/status/2130468699148865777
 
-@alex_avoigt 2026-12-09 11:18Z views=9050
+@alex_avoigt 2026-12-09 11:18Z views=9127
 6 very compelling reasons why all Tesla shareholders should be glad that the acquisition by SpaceX did not go through. I am! 😊
 https://x.com/alex_avoigt/status/2130623060411863370
 
-@Teslarati 2026-12-09 12:35Z views=8855
+@Teslarati 2026-12-09 12:35Z views=8936
 SpaceX CFO Bret Johnsen says AT&T, Verizon and T-Mobile are "pretty freaked out" by Starlink Mobile and are "creating, in essence, a cartel to try and stop us." "That's not at all stopping us," he said at the Wells Fargo TMT Summit, outlining a hybrid satellite/ground network. https://t.co/Rxzk1OLlZc
 https://x.com/Teslarati/status/2130642418177343770
 
-@TeslaNerdDE 2026-12-09 11:55Z views=8683
+@TeslaNerdDE 2026-12-09 11:55Z views=8856
 🚨 Spanien 🇪🇸 bremst TAD nicht aus, das Ministerium klingt sogar überraschend offen 🔥 Das spanische Industrieministerium hat auf eine Anfrage zu Tesla TAD geantwortet. Man sitzt im TCMV mit am Tisch und steht in direktem Kontakt mit der DGT, um die Einführung solcher Systeme zu https://t.co/eeKP44nwyL
 https://x.com/TeslaNerdDE/status/2130632413780845042
