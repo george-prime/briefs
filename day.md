@@ -27,3 +27,20 @@ None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
 None.
+
+Viral hooks detected:
+
+1. Leser-Umfrage A/B/C
+Beispiel: https://x.com/FinanzRodeo/status/2130289489494872222
+Text: Wie sieht’s bei euch aus. A: Bitcoin einzeln kaufen. B: Bitcoin Sparplan. C: Garkein Bitcoin.
+Wie es funktioniert: Frage an den Leser, dann drei Zeilen. Eine Option ist die Ablehnung. 7 Zeilen, keine Liste mit Punkten, keine Medien, kein Link. Der Leser sortiert sich selbst ein.
+
+2. Ein-Satz-Verneinung
+Beispiel: https://x.com/CiclonBTC/status/2130493050665193957
+Text: No le creo nada a Kiyosaki, lo único que vendió fue miedo, no bitcoin.
+Wie es funktioniert: Ein berühmter Name wird abgelehnt, das echte Thema steht am Ende. Eine Zeile, keine Liste, keine Medien.
+
+3. Antwort unter größerem Account
+Beispiel: https://x.com/Loop_XXI/status/2130136964825305147
+Text: Yup 401k is a product financial institutions sell to employers. Leerzeile. If something exists that is denominated in fiat it was not made to help you.
+Wie es funktioniert: Die hohen Views kamen fast immer von der Antwort unter einem größeren Account, nicht vom Format. Eine Zeile reicht, wenn der Parent schon läuft. Drei Zeilen tragen eine eigene These.
