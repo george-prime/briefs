@@ -36,6 +36,6 @@ Text: Wie sieht’s bei euch aus A: Bitcoin einzeln kaufen B: Bitcoin Sparplan C
 Wie es funktioniert: Der Leser muss sich einsortieren. Die abgelehnte dritte Option macht Antworten leicht. 7 Zeilen, keine Medien, kein Link.
 
 2. one_line_negation
-Beispiel: https://x.com/CiclonBTC/status/2130493050665193957
+Beispiel: https://x.com/CiclonBTC/status/2130027319787983246
 Text: No le creo nada a Kiyosaki, lo único que vendió fue miedo, no bitcoin.
 Wie es funktioniert: Ein berühmter Name wird abgelehnt, das echte Thema steht am Ende des Satzes. Eine Zeile, keine Liste, keine Medien.
