@@ -39,8 +39,3 @@ Wie es funktioniert: Frage an den Leser, dann drei Zeilen. Eine Option ist die A
 Beispiel: https://x.com/CiclonBTC/status/2130493050665193957
 Text: No le creo nada a Kiyosaki, lo único que vendió fue miedo, no bitcoin.
 Wie es funktioniert: Ein berühmter Name wird abgelehnt, das echte Thema steht am Ende. Eine Zeile, keine Liste, keine Medien.
-
-3. Antwort unter größerem Account
-Beispiel: https://x.com/Loop_XXI/status/2130136964825305147
-Text: Yup 401k is a product financial institutions sell to employers. Leerzeile. If something exists that is denominated in fiat it was not made to help you.
-Wie es funktioniert: Die hohen Views kamen fast immer von der Antwort unter einem größeren Account, nicht vom Format. Eine Zeile reicht, wenn der Parent schon läuft. Drei Zeilen tragen eine eigene These.
