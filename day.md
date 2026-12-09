@@ -30,12 +30,12 @@ None.
 
 Viral hooks detected:
 
-1. Leser-Umfrage A/B/C
+1. reader_poll_abc
 Beispiel: https://x.com/FinanzRodeo/status/2130289489494872222
-Text: Wie sieht’s bei euch aus. A: Bitcoin einzeln kaufen. B: Bitcoin Sparplan. C: Garkein Bitcoin.
-Wie es funktioniert: Frage an den Leser, dann drei Zeilen. Eine Option ist die Ablehnung. 7 Zeilen, keine Liste mit Punkten, keine Medien, kein Link. Der Leser sortiert sich selbst ein.
+Text: Wie sieht’s bei euch aus A: Bitcoin einzeln kaufen B: Bitcoin Sparplan C: ❌ Garkein bitcoin
+Wie es funktioniert: Der Leser muss sich einsortieren. Die abgelehnte dritte Option macht Antworten leicht. 7 Zeilen, keine Medien, kein Link.
 
-2. Ein-Satz-Verneinung
+2. one_line_negation
 Beispiel: https://x.com/CiclonBTC/status/2130493050665193957
 Text: No le creo nada a Kiyosaki, lo único que vendió fue miedo, no bitcoin.
-Wie es funktioniert: Ein berühmter Name wird abgelehnt, das echte Thema steht am Ende. Eine Zeile, keine Liste, keine Medien.
+Wie es funktioniert: Ein berühmter Name wird abgelehnt, das echte Thema steht am Ende des Satzes. Eine Zeile, keine Liste, keine Medien.
