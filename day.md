@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-11 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-10T23:30:06.426Z
+Updated: 2026-12-10T23:45:06.999Z
 
 Analysis
 Topic
@@ -27,10 +27,10 @@ Bitcoin viral originals since 2026-12-11, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-10 23:24Z views=31807
+@Tesla 2026-12-10 23:24Z views=64827
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@SawyerMerritt 2026-12-10 23:19Z views=8682
+@SawyerMerritt 2026-12-10 23:19Z views=15032
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
