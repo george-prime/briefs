@@ -1,7 +1,7 @@
 Tagesbrief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Kurzzeit. What matters in the next hours.
-Updated: 2026-12-10T01:15:07.077Z
+Updated: 2026-12-10T01:30:16.903Z
 
 Topic
 Next hours only. Bitcoin posts cluster on quantum risk, a reported developer response, and a reported old coin move. Tesla stays a separate item.
@@ -26,11 +26,11 @@ Bitcoin viral originals since 2026-12-10, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-09 23:44Z views=118558
+@Tesla 2026-12-09 23:44Z views=125432
 🧘‍♀️
 https://x.com/Tesla/status/2130810759110369508
 
-@SawyerMerritt 2026-12-10 00:01Z views=26916
+@SawyerMerritt 2026-12-10 00:01Z views=29902
 Cybercab rides officially go live in Miami tomorrow for the public! No steering wheel, no pedals, fully autonomous. Anybody can request a ride within the service area. https://t.co/wI3CYD8Umu
 https://x.com/SawyerMerritt/status/2130815004324556930
 
