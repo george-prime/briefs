@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-10T10:30:04.693Z
+Updated: 2026-12-10T10:45:02.574Z
 
 Analysis
 Topic
@@ -37,6 +37,4 @@ https://x.com/pete_rizzo_/status/2130829852517286031
 https://x.com/DocumentingBTC/status/2130869433791058360
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@DriveTeslaca 2026-12-10 00:55Z views=9598
-FSD v15 now on Model 3 too! https://t.co/pBN2HTXMs6
-https://x.com/DriveTeslaca/status/2130828664820654306
+None.
