@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-10T14:15:03.646Z
+Updated: 2026-12-10T14:30:05.561Z
 
 Analysis
 Topic
@@ -48,7 +48,7 @@ Own buy prices, then the question: https://x.com/DarikFritzsche/status/213036588
 
 Viral posts:
 Bitcoin viral originals since 2026-12-10, views at least 8000:
-@BitcoinMagazine 2026-12-10 12:04 views=36655
+@BitcoinMagazine 2026-12-10 12:04 views=37874
 JUST IN: 🇯🇵 Japanese public company Remixpoint says they will redirect surplus cash to buy up to ¥500 million of additional Bitcoin  Asia is buying the dip 👏
 https://x.com/BitcoinMagazine/status/2130996984265990217
 
@@ -56,19 +56,19 @@ https://x.com/BitcoinMagazine/status/2130996984265990217
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin mined in May of 2009 just moved on the blockchain for the first time. These are among the oldest coins ever moved in history.
 https://x.com/DocumentingBTC/status/2130870360430248135
 
-@BitcoinMagazine 2026-12-10 13:50 views=21091
+@BitcoinMagazine 2026-12-10 13:50 views=24943
 JUST IN: Coinbase announces they're aiming to make all their stored Bitcoin quantum-resistant by January 19 👀  “Coinbase has been preparing for this for years. Now it’s about accelerating our efforts.” 👏
 https://x.com/BitcoinMagazine/status/2131023795846832558
+
+@callebtc 2026-12-10 09:10 views=17065
+bitcoin-stealing worm is propagating through primal web app  https://njump.to/nevent1qqsr2x75qntx9qj7rz09fytsk4nya34vnpfh9ga92lcukk99vaj0vnqpzamhxue69uhhyetvv9ujuurjd9kkzmpwdejhgtczyzamthdqu92k09ulq4p5q77uyqeadu9mkv8hy5f
+https://x.com/callebtc/status/2130953355539136547
 
 @pete_rizzo_ 2026-12-10 01:00 views=16833
 BREAKING: 🇺🇸 GIANT EXCHANGE COINBASE JUST ANNOUNCED YOU CAN NOW EARN UP TO 4% BACK IN #BITCOIN WITH THEIR CREDIT CARD  YOU CAN NOW STACK BTC ON EVERY PURCHASE  THE WORLD’S LARGEST EXCHANGE IS MAKING IT EASIER TO HODL  TH
 https://x.com/pete_rizzo_/status/2130829852517286031
 
-@callebtc 2026-12-10 09:10 views=15769
-bitcoin-stealing worm is propagating through primal web app  https://njump.to/nevent1qqsr2x75qntx9qj7rz09fytsk4nya34vnpfh9ga92lcukk99vaj0vnqpzamhxue69uhhyetvv9ujuurjd9kkzmpwdejhgtczyzamthdqu92k09ulq4p5q77uyqeadu9mkv8hy5f
-https://x.com/callebtc/status/2130953355539136547
-
-@DocumentingBTC 2026-12-10 12:19 views=14178
+@DocumentingBTC 2026-12-10 12:19 views=14921
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: The first quantum resistant Bitcoin transaction sent on the Lightning Network
 https://x.com/DocumentingBTC/status/2131000796820935134
 
@@ -76,5 +76,11 @@ https://x.com/DocumentingBTC/status/2131000796820935134
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Senator Cynthia Lummis introduced the HOLD Act to protect Bitcoin ETF investors, such as BlackRock clients, if the network splits. The bill requires single-asset spot ETP issuers to disclose fork policies and h
 https://x.com/DocumentingBTC/status/2130869433791058360
 
+@pete_rizzo_ 2026-12-10 13:17 views=8513
+BREAKING: 🇺🇸 $28 BILLION EXCHANGE GIANT COINBASE JUST ANNOUNCED 100% OF THE #BITCOIN THEY HOLD WILL BE QUANTUM RESISTANT BY NEXT MONTH  "THERE IS NO IMMEDIATE RISK, BUT THE TIME TO UPDATE IS NOW"  AMERICA'S LARGEST EXCHA
+https://x.com/pete_rizzo_/status/2131015353450762419
+
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@DriveTeslaca 2026-12-10 00:55Z views=11054
+FSD v15 now on Model 3 too! https://t.co/pBN2HTXMs6
+https://x.com/DriveTeslaca/status/2130828664820654306
