@@ -1,8 +1,9 @@
-Monatsbrief
+Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Langzeit. What this month is about.
+Horizon: Long term. What this month is about.
 Updated: 2026-12-10T10:15:16.033Z
 
+Analysis
 
 
 Viral posts:

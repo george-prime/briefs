@@ -1,10 +1,11 @@
-Tagesbrief
+Day Brief
 Window start: 2026-12-10 Europe/Zurich
-Horizon: Kurzzeit. What matters in the next hours.
+Horizon: Short term. What matters in the next hours.
 Updated: 2026-12-10T10:15:05.858Z
 
+Analysis
 Topic
-Kurzzeit: next hours only. Supplied posts only. Claims reported, not verified.
+Short term: next hours only. Supplied posts only. Claims reported, not verified.
 
 Bitcoin
 DocumentingBTC reports coins mined in May 2009 moved for the first time, among the oldest ever moved. The same account reports Sen. Cynthia Lummis introduced the HOLD Act, requiring single-asset spot ETP issuers to disclose fork policies if the network splits, for Bitcoin ETF investors such as BlackRock clients. Pete Rizzo reports Coinbase announced up to 4% back in bitcoin on its credit card.

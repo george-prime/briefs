@@ -9,13 +9,14 @@ Same text as the JSON files. No login required.
 
 ## day
 
-Tagesbrief
+Day Brief
 Window start: 2026-12-10 Europe/Zurich
-Horizon: Kurzzeit. What matters in the next hours.
+Horizon: Short term. What matters in the next hours.
 Updated: 2026-12-10T10:15:05.858Z
 
+Analysis
 Topic
-Kurzzeit: next hours only. Supplied posts only. Claims reported, not verified.
+Short term: next hours only. Supplied posts only. Claims reported, not verified.
 
 Bitcoin
 DocumentingBTC reports coins mined in May 2009 moved for the first time, among the oldest ever moved. The same account reports Sen. Cynthia Lummis introduced the HOLD Act, requiring single-asset spot ETP issuers to disclose fork policies if the network splits, for Bitcoin ETF investors such as BlackRock clients. Pete Rizzo reports Coinbase announced up to 4% back in bitcoin on its credit card.
@@ -53,11 +54,12 @@ https://x.com/DriveTeslaca/status/2130828664820654306
 
 ## week
 
-Wochenbrief
+Week Brief
 Window start: 2026-12-07 Europe/Zurich
-Horizon: Mittelzeit. What has stayed loud this week.
+Horizon: Medium term. What has stayed loud this week.
 Updated: 2026-12-10T10:15:11.039Z
 
+Analysis
 
 
 Viral posts:
@@ -649,11 +651,12 @@ https://x.com/Teslarati/status/2130759462520500257
 
 ## month
 
-Monatsbrief
+Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Langzeit. What this month is about.
+Horizon: Long term. What this month is about.
 Updated: 2026-12-10T10:15:16.033Z
 
+Analysis
 
 
 Viral posts:

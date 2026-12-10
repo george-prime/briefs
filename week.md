@@ -1,8 +1,9 @@
-Wochenbrief
+Week Brief
 Window start: 2026-12-07 Europe/Zurich
-Horizon: Mittelzeit. What has stayed loud this week.
+Horizon: Medium term. What has stayed loud this week.
 Updated: 2026-12-10T10:15:11.039Z
 
+Analysis
 
 
 Viral posts:
