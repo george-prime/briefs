@@ -1,50 +1,26 @@
 Day Brief
 Window start: 2026-12-10 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-10T15:15:05.820Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-10T15:15:29.736Z
 
 Analysis
 Topic
-Short term: next hours only. Supplied posts only. Claims reported, not verified.
+Next hours only. Unverified posts from 2026-12-10: quantum claims, a reported 2009 coin move, a reported theft worm, a Japan bid, a fork bill. Tesla stays separate.
 
 Bitcoin
-DocumentingBTC reports coins mined in May 2009 moved for the first time, among the oldest ever moved. The same account reports Sen. Cynthia Lummis introduced the HOLD Act, requiring single-asset spot ETP issuers to disclose fork policies if the network splits, for Bitcoin ETF investors such as BlackRock clients. Pete Rizzo reports Coinbase announced up to 4% back in bitcoin on its credit card.
+Reported, not checked. BitcoinMagazine says Remixpoint will redirect surplus cash to buy up to ¥500 million more bitcoin, and calls it Asia buying the dip. Coinbase posts say stored bitcoin is aimed at quantum resistance by January 19, with one line adding 85% of all assets by February 28, and that there is no immediate risk but the time to update is now. A quoted line says Coinbase prepared for years and is accelerating. DocumentingBTC says a first quantum resistant bitcoin transaction went on Lightning, and quotes Peter Wuille wanting to be realistic on a migration away from secp256k1. That quote cuts off. The same account says coins mined in May 2009 moved, among the oldest ever moved, and claims a mystery early user holds about $950M in bitcoin. callebtc says a bitcoin stealing worm is propagating through the primal web app. pete_rizzo_ says a Coinbase card can earn up to 4% back in bitcoin. DocumentingBTC says Senator Cynthia Lummis introduced the HOLD Act so single asset spot ETP issuers disclose fork policies if the network splits. That post cuts off.
 
 Tesla
-Sawyer Merritt reports public Cybercab rides go live in Miami tomorrow, with no steering wheel and no pedals, requested inside the service area. He reports an unsupervised Cybercab V1.5 on a Miami highway with Starlinks, and that early access rides have already started, including one for Camilla Araujo. Tesla posted only an emoji.
+DriveTeslaca says FSD v15 is now on Model 3. An earlier post says the federal government stopped Tesla importing Model 3 from China, Model Y demand is still high, Tesla Etobicoke is packed with new Model Ys, and another record quarter is possible. Claims only.
 
 What lasts
-The 2009 move is the bitcoin item to confirm or drop in the next hours. The HOLD Act does not resolve that fast. The Tesla item that can be settled soon is whether Miami Cybercab rides open to the public as reported.
+If real, the 2009 move can keep moving in the next hours. The January 19 and February 28 dates versus Wuille's caution are the durable split. A live theft worm, if real, is the holder risk today. Remixpoint's ceiling and the HOLD Act matter only if the posts hold.
 
 What is noise
-Rizzo's HODL wording and a cut off post. The Tesla emoji. The DeSantis joke. Influencer ride comments. Sawyer Merritt on SpaceX staff answering Cochise County about a proposed $50+ billion supercomputing campus. That is SpaceX, not Tesla.
+Repeat JUST IN wraps of the same Coinbase note. Dip talk is a frame, not a shown price. Card slogans and cut off hype add no new fact. The $950M line is a claim in a post.
 
 Open questions
-Did the May 2009 coins move, and in what size. Is the HOLD Act introduced in the form described. Is the Coinbase 4% back live, and on what terms. Do Cybercab rides open to the public in Miami tomorrow, or only early access.
-
-
-Hooks
-52 accounts watched, all at or under 1000 followers. A hook is an own post from this week with at least 900 views. Replies do not count.
-
-Question, then a side to pick: https://x.com/100xdump/status/2130302169031254131 41076 views. All savings in Bitcoin. Madness or genius?
-
-Dated list of public calls: https://x.com/TrueBiasDE/status/2130725411931763013 22038 views. KryptoWolf statements, July to December.
-
-Friend bought, then the question: https://x.com/21kjell/status/2130006209839169598 5130 views. 300 euro a month. Did he time it well?
-
-Three-line flip over a quote: https://x.com/DarikFritzsche/status/2130727412174291294 4247 views. Quote: https://x.com/TrueBiasDE/status/2130725411931763013
-
-Guest plus a link: https://x.com/TriangleTradeTM/status/2130320602904879376 2377 views. Not a Bitcoin text.
-
-Fed list, four posts: https://x.com/Sanctis_Crypto/status/2130519920152588501 2368 views. Also 1878, 1198, and 910 views on the same rate story.
-
-Chart question plus two targets: https://x.com/FinanzRodeo/status/2130005390729359727 1461 views. Bullish or not. 50000 or 40000.
-
-Scene, then the quote: https://x.com/21kjell/status/2130227263836737730 1157 views. A colleague calls Bitcoin gambling.
-
-Product list: https://x.com/TrueBiasDE/status/2130783544167252194 1144 views. Check the influencers you rely on.
-
-Own buy prices, then the question: https://x.com/DarikFritzsche/status/2130365886024568895 1025 views. Average 59045. Is selling the relief dumb?
+Did May 2009 coins move, and does the holder figure match? Is the primal worm still spreading? What did Coinbase commit to by January 19 versus February 28? Does the cut off Wuille line conflict? Is ¥500 million a cap or funded? What does the HOLD Act say past the cut off? Is the China Model 3 import stop in force, and how wide is FSD v15 on Model 3?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-10, views at least 8000:

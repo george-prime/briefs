@@ -1,9 +1,30 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about.
-Updated: 2026-12-10T15:15:16.860Z
+Horizon: Long term. What this month is about. Ignore one-day noise.
+Updated: 2026-12-10T15:17:58.771Z
 
 Analysis
+Topic
+Long-horizon theme is quantum fear versus reported engineering. One-day panic is not the month.
+
+Bitcoin
+Posts treat quantum computing as the current scare, not a broken network. Pompliano calls the fear overblown. Lopp says coins are moving from weak hands to strong hands in a bear market, and that the cryptography is nowhere near broken. PlanB still cites the 4-year cycle and groups 2026 AI and quantum fear with past cycle scares. He also claims Bitcoin at $44k, below the 200-week moving average and realized price. That price is his post, not a verified print.
+
+Build claims, reported only: Rizzo says Yale and NYU cryptographers sent a quantum-safe mainnet transaction with hash-based signatures, no soft fork, signing in under 20 seconds on a laptop, and that Olaoluwa Osuntokun published quantum-safe code. DocumentingBTC says the first quantum-proof transactions were sent. Adam Back says an AI and post-quantum upgrade is in progress, with a proposal set targeted for the end of January, after 18 months of work by a 10-person Blockstream research team. He later says SHRINCS has been live on a Bitcoin layer 2 for 9 months. Mallers says Bitcoin is not broken and that Bitcoin Core developers are targeting January 2027 for draft post-quantum signature proposals. Bitcoin Magazine cites a Google Quantum AI estimate: 13 quantum computers that do not currently exist, about 21 seconds to crack one key.
+
+Separate from the scare, Strategy reports buying 500 BTC and holding 853,000 BTC plus $4.5B of USD assets as of 12/6/26, alongside a $293M STRC repurchase.
+
+Tesla
+No Tesla posts in the supplied set.
+
+What lasts
+The gap between fear and code. Multi-month research, a stated proposal window, and reported experiments outlast a viral day. Corporate BTC buying is a slow bid. Cycle language repeats: a new villain, then the same weak-hand to strong-hand transfer.
+
+What is noise
+BREAKING wrappers and one-day quantum theater. Estimates about machines that do not exist are not a Bitcoin timeline. Recycled scare lists describe mood, not an upgrade path.
+
+Open questions
+Did the reported hash-based mainnet transactions need no consensus change, and what BTC did they lock? What is in the end-of-January or January 2027 proposal set? How does SHRINCS on a layer 2 relate to mainnet signatures? Which claims are demos, and which are shippable code?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-01, views at least 8000:
@@ -463,13 +484,13 @@ https://x.com/pete_rizzo_/status/2129562450739478576
 JUST IN: Finney Foundation’s Conner Brown says Bitcoin is ready to rise to the occasion as quantum and AI concerns mount.  “That is what we’ve been explaining to people in DC...Bitcoin is prepared for this moment” 👏
 https://x.com/BitcoinMagazine/status/2130385564792664156
 
+@BitcoinMagazine 2026-12-10 13:50 views=31143
+JUST IN: Coinbase announces they're aiming to make all their stored Bitcoin quantum-resistant by January 19 👀  “Coinbase has been preparing for this for years. Now it’s about accelerating our efforts.” 👏
+https://x.com/BitcoinMagazine/status/2131023795846832558
+
 @APompliano 2026-12-08 01:12 views=31099
 The government will never stop printing money and the bitcoin miners will never stop producing blocks of transactions.  Everything else is FUD.
 https://x.com/APompliano/status/2130108270387868032
-
-@BitcoinMagazine 2026-12-10 13:50 views=30941
-JUST IN: Coinbase announces they're aiming to make all their stored Bitcoin quantum-resistant by January 19 👀  “Coinbase has been preparing for this for years. Now it’s about accelerating our efforts.” 👏
-https://x.com/BitcoinMagazine/status/2131023795846832558
 
 @pete_rizzo_ 2026-12-08 15:03 views=30717
 BREAKING: 🇺🇸 THE TRUMP ADMINISTRATION JUST APPROVED #BITCOIN FOR 401(K) RETIREMENT PLANS  TRILLIONS IN RETIREMENT MONEY CAN NOW FLOW INTO BTC   THIS IS MASSIVE 🔥
@@ -488,130 +509,4 @@ Satoshi is my favorite bitcoiner
 https://x.com/APompliano/status/2129396539994870169
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-08 20:01Z views=3641431
-https://t.co/Fe64GZ6Dv8
-https://x.com/Tesla/status/2130392430231093463
-
-@Tesla 2026-12-03 21:43Z views=2105679
-Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June. Volume production still targeting late 2028. At full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth. After 2032, it https://t.co/tRqJM3Mvv1
-https://x.com/Tesla/status/2128606123565748272
-
-@Tesla 2026-12-03 21:31Z views=1071003
-Solar is the fastest-growing source of electricity in history We turn sand into high-efficiency cells, all in the US, at the world's largest integrated solar factory. Initial goal of 100 GW/year. Infinite energy to power infinite production! https://t.co/dHURgRjCFe
-https://x.com/Tesla/status/2128602962062905759
-
-@Tesla 2026-12-07 18:42Z views=792858
-Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
-https://x.com/Tesla/status/2130009964563644433
-
-@Tesla 2026-12-03 21:36Z views=775029
-There are now over 1,000 Cybercabs in Texas And our entire fleet has driven over 10 million autonomous miles Robotaxi brings freedom to travel for everyone in 8 cities today: Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando Coming next: Las Vegas, https://t.co/JdeDF881Qb
-https://x.com/Tesla/status/2128604219531989330
-
-@Tesla 2026-12-03 21:43Z views=772739
-Thank you to our shareholders for being a part of this mission with us – we’re building a world of amazing abundance & we’re doing it sustainably, responsibly & safely
-https://x.com/Tesla/status/2128606169279397978
-
-@Tesla 2026-12-07 21:59Z views=725670
-FSD Supervised lets you arrive relaxed
-https://x.com/Tesla/status/2130059749333033339
-
-@FredLambert 2026-12-07 19:30Z views=669337
-I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
-https://x.com/FredLambert/status/2130022081802752472
-
-@Tesla 2026-12-09 23:44Z views=663031
-🧘‍♀️
-https://x.com/Tesla/status/2130810759110369508
-
-@SawyerMerritt 2026-12-10 05:21Z views=445197
-I gotta hand it to SpaceX’s @riley_trett43. He’s doing an incredible job tonight answering questions about SpaceX’s proposed $50+ billion supercomputing campus to Arizona’s Cochise County Planning and Zoning Commission. One of the commission members didn’t understand that the https://t.co/hOMyZCOv0L
-https://x.com/SawyerMerritt/status/2130895607824830641
-
-@SawyerMerritt 2026-12-10 06:37Z views=372331
-BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion, 6 GW data center in Arizona. This marks a major milestone for what would become the largest AI compute facility in the world: • 6 GW of compute https://t.co/Fo16HUr51I
-https://x.com/SawyerMerritt/status/2130914671821525109
-
-@SawyerMerritt 2026-12-10 06:04Z views=182342
-Cochise County, Arizona commission board member defended @elonmusk and SpaceX's proposed $50+ billion supercomputing campus tonight: "I have to respect anybody who can start with nothing and rise to the point that he did. The proposed campus offer Cochise County a once in a https://t.co/BolVNFjqJr
-https://x.com/SawyerMerritt/status/2130906422367924628
-
-@SawyerMerritt 2026-12-10 04:47Z views=151687
-Looks like early access Cybercab rides have already started in Miami. Camilla Araujo, who has 27 million followers across all platforms, got to ride in one early. "This is insane. It's so sleek. Dude, it signs in to your actual Apple account! This is wild." Rides go live for
-https://x.com/SawyerMerritt/status/2130887123444117632
-
-@SawyerMerritt 2026-12-10 02:22Z views=100152
-Unsupervised Cybercab V1.5 robotaxi spotted on the highway tonight in Miami. These Cybercabs have Starlinks integrated into them. Rides go live tomorrow. https://t.co/B9iDyfvj2H
-https://x.com/SawyerMerritt/status/2130850615488094244
-
-@SawyerMerritt 2026-12-10 02:03Z views=91986
-So is Ron DeSantis a Tesla influencer now? 😂
-https://x.com/SawyerMerritt/status/2130845878227210448
-
-@SawyerMerritt 2026-12-10 06:45Z views=42782
-SpaceX: "Today, we’re excited to announce that Cochise County approved the special use authorization for our planned campus in Arizona, bringing us one step closer to breaking ground and delivering new economic investment and jobs to the community, while expanding local tax
-https://x.com/SawyerMerritt/status/2130916735486144583
-
-@FredLambert 2026-12-08 16:10Z views=38804
-Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
-https://x.com/FredLambert/status/2130334146006315019
-
-@TeslaNerdDE 2026-12-09 12:28Z views=30530
-🚨 BREAKING 🇭🇷 Jetzt ist es offiziell bestätigt, die Abstimmung über TAD ist für den 15. Dezember angesetzt 🔥 Das hat die kroatische Behörde DZM direkt auf Anfrage geschrieben, und mitgeliefert wurden sogar Teslas kompletter Antrag und das Anerkennungsschreiben 📩 Besonders https://t.co/jfeMfP59PH
-https://x.com/TeslaNerdDE/status/2130640824647942392
-
-@FredLambert 2026-12-07 02:57Z views=30466
-Elon Musk can’t do interviews with real journalists because he would have to be pressed on his many lies, including lying about his relationship with Epstein. Instead, he sits down with Russian asset Tim Pool. Brillant. https://t.co/qEKecns7qO
-https://x.com/FredLambert/status/2129772292674867680
-
-@Teslarati 2026-12-09 20:46Z views=25807
-Tesla FSD v15 Reality View while towing: https://t.co/Rf6yqUxyts
-https://x.com/Teslarati/status/2130766158500614399
-
-@Teslarati 2026-12-09 23:16Z views=22790
-Tesla launches Cybercab in Miami tomorrow
-https://x.com/Teslarati/status/2130803846914199962
-
-@Teslarati 2026-12-10 01:08Z views=19485
-Is anyone with an AI4 Model Y still waiting on FSD v15?
-https://x.com/Teslarati/status/2130831986109350221
-
-@teslamag 2026-12-02 07:05Z views=15991
-Aktuell: Tesla-Assistent TAD muss laut EU-Kommission vor Zulassung verändert werden https://t.co/qWdQLuTprP
-https://x.com/teslamag/status/2128022757220696289
-
-@SawyerMerritt 2026-12-10 14:59Z views=14181
-SpaceX's upcoming Colossus 3 facility in Arizona will use about 4,800 @Tesla Megapacks when complete, worth ~$4 billion. This battery energy storage system will have the equivalent battery capacity of ~300,000 Tesla Model Ys.
-https://x.com/SawyerMerritt/status/2131041170205896823
-
-@TeslaNerdDE 2026-12-09 16:15Z views=13548
-🚨 BREAKING 🇩🇪🇪🇺 Nach Kroatien bestätigt jetzt auch Deutschland, dass die Entscheidung zu TAD in den nächsten Tagen fällt 🔥 Verkehrsminister Steffen Bilger hat heute in Berlin laut Reuters gesagt, dass die Gespräche gerade auf technischer Ebene laufen und eine Entscheidung in https://t.co/vNdmkfijhe
-https://x.com/TeslaNerdDE/status/2130697960056934768
-
-@TeslaNerdDE 2026-12-09 11:55Z views=13400
-🚨 Spanien 🇪🇸 bremst TAD nicht aus, das Ministerium klingt sogar überraschend offen 🔥 Das spanische Industrieministerium hat auf eine Anfrage zu Tesla TAD geantwortet. Man sitzt im TCMV mit am Tisch und steht in direktem Kontakt mit der DGT, um die Einführung solcher Systeme zu https://t.co/eeKP44nwyL
-https://x.com/TeslaNerdDE/status/2130632413780845042
-
-@FredLambert 2026-12-05 19:49Z views=12384
-I wonder if Tesla counts those miles in its fully driverless mileage counter
-https://x.com/FredLambert/status/2129302070062710841
-
-@TeslaNerdDE 2026-12-09 19:52Z views=11992
-Ich schließe mich @teslaxander sehr gerne an 🙌 Werter Herr @UlrichSiegmund, ich bitte Sie ebenfalls darum, Teslas Robotaxis auf deutsche Straßen zu holen und vorerst in Sachsen‑Anhalt zu genehmigen 🤖🚗 Gerade auf dem Land, wo oft nur selten ein Bus fährt, wäre ein autonomes https://t.co/wfsd8raB7b
-https://x.com/TeslaNerdDE/status/2130752414613487736
-
-@Teslarati 2026-12-09 21:11Z views=11679
-Tesla still has Cybertrucks rolling off of lines at Giga Texas 📐
-https://x.com/Teslarati/status/2130772407854002248
-
-@DriveTeslaca 2026-12-10 00:55Z views=11383
-FSD v15 now on Model 3 too! https://t.co/pBN2HTXMs6
-https://x.com/DriveTeslaca/status/2130828664820654306
-
-@Teslarati 2026-12-10 00:26Z views=8472
-It’s exciting to see another American company taking autonomy seriously Really hopeful Rivian delivers an awesome platform to its customers just like Tesla does with FSD
-https://x.com/Teslarati/status/2130821350432342356
-
-@DriveTeslaca 2026-12-09 23:38Z views=8054
-Even though the federal government stopped allowing Tesla to import Model 3 from China, demand for the Model Y is still sky high. Tesla Etobicoke is packed with new Model Ys waiting for their new owners. With just a few weeks to go, Tesla could have another record quarter in https://t.co/n9lilxUlq0
-https://x.com/DriveTeslaca/status/2130809324444561453
+None.
