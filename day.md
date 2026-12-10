@@ -78,32 +78,22 @@ https://x.com/DriveTeslaca/status/2130828664820654306
 
 Viral hooks detected:
 
-1. numbered_list
-Beispiel: https://x.com/andrewallday/status/2127512748707959107
-Text: how I grew multiple social media accounts to over 100k followers (it's very simple) 1. post every day and show your face 2. double down on winners 3. look at what's going viral in your niche and use same formats/hooks etc 4. stop caring what other people thing, life is short
-Wie es funktioniert: Nummerierte Liste. Jede Zeile ist ein Punkt, keine Prosa.
-
-2. media_photo
-Beispiel: https://x.com/deninsiders/status/1960410024674799708
-Text: Hi 👋 I’m Denis. In 2017, Bitcoin changed my life. 7 years later → I’ve built a trading team, created an AI tool, and made over $600k profit in 6 months. Here’s what I do 🧵👇 https://t.co/NNy2KWUHFb
-Wie es funktioniert: Der Post trägt Medien. Der Text ist der Rahmen, nicht der ganze Inhalt.
-
-3. one_or_two_lines
+1. one_or_two_lines
 Beispiel: https://x.com/100xdump/status/2130302169031254131
 Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
 Wie es funktioniert: Ein oder zwei Zeilen, keine Liste, keine Medien.
 
-4. quote_original
-Beispiel: https://x.com/Loop_XXI/status/2129607846748643500
-Text: Added an OLS chart using a global standard deviation to our charts page. I put in a price box and sliding bar to see potential prices at different deviations as well. I love this one because its vitally important to understand Bitcoin log space and in scale invariant orders of
-Wie es funktioniert: Eigener Text über einem zitierten Post. Der Quote liefert den Kontext.
-
-5. media_video
-Beispiel: https://x.com/SlammoVending/status/2127107541104488737
-Text: Ever wonder how gourmet coffee is made? 🍒➡️☕ Ripe cherries get washed, the fruit comes off, and the beans dry on drying beds. Washed process, then medium roasted. That's Lightning Koffee ⚡ $25 a bag, free shipping on 4+ bags at https://t.co/ihPaH1IGF5 🎥 @josebitcoiner · https://t.co/Dy6gbZ6tlu
+2. media_photo
+Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
+Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https://t.co/enN3k8eZmg
 Wie es funktioniert: Der Post trägt Medien. Der Text ist der Rahmen, nicht der ganze Inhalt.
 
-6. multiline_text
+3. multiline_text
 Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
 Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
 Wie es funktioniert: Mehrere Zeilen eigener Text, keine Liste, keine Medien.
+
+4. quote_original
+Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
+Text: Buy/Work to get Bitcoin
+Wie es funktioniert: Eigener Text über einem zitierten Post. Der Quote liefert den Kontext.
