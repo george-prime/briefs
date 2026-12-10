@@ -1,25 +1,25 @@
 Tagesbrief
 Window start: 2026-12-10 Europe/Zurich
-Horizon: Kurzzeit. What matters in the next hours.
-Updated: 2026-12-10T07:15:08.249Z
+Horizon: Kurzzeit. What matters in the next hours. Ignore last month.
+Updated: 2026-12-10T07:15:55.912Z
 
 Topic
-Next hours only. Bitcoin posts cluster on quantum risk, a reported developer response, and a reported old coin move. Tesla stays a separate item.
+Kurzzeit: next hours only. Supplied posts only. Claims reported, not verified.
 
 Bitcoin
-Reported, not verified. Bitcoin Magazine says Google Quantum AI researchers estimate 13 quantum computers, which do not currently exist, to crack one Bitcoin key in about 21 seconds. DocumentingBTC posted a similar line. Bitcoin Magazine says developers released a revised quantum upgrade plan that keeps secp256k1 in hybrid signatures for additive security. darosior says that makes sense. Adam Back says Bitcoin was early on quantum after an intense 18 month R&D drive, and that SHRINCS has been live on a BTC layer 2 for 9 months. He points investors to BTCconsortium for post-quantum and AI guidance. Bitcoin Magazine, citing Cairos Research, says a 2009 miner moved 19,300 BTC since December 3, none to exchanges, with transfers described as moves into newer wallets amid quantum security concerns. The same account says U.S. spot Bitcoin ETFs took in $418.2 million net yesterday. Saylor says AI will take your job long before it takes your Bitcoin. Strategy says the hardest asset prevails. TheBlueMatt says it would be a massive unnecessary risk to ignore statements claiming to do something. That post is cut off, so the claim is not in the text.
+DocumentingBTC reports coins mined in May 2009 moved for the first time, among the oldest ever moved. The same account reports Sen. Cynthia Lummis introduced the HOLD Act, requiring single-asset spot ETP issuers to disclose fork policies if the network splits, for Bitcoin ETF investors such as BlackRock clients. Pete Rizzo reports Coinbase announced up to 4% back in bitcoin on its credit card.
 
 Tesla
-Separate from Bitcoin. Sawyer Merritt says Tesla FSD V15 waited at his closed garage door, then parked on the left of his two-car garage on its own. He says his Model Y could not do this on V14.
+Sawyer Merritt reports public Cybercab rides go live in Miami tomorrow, with no steering wheel and no pedals, requested inside the service area. He reports an unsupervised Cybercab V1.5 on a Miami highway with Starlinks, and that early access rides have already started, including one for Camilla Araujo. Tesla posted only an emoji.
 
 What lasts
-The concrete Bitcoin point is hybrid signatures that keep secp256k1 and add a post-quantum check. Adam Back is routing readers to an institutional channel, not a price call.
+The 2009 move is the bitcoin item to confirm or drop in the next hours. The HOLD Act does not resolve that fast. The Tesla item that can be settled soon is whether Miami Cybercab rides open to the public as reported.
 
 What is noise
-The DocumentingBTC crash line. Headlines that drop the line that those quantum computers do not exist. The Strategy slogan. In the Tesla watch, Rivian D2, Mercedes AMG C53, and SpaceX CFO compute comments are neither Tesla nor Bitcoin.
+Rizzo's HODL wording and a cut off post. The Tesla emoji. The DeSantis joke. Influencer ride comments. Sawyer Merritt on SpaceX staff answering Cochise County about a proposed $50+ billion supercomputing campus. That is SpaceX, not Tesla.
 
 Open questions
-What TheBlueMatt says those statements claim. What the revised plan actually changes. Whether the 19,300 BTC move is quantum-related or only described that way. What SHRINCS changes for Bitcoin keys, since the post is about a layer 2. The ETF figure is a reported print only.
+Did the May 2009 coins move, and in what size. Is the HOLD Act introduced in the form described. Is the Coinbase 4% back live, and on what terms. Do Cybercab rides open to the public in Miami tomorrow, or only early access.
 
 Viral posts:
 Bitcoin viral originals since 2026-12-10, views at least 8000:
@@ -56,7 +56,7 @@ https://x.com/SawyerMerritt/status/2130845878227210448
 Cybercab rides officially go live in Miami tomorrow for the public! No steering wheel, no pedals, fully autonomous. Anybody can request a ride within the service area. https://t.co/wI3CYD8Umu
 https://x.com/SawyerMerritt/status/2130815004324556930
 
-@SawyerMerritt 2026-12-10 04:47Z views=56920
+@SawyerMerritt 2026-12-10 04:47Z views=56821
 Looks like early access Cybercab rides have already started in Miami. Camilla Araujo, who has 27 million followers across all platforms, got to ride in one early. "This is insane. It's so sleek. Dude, it signs in to your actual Apple account! This is wild." Rides go live for
 https://x.com/SawyerMerritt/status/2130887123444117632
 

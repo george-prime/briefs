@@ -1,7 +1,7 @@
 Wochenbrief
 Window start: 2026-12-07 Europe/Zurich
-Horizon: Mittelzeit. What has stayed loud this week.
-Updated: 2026-12-10T07:15:13.365Z
+Horizon: Mittelzeit. What has stayed loud this week. One day is not a trend.
+Updated: 2026-12-10T07:17:58.484Z
 
 
 
@@ -488,110 +488,4 @@ JUST IN: Coinbase donates $1 million to Localhost Research to help prepare Bitco
 https://x.com/BitcoinMagazine/status/2130044704397861073
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-08 20:01Z views=3502553
-https://t.co/Fe64GZ6Dv8
-https://x.com/Tesla/status/2130392430231093463
-
-@Tesla 2026-12-07 18:42Z views=790730
-Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
-https://x.com/Tesla/status/2130009964563644433
-
-@Tesla 2026-12-07 21:59Z views=722571
-FSD Supervised lets you arrive relaxed
-https://x.com/Tesla/status/2130059749333033339
-
-@FredLambert 2026-12-07 19:30Z views=668641
-I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
-https://x.com/FredLambert/status/2130022081802752472
-
-@Tesla 2026-12-09 23:44Z views=426862
-🧘‍♀️
-https://x.com/Tesla/status/2130810759110369508
-
-@SawyerMerritt 2026-12-10 05:21Z views=76624
-I gotta hand it to SpaceX’s @riley_trett43. He’s doing an incredible job tonight answering questions about SpaceX’s proposed $50+ billion supercomputing campus to Arizona’s Cochise County Planning and Zoning Commission. One of the commission members didn’t understand that the https://t.co/hOMyZCOv0L
-https://x.com/SawyerMerritt/status/2130895607824830641
-
-@SawyerMerritt 2026-12-10 02:22Z views=69520
-Unsupervised Cybercab V1.5 robotaxi spotted on the highway tonight in Miami. These Cybercabs have Starlinks integrated into them. Rides go live tomorrow. https://t.co/B9iDyfvj2H
-https://x.com/SawyerMerritt/status/2130850615488094244
-
-@SawyerMerritt 2026-12-10 02:03Z views=67667
-So is Ron DeSantis a Tesla influencer now? 😂
-https://x.com/SawyerMerritt/status/2130845878227210448
-
-@SawyerMerritt 2026-12-10 00:01Z views=62254
-Cybercab rides officially go live in Miami tomorrow for the public! No steering wheel, no pedals, fully autonomous. Anybody can request a ride within the service area. https://t.co/wI3CYD8Umu
-https://x.com/SawyerMerritt/status/2130815004324556930
-
-@SawyerMerritt 2026-12-10 04:47Z views=56920
-Looks like early access Cybercab rides have already started in Miami. Camilla Araujo, who has 27 million followers across all platforms, got to ride in one early. "This is insane. It's so sleek. Dude, it signs in to your actual Apple account! This is wild." Rides go live for
-https://x.com/SawyerMerritt/status/2130887123444117632
-
-@FredLambert 2026-12-08 16:10Z views=38725
-Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
-https://x.com/FredLambert/status/2130334146006315019
-
-@FredLambert 2026-12-07 02:57Z views=30442
-Elon Musk can’t do interviews with real journalists because he would have to be pressed on his many lies, including lying about his relationship with Epstein. Instead, he sits down with Russian asset Tim Pool. Brillant. https://t.co/qEKecns7qO
-https://x.com/FredLambert/status/2129772292674867680
-
-@TeslaNerdDE 2026-12-09 12:28Z views=25197
-🚨 BREAKING 🇭🇷 Jetzt ist es offiziell bestätigt, die Abstimmung über TAD ist für den 15. Dezember angesetzt 🔥 Das hat die kroatische Behörde DZM direkt auf Anfrage geschrieben, und mitgeliefert wurden sogar Teslas kompletter Antrag und das Anerkennungsschreiben 📩 Besonders https://t.co/jfeMfP59PH
-https://x.com/TeslaNerdDE/status/2130640824647942392
-
-@SawyerMerritt 2026-12-10 06:04Z views=25063
-Cochise County, Arizona commission board member defended @elonmusk and SpaceX's proposed $50+ billion supercomputing campus tonight: "I have to respect anybody who can start with nothing and rise to the point that he did. The proposed campus offer Cochise County a once in a https://t.co/BolVNFjqJr
-https://x.com/SawyerMerritt/status/2130906422367924628
-
-@Teslarati 2026-12-09 20:46Z views=18942
-Tesla FSD v15 Reality View while towing: https://t.co/Rf6yqUxyts
-https://x.com/Teslarati/status/2130766158500614399
-
-@SawyerMerritt 2026-12-10 06:37Z views=16431
-BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion, 6 GW data center in Arizona. This marks a major milestone for what would become the largest AI compute facility in the world: • 6 GW of compute https://t.co/Fo16HUr51I
-https://x.com/SawyerMerritt/status/2130914671821525109
-
-@Teslarati 2026-12-09 23:16Z views=14061
-Tesla launches Cybercab in Miami tomorrow
-https://x.com/Teslarati/status/2130803846914199962
-
-@Teslarati 2026-12-10 01:08Z views=13909
-Is anyone with an AI4 Model Y still waiting on FSD v15?
-https://x.com/Teslarati/status/2130831986109350221
-
-@TeslaNerdDE 2026-12-09 11:55Z views=11992
-🚨 Spanien 🇪🇸 bremst TAD nicht aus, das Ministerium klingt sogar überraschend offen 🔥 Das spanische Industrieministerium hat auf eine Anfrage zu Tesla TAD geantwortet. Man sitzt im TCMV mit am Tisch und steht in direktem Kontakt mit der DGT, um die Einführung solcher Systeme zu https://t.co/eeKP44nwyL
-https://x.com/TeslaNerdDE/status/2130632413780845042
-
-@Teslarati 2026-12-09 19:04Z views=11954
-Rivian held its 2026 Autonomy Day, where it detailed its Point-to-Point self-driving system, plus two new partnerships with Uber and Anthropic Here's everything you need to know: Rivian Point-to-Point: -Hands-free supervised driving from start to destination -Handles steering,
-https://x.com/Teslarati/status/2130740370896224626
-
-@alex_avoigt 2026-12-09 11:18Z views=11765
-6 very compelling reasons why all Tesla shareholders should be glad that the acquisition by SpaceX did not go through. I am! 😊
-https://x.com/alex_avoigt/status/2130623060411863370
-
-@SawyerMerritt 2026-12-10 06:45Z views=11582
-SpaceX: "Today, we’re excited to announce that Cochise County approved the special use authorization for our planned campus in Arizona, bringing us one step closer to breaking ground and delivering new economic investment and jobs to the community, while expanding local tax
-https://x.com/SawyerMerritt/status/2130916735486144583
-
-@Teslarati 2026-12-09 21:11Z views=10008
-Tesla still has Cybertrucks rolling off of lines at Giga Texas 📐
-https://x.com/Teslarati/status/2130772407854002248
-
-@DriveTeslaca 2026-12-10 00:55Z views=8657
-FSD v15 now on Model 3 too! https://t.co/pBN2HTXMs6
-https://x.com/DriveTeslaca/status/2130828664820654306
-
-@TeslaNerdDE 2026-12-09 19:52Z views=8640
-Ich schließe mich @teslaxander sehr gerne an 🙌 Werter Herr @UlrichSiegmund, ich bitte Sie ebenfalls darum, Teslas Robotaxis auf deutsche Straßen zu holen und vorerst in Sachsen‑Anhalt zu genehmigen 🤖🚗 Gerade auf dem Land, wo oft nur selten ein Bus fährt, wäre ein autonomes https://t.co/wfsd8raB7b
-https://x.com/TeslaNerdDE/status/2130752414613487736
-
-@TeslaNerdDE 2026-12-09 16:15Z views=8420
-🚨 BREAKING 🇩🇪🇪🇺 Nach Kroatien bestätigt jetzt auch Deutschland, dass die Entscheidung zu TAD in den nächsten Tagen fällt 🔥 Verkehrsminister Steffen Bilger hat heute in Berlin laut Reuters gesagt, dass die Gespräche gerade auf technischer Ebene laufen und eine Entscheidung in https://t.co/vNdmkfijhe
-https://x.com/TeslaNerdDE/status/2130697960056934768
-
-@Teslarati 2026-12-09 20:20Z views=8363
-🚨 Tesla is installing 372 Megapack 2 XL units in Vlissingen, Netherlands, and handling engineering, procurement, and construction. At 350 MW / 1.4 GWh, Return's project will be the Netherlands' largest battery, on a former coal plant's grid link.
-https://x.com/Teslarati/status/2130759462520500257
+None.
