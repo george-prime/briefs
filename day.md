@@ -1,7 +1,7 @@
 Tagesbrief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Kurzzeit. What matters in the next hours.
-Updated: 2026-12-10T02:45:07.355Z
+Updated: 2026-12-10T03:00:07.196Z
 
 Topic
 Next hours only. Bitcoin posts cluster on quantum risk, a reported developer response, and a reported old coin move. Tesla stays a separate item.
@@ -26,25 +26,29 @@ Bitcoin viral originals since 2026-12-10, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-09 23:44Z views=231247
+@Tesla 2026-12-09 23:44Z views=240516
 🧘‍♀️
 https://x.com/Tesla/status/2130810759110369508
 
-@SawyerMerritt 2026-12-10 00:01Z views=42963
+@SawyerMerritt 2026-12-10 00:01Z views=44816
 Cybercab rides officially go live in Miami tomorrow for the public! No steering wheel, no pedals, fully autonomous. Anybody can request a ride within the service area. https://t.co/wI3CYD8Umu
 https://x.com/SawyerMerritt/status/2130815004324556930
 
-@SawyerMerritt 2026-12-10 02:03Z views=24716
+@SawyerMerritt 2026-12-10 02:03Z views=31070
 So is Ron DeSantis a Tesla influencer now? 😂
 https://x.com/SawyerMerritt/status/2130845878227210448
 
-@SawyerMerritt 2026-12-10 02:22Z views=19839
+@SawyerMerritt 2026-12-10 02:22Z views=27955
 Unsupervised Cybercab V1.5 robotaxi spotted on the highway tonight in Miami. These Cybercabs have Starlinks integrated into them. Rides go live tomorrow. https://t.co/B9iDyfvj2H
 https://x.com/SawyerMerritt/status/2130850615488094244
 
-@Teslarati 2026-12-10 01:08Z views=8711
+@Teslarati 2026-12-10 01:08Z views=9471
 Is anyone with an AI4 Model Y still waiting on FSD v15?
 https://x.com/Teslarati/status/2130831986109350221
+
+@Teslarati 2026-12-09 23:16Z views=8393
+Tesla launches Cybercab in Miami tomorrow
+https://x.com/Teslarati/status/2130803846914199962
 
 Viral hooks detected:
 
