@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-10T13:45:04.855Z
+Updated: 2026-12-10T14:00:03.775Z
 
 Analysis
 Topic
@@ -46,10 +46,9 @@ Product list: https://x.com/TrueBiasDE/status/2130783544167252194 1144 views. Ch
 
 Own buy prices, then the question: https://x.com/DarikFritzsche/status/2130365886024568895 1025 views. Average 59045. Is selling the relief dumb?
 
-
 Viral posts:
 Bitcoin viral originals since 2026-12-10, views at least 8000:
-@BitcoinMagazine 2026-12-10 12:04 views=33306
+@BitcoinMagazine 2026-12-10 12:04 views=35128
 JUST IN: 🇯🇵 Japanese public company Remixpoint says they will redirect surplus cash to buy up to ¥500 million of additional Bitcoin  Asia is buying the dip 👏
 https://x.com/BitcoinMagazine/status/2130996984265990217
 
@@ -61,11 +60,11 @@ https://x.com/DocumentingBTC/status/2130870360430248135
 BREAKING: 🇺🇸 GIANT EXCHANGE COINBASE JUST ANNOUNCED YOU CAN NOW EARN UP TO 4% BACK IN #BITCOIN WITH THEIR CREDIT CARD  YOU CAN NOW STACK BTC ON EVERY PURCHASE  THE WORLD’S LARGEST EXCHANGE IS MAKING IT EASIER TO HODL  TH
 https://x.com/pete_rizzo_/status/2130829852517286031
 
-@callebtc 2026-12-10 09:10 views=13753
+@callebtc 2026-12-10 09:10 views=14485
 bitcoin-stealing worm is propagating through primal web app  https://njump.to/nevent1qqsr2x75qntx9qj7rz09fytsk4nya34vnpfh9ga92lcukk99vaj0vnqpzamhxue69uhhyetvv9ujuurjd9kkzmpwdejhgtczyzamthdqu92k09ulq4p5q77uyqeadu9mkv8hy5f
 https://x.com/callebtc/status/2130953355539136547
 
-@DocumentingBTC 2026-12-10 12:19 views=12149
+@DocumentingBTC 2026-12-10 12:19 views=13197
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: The first quantum resistant Bitcoin transaction sent on the Lightning Network
 https://x.com/DocumentingBTC/status/2131000796820935134
 
