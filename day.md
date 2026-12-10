@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-10T12:30:03.578Z
+Updated: 2026-12-10T12:45:04.752Z
 
 Analysis
 Topic
@@ -32,7 +32,7 @@ https://x.com/DocumentingBTC/status/2130870360430248135
 BREAKING: 🇺🇸 GIANT EXCHANGE COINBASE JUST ANNOUNCED YOU CAN NOW EARN UP TO 4% BACK IN #BITCOIN WITH THEIR CREDIT CARD  YOU CAN NOW STACK BTC ON EVERY PURCHASE  THE WORLD’S LARGEST EXCHANGE IS MAKING IT EASIER TO HODL  TH
 https://x.com/pete_rizzo_/status/2130829852517286031
 
-@callebtc 2026-12-10 09:10 views=10176
+@callebtc 2026-12-10 09:10 views=10740
 bitcoin-stealing worm is propagating through primal web app  https://njump.to/nevent1qqsr2x75qntx9qj7rz09fytsk4nya34vnpfh9ga92lcukk99vaj0vnqpzamhxue69uhhyetvv9ujuurjd9kkzmpwdejhgtczyzamthdqu92k09ulq4p5q77uyqeadu9mkv8hy5f
 https://x.com/callebtc/status/2130953355539136547
 
