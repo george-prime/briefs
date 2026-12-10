@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-10T18:15:08.234Z
+Updated: 2026-12-10T18:30:05.069Z
 
 Analysis
 Topic
@@ -24,27 +24,27 @@ Did May 2009 coins move, and does the holder figure match? Is the primal worm st
 
 Viral posts:
 Bitcoin viral originals since 2026-12-10, views at least 8000:
-@TheBlueMatt 2026-12-10 14:05 views=54450
+@TheBlueMatt 2026-12-10 14:05 views=56872
 For those asking for proof of some kind of 256k1 break before Bitcoin takes any protective action - its worth recognizing that the act of proving such an algorithm exists (by revealing it, or revealing it via a potential
 https://x.com/TheBlueMatt/status/2131027485630533720
 
-@BitcoinMagazine 2026-12-10 12:04 views=50433
+@BitcoinMagazine 2026-12-10 12:04 views=51230
 JUST IN: 🇯🇵 Japanese public company Remixpoint says they will redirect surplus cash to buy up to ¥500 million of additional Bitcoin  Asia is buying the dip 👏
 https://x.com/BitcoinMagazine/status/2130996984265990217
 
-@BitcoinMagazine 2026-12-10 13:50 views=40626
+@BitcoinMagazine 2026-12-10 13:50 views=42069
 JUST IN: Coinbase announces they're aiming to make all their stored Bitcoin quantum-resistant by January 19 👀  “Coinbase has been preparing for this for years. Now it’s about accelerating our efforts.” 👏
 https://x.com/BitcoinMagazine/status/2131023795846832558
 
-@DocumentingBTC 2026-12-10 14:24 views=29289
+@DocumentingBTC 2026-12-10 14:24 views=30397
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Architect of Bitcoin’s cryptographic core software, Peter Wuille issues new statement on the quantum proof development plan:  “I do want to be realistic here. A migration away from secp256k1 is an extremely amb
 https://x.com/DocumentingBTC/status/2131032284023152870
 
-@callebtc 2026-12-10 09:10 views=28493
+@callebtc 2026-12-10 09:10 views=28944
 bitcoin-stealing worm is propagating through primal web app  https://njump.to/nevent1qqsr2x75qntx9qj7rz09fytsk4nya34vnpfh9ga92lcukk99vaj0vnqpzamhxue69uhhyetvv9ujuurjd9kkzmpwdejhgtczyzamthdqu92k09ulq4p5q77uyqeadu9mkv8hy5f
 https://x.com/callebtc/status/2130953355539136547
 
-@BitcoinMagazine 2026-12-10 15:11 views=27518
+@BitcoinMagazine 2026-12-10 15:11 views=28358
 JUST IN: Experimental post-quantum transactions have now been signed using ledger and Foundation Bitcoin hardware wallets. 👀  "The tests ran on SHRINCSnet with reported signing times of about 1 minute on a ledger and und
 https://x.com/BitcoinMagazine/status/2131044227534729439
 
@@ -52,19 +52,19 @@ https://x.com/BitcoinMagazine/status/2131044227534729439
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin mined in May of 2009 just moved on the blockchain for the first time. These are among the oldest coins ever moved in history.
 https://x.com/DocumentingBTC/status/2130870360430248135
 
-@DocumentingBTC 2026-12-10 12:19 views=22064
-₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: The first quantum resistant Bitcoin transaction sent on the Lightning Network
-https://x.com/DocumentingBTC/status/2131000796820935134
-
-@BitcoinMagazine 2026-12-10 17:04 views=21419
+@BitcoinMagazine 2026-12-10 17:04 views=22527
 JUST IN: 🇺🇸 U.S. Spot Bitcoin ETFs saw $177.1 million in net inflows yesterday.  The three day winning streak has now recorded a positive $809.3 million 🚀
 https://x.com/BitcoinMagazine/status/2131072680698781751
 
-@pete_rizzo_ 2026-12-10 13:17 views=19801
+@DocumentingBTC 2026-12-10 12:19 views=22320
+₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: The first quantum resistant Bitcoin transaction sent on the Lightning Network
+https://x.com/DocumentingBTC/status/2131000796820935134
+
+@pete_rizzo_ 2026-12-10 13:17 views=21030
 BREAKING: 🇺🇸 $28 BILLION EXCHANGE GIANT COINBASE JUST ANNOUNCED 100% OF THE #BITCOIN THEY HOLD WILL BE QUANTUM RESISTANT BY NEXT MONTH  "THERE IS NO IMMEDIATE RISK, BUT THE TIME TO UPDATE IS NOW"  AMERICA'S LARGEST EXCHA
 https://x.com/pete_rizzo_/status/2131015353450762419
 
-@MartyBent 2026-12-10 15:11 views=19319
+@MartyBent 2026-12-10 15:11 views=19987
 The rapidity with which we went from "AI labs have allegedly discovered a weakness in ECC" to having two very fleshed out bills set to go through the house that would KYC people leveraging open weight models is such an o
 https://x.com/MartyBent/status/2131044207758364999
 
@@ -72,15 +72,15 @@ https://x.com/MartyBent/status/2131044207758364999
 BREAKING: 🇺🇸 GIANT EXCHANGE COINBASE JUST ANNOUNCED YOU CAN NOW EARN UP TO 4% BACK IN #BITCOIN WITH THEIR CREDIT CARD  YOU CAN NOW STACK BTC ON EVERY PURCHASE  THE WORLD’S LARGEST EXCHANGE IS MAKING IT EASIER TO HODL  TH
 https://x.com/pete_rizzo_/status/2130829852517286031
 
+@DocumentingBTC 2026-12-10 17:14 views=14841
+₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin mined in May of 2009 were just sent on the blockchain to more secure wallet addresses by the user. These are some of the oldest coins ever mined in the history of Bitcoin.
+https://x.com/DocumentingBTC/status/2131075123331674358
+
 @TheBlueMatt 2026-12-10 13:40 views=14772
 On why tripwire, Pieter Wuille wrote this:  In our Design for a cryptography upgrade to Bitcoin, many comments question the presence of Tripwire, or the inability to bypass it. I’d like to elaborate on why I feel it is i
 https://x.com/TheBlueMatt/status/2131021259274359142
 
-@DocumentingBTC 2026-12-10 17:14 views=13271
-₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin mined in May of 2009 were just sent on the blockchain to more secure wallet addresses by the user. These are some of the oldest coins ever mined in the history of Bitcoin.
-https://x.com/DocumentingBTC/status/2131075123331674358
-
-@DocumentingBTC 2026-12-10 14:10 views=12553
+@DocumentingBTC 2026-12-10 14:10 views=12782
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Coinbase announces, “We're working to make all our stored Bitcoin quantum-proof by January 19, with 85% of all assets by February 28”
 https://x.com/DocumentingBTC/status/2131028708555477080
 
@@ -92,19 +92,19 @@ https://x.com/Strategy/status/2131057288827826287
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin mined in May of 2009 was just sent on the blockchain. These are some of the oldest coins ever moved in the history of Bitcoin.  The mystery early user holds ~$950M in Bitcoin.
 https://x.com/DocumentingBTC/status/2131023656159686805
 
-@pete_rizzo_ 2026-12-10 15:21 views=11819
+@pete_rizzo_ 2026-12-10 15:21 views=12087
 JUST IN: 🇦🇷 PRESIDENT MILEI JUST SIGNED A LAW BANNING ARGENTINA'S CENTRAL BANK FROM PRINTING MONEY TO PAY THE GOVERNMENT'S BILLS  "WE ARE PUTTING AN END TO A 91-YEAR OLD SCAM"  THE PESO LOST ALMOST ALL ITS VALUE TO THE P
 https://x.com/pete_rizzo_/status/2131046708222038342
+
+@darosior 2026-12-10 16:22 views=11489
+People keep misunderstanding narrow-EC disabling (and Tripwire), and end up making a semantic error in proposing an "opt in Tripwire", which defeats the whole purpose.  I think this was well illustrated in an exchange be
+https://x.com/darosior/status/2131062082070061130
 
 @CaitlinLong_ 2026-12-10 13:58 views=11274
 👀
 https://x.com/CaitlinLong_/status/2131025828884426972
 
-@darosior 2026-12-10 16:22 views=10661
-People keep misunderstanding narrow-EC disabling (and Tripwire), and end up making a semantic error in proposing an "opt in Tripwire", which defeats the whole purpose.  I think this was well illustrated in an exchange be
-https://x.com/darosior/status/2131062082070061130
-
-@DocumentingBTC 2026-12-10 16:01 views=10585
+@DocumentingBTC 2026-12-10 16:01 views=10894
 AI will not hack Bitcoin. It will hack YOU
 https://x.com/DocumentingBTC/status/2131056798761115919
 
@@ -112,23 +112,17 @@ https://x.com/DocumentingBTC/status/2131056798761115919
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Senator Cynthia Lummis introduced the HOLD Act to protect Bitcoin ETF investors, such as BlackRock clients, if the network splits. The bill requires single-asset spot ETP issuers to disclose fork policies and h
 https://x.com/DocumentingBTC/status/2130869433791058360
 
-@peterktodd 2026-12-10 08:30 views=8677
+@peterktodd 2026-12-10 08:30 views=8814
 Good read.  The fact is the NSA is clearly trying to sabotage crypto yet again. There's zero excuses for failing to approve safe hash based signatures for applications where size doesn't matter. There's zero excuses for 
 https://x.com/peterktodd/status/2130943241805603123
 
-@jamesob 2026-12-10 11:10 views=8339
+@jamesob 2026-12-10 11:10 views=8417
 Constructive proof that tripwire is a bad idea:  > proposal ships > most institutional coins migrate to (secp256k1 && SHRINCS) w/ tripwire for ECC > bad actor discovers flaw in SHRINCS, a novel crypto system > keeps it s
 https://x.com/jamesob/status/2130983401486209187
 
+@DocumentingBTC 2026-12-10 17:34 views=8272
+₿BREAKING: Bitcoin exchange ‘River’ reveals they store customer keys in vaults hundreds of feet underground, spread worldwide, surviving AI attacks, power grid failure, and nuclear war.
+https://x.com/DocumentingBTC/status/2131080038498144723
+
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Teslarati 2026-12-09 23:16Z views=25249
-Tesla launches Cybercab in Miami tomorrow
-https://x.com/Teslarati/status/2130803846914199962
-
-@Teslarati 2026-12-10 01:08Z views=21221
-Is anyone with an AI4 Model Y still waiting on FSD v15?
-https://x.com/Teslarati/status/2130831986109350221
-
-@Teslarati 2026-12-10 00:26Z views=8976
-It’s exciting to see another American company taking autonomy seriously Really hopeful Rivian delivers an awesome platform to its customers just like Tesla does with FSD
-https://x.com/Teslarati/status/2130821350432342356
+None.
