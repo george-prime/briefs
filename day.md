@@ -1,7 +1,7 @@
 Tagesbrief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Kurzzeit. What matters in the next hours.
-Updated: 2026-12-10T06:45:06.833Z
+Updated: 2026-12-10T07:00:05.872Z
 
 Topic
 Next hours only. Bitcoin posts cluster on quantum risk, a reported developer response, and a reported old coin move. Tesla stays a separate item.
@@ -36,43 +36,15 @@ https://x.com/pete_rizzo_/status/2130829852517286031
 https://x.com/DocumentingBTC/status/2130869433791058360
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-09 23:44Z views=416026
-🧘‍♀️
-https://x.com/Tesla/status/2130810759110369508
-
-@SawyerMerritt 2026-12-10 02:22Z views=66871
-Unsupervised Cybercab V1.5 robotaxi spotted on the highway tonight in Miami. These Cybercabs have Starlinks integrated into them. Rides go live tomorrow. https://t.co/B9iDyfvj2H
-https://x.com/SawyerMerritt/status/2130850615488094244
-
-@SawyerMerritt 2026-12-10 02:03Z views=65963
-So is Ron DeSantis a Tesla influencer now? 😂
-https://x.com/SawyerMerritt/status/2130845878227210448
-
-@SawyerMerritt 2026-12-10 00:01Z views=61134
-Cybercab rides officially go live in Miami tomorrow for the public! No steering wheel, no pedals, fully autonomous. Anybody can request a ride within the service area. https://t.co/wI3CYD8Umu
-https://x.com/SawyerMerritt/status/2130815004324556930
-
-@SawyerMerritt 2026-12-10 05:21Z views=53276
-I gotta hand it to SpaceX’s @riley_trett43. He’s doing an incredible job tonight answering questions about SpaceX’s proposed $50+ billion supercomputing campus to Arizona’s Cochise County Planning and Zoning Commission. One of the commission members didn’t understand that the https://t.co/hOMyZCOv0L
-https://x.com/SawyerMerritt/status/2130895607824830641
-
-@SawyerMerritt 2026-12-10 04:47Z views=50722
-Looks like early access Cybercab rides have already started in Miami. Camilla Araujo, who has 27 million followers across all platforms, got to ride in one early. "This is insane. It's so sleek. Dude, it signs in to your actual Apple account! This is wild." Rides go live for
-https://x.com/SawyerMerritt/status/2130887123444117632
-
-@SawyerMerritt 2026-12-10 06:04Z views=17313
-Cochise County, Arizona commission board member defended @elonmusk and SpaceX's proposed $50+ billion supercomputing campus tonight: "I have to respect anybody who can start with nothing and rise to the point that he did. The proposed campus offer Cochise County a once in a https://t.co/BolVNFjqJr
-https://x.com/SawyerMerritt/status/2130906422367924628
-
-@Teslarati 2026-12-10 01:08Z views=13689
-Is anyone with an AI4 Model Y still waiting on FSD v15?
-https://x.com/Teslarati/status/2130831986109350221
-
-@Teslarati 2026-12-09 23:16Z views=13611
+@Teslarati 2026-12-09 23:16Z views=13846
 Tesla launches Cybercab in Miami tomorrow
 https://x.com/Teslarati/status/2130803846914199962
 
-@DriveTeslaca 2026-12-10 00:55Z views=8495
+@Teslarati 2026-12-10 01:08Z views=13799
+Is anyone with an AI4 Model Y still waiting on FSD v15?
+https://x.com/Teslarati/status/2130831986109350221
+
+@DriveTeslaca 2026-12-10 00:55Z views=8569
 FSD v15 now on Model 3 too! https://t.co/pBN2HTXMs6
 https://x.com/DriveTeslaca/status/2130828664820654306
 
