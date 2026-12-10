@@ -33,6 +33,31 @@ Rizzo's HODL wording and a cut off post. The Tesla emoji. The DeSantis joke. Inf
 Open questions
 Did the May 2009 coins move, and in what size. Is the HOLD Act introduced in the form described. Is the Coinbase 4% back live, and on what terms. Do Cybercab rides open to the public in Miami tomorrow, or only early access.
 
+
+Hooks
+52 accounts watched, all at or under 1000 followers. A hook is an own post from this week with at least 900 views. Replies do not count.
+
+Question, then a side to pick: https://x.com/100xdump/status/2130302169031254131 41076 views. All savings in Bitcoin. Madness or genius?
+
+Dated list of public calls: https://x.com/TrueBiasDE/status/2130725411931763013 22038 views. KryptoWolf statements, July to December.
+
+Friend bought, then the question: https://x.com/21kjell/status/2130006209839169598 5130 views. 300 euro a month. Did he time it well?
+
+Three-line flip over a quote: https://x.com/DarikFritzsche/status/2130727412174291294 4247 views. Quote: https://x.com/TrueBiasDE/status/2130725411931763013
+
+Guest plus a link: https://x.com/TriangleTradeTM/status/2130320602904879376 2377 views. Not a Bitcoin text.
+
+Fed list, four posts: https://x.com/Sanctis_Crypto/status/2130519920152588501 2368 views. Also 1878, 1198, and 910 views on the same rate story.
+
+Chart question plus two targets: https://x.com/FinanzRodeo/status/2130005390729359727 1461 views. Bullish or not. 50000 or 40000.
+
+Scene, then the quote: https://x.com/21kjell/status/2130227263836737730 1157 views. A colleague calls Bitcoin gambling.
+
+Product list: https://x.com/TrueBiasDE/status/2130783544167252194 1144 views. Check the influencers you rely on.
+
+Own buy prices, then the question: https://x.com/DarikFritzsche/status/2130365886024568895 1025 views. Average 59045. Is selling the relief dumb?
+
+
 Viral posts:
 Bitcoin viral originals since 2026-12-10, views at least 8000:
 @BitcoinMagazine 2026-12-10 12:04 views=33306
