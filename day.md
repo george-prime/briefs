@@ -1,7 +1,7 @@
 Tagesbrief
 Window start: 2026-12-10 Europe/Zurich
 Horizon: Kurzzeit. What matters in the next hours.
-Updated: 2026-12-10T10:00:05.969Z
+Updated: 2026-12-10T10:15:05.858Z
 
 Topic
 Kurzzeit: next hours only. Supplied posts only. Claims reported, not verified.
@@ -36,7 +36,7 @@ https://x.com/pete_rizzo_/status/2130829852517286031
 https://x.com/DocumentingBTC/status/2130869433791058360
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@DriveTeslaca 2026-12-10 00:55Z views=9447
+@DriveTeslaca 2026-12-10 00:55Z views=9511
 FSD v15 now on Model 3 too! https://t.co/pBN2HTXMs6
 https://x.com/DriveTeslaca/status/2130828664820654306
 
