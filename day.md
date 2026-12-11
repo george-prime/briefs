@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-11 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-11T19:30:05.886Z
+Updated: 2026-12-11T19:45:05.787Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -17,17 +17,17 @@ Bitcoin viral originals since 2026-12-11, views at least 8000:
 Bitcoin is secure. Worry about everything else.
 https://x.com/saylor/status/2131387588422291860
 
-@DocumentingBTC 2026-12-11 17:44 views=69966
+@DocumentingBTC 2026-12-11 17:44 views=85967
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bill Gates says AI has made it possible to break into Bitcoin’s cryptographic algorithms.
 https://x.com/DocumentingBTC/status/2131445082502914156
+
+@DocumentingBTC 2026-12-11 15:19 views=48736
+₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: The first quantum resistant multi-signature Bitcoin transaction has been sent.
+https://x.com/DocumentingBTC/status/2131408545891639517
 
 @Excellion 2026-12-11 01:52 views=48592
 If Ledger had implemented Anti-Exfil (from @Blockstream in 2021) in their Bitcoin app before 2.6.0 (released Nov 2026), it wouldn’t have leaked Taproot keys via raw TRNG nonces. Update to 2.6.0+ and move bc1p funds to a 
 https://x.com/Excellion/status/2131205348304285842
-
-@DocumentingBTC 2026-12-11 15:19 views=47873
-₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: The first quantum resistant multi-signature Bitcoin transaction has been sent.
-https://x.com/DocumentingBTC/status/2131408545891639517
 
 @BitcoinMagazine 2026-12-11 12:51 views=47048
 JUST IN: 🇺🇸 BlackRock bought nearly 5,000 BTC worth $237.6 million for its spot Bitcoin ETF over the last 3 days 👀  The world’s largest asset manager is grabbing cheap sats 🚀
@@ -37,7 +37,7 @@ https://x.com/BitcoinMagazine/status/2131371416419442733
 Sadly it seems this was indeed the next attack.  Ledger’s Bitcoin app used raw TRNG nonces for Taproot instead of BIP-340 synthetic nonces. The bias let attackers recover the private key. Anti-Exfil would’ve prevented it
 https://x.com/Excellion/status/2131208451380678912
 
-@BitcoinMagazine 2026-12-11 15:02 views=36253
+@BitcoinMagazine 2026-12-11 15:02 views=36869
 JUST IN: Ledger says taproot accounts that sent Bitcoin using its Bitcoin app before version 2.6.0 may be at risk and urges affected users to move funds today.
 https://x.com/BitcoinMagazine/status/2131404227486564677
 
@@ -45,11 +45,11 @@ https://x.com/BitcoinMagazine/status/2131404227486564677
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin developers publish new code to secure the blockchain from quantum computers.
 https://x.com/DocumentingBTC/status/2131191131639828822
 
-@BitcoinMagazine 2026-12-11 17:38 views=30135
+@BitcoinMagazine 2026-12-11 17:38 views=31296
 NEW: Bill Gates says AI has “made it possible” to break into Bitcoin’s algorithm…  Meanwhile, the US government says recent AI advances “do not present an immediate and widespread threat” 🤔
 https://x.com/BitcoinMagazine/status/2131443469398991314
 
-@adam3us 2026-12-11 13:47 views=30020
+@adam3us 2026-12-11 13:47 views=30364
 new draft paper "Hologram ZK-based rescue for Casascius coins" from @blksresearch @blockstream research by @olkurbatov @DmKjUA @kravchenkopo on how to reclaim UTXOs with ZKP proof of knowledge of the minikey (physical bi
 https://x.com/adam3us/status/2131385366766661648
 
@@ -65,7 +65,7 @@ https://x.com/BitcoinMagazine/status/2131428103562142065
 JUST IN: Michael Saylor says "Bitcoin is secure. Worry about everything else." 👀
 https://x.com/BitcoinMagazine/status/2131392989402443781
 
-@APompliano 2026-12-11 18:19 views=18375
+@APompliano 2026-12-11 18:19 views=20115
 Bitcoin is the same asset it was a year ago.  The macro environment, AI industry, and public narratives have changed, but bitcoin is still producing block-after-block.  Anyone who liked it at $125,000 should love it at $
 https://x.com/APompliano/status/2131453870761017534
 
@@ -73,13 +73,13 @@ https://x.com/APompliano/status/2131453870761017534
 BREAKING: BILLIONAIRE JACK DORSEY JUST SAID $40 BILLION BLOCK WILL ACTIVELY HELP UPGRADE #BITCOIN FOR QUANTUM  “WE WILL EVALUATE NEW RESEARCH AND SUPPORT RESPONSIBLE UPGRADES”  BLOCK IS AS WE SPEAK ASSISTING EFFORTS TO P
 https://x.com/pete_rizzo_/status/2131188912366166016
 
+@Strategy 2026-12-11 15:05 views=16883
+Strategy found Bitcoin in 2020 amid fear, uncertainty, and doubt. $MSTR
+https://x.com/Strategy/status/2131405099276665126
+
 @BitcoinMagazine 2026-12-11 18:11 views=16775
 JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀  Developers are moving with insane speed 👏
 https://x.com/BitcoinMagazine/status/2131451916903133642
-
-@Strategy 2026-12-11 15:05 views=16549
-Strategy found Bitcoin in 2020 amid fear, uncertainty, and doubt. $MSTR
-https://x.com/Strategy/status/2131405099276665126
 
 @DocumentingBTC 2026-12-11 11:59 views=15804
 The CRAZY reason AI might not hack Bitcoin
@@ -93,15 +93,15 @@ https://x.com/pete_rizzo_/status/2131361326903525521
 LIVE: BTC Faces Record 10th Straight Down Week, Devs Accelerate Post-Quantum Proposal | BMTV Dec. 11, 2026 https://x.com/i/broadcasts/2nQXXLrmblgKLa
 https://x.com/BitcoinMagazine/status/2131398970148573336
 
-@jackmallers 2026-12-11 17:57 views=14736
+@jackmallers 2026-12-11 17:57 views=15461
 The Fed hiked rates. We passed it straight back to Bitcoiners.  @Strike now pays 3.85% on cash, paid in bitcoin or dollars. Individuals and businesses.  If the Fed is going to make massive policy errors, we might as well
 https://x.com/jackmallers/status/2131448192105406578
 
-@BitBoxSwiss 2026-12-11 08:42 views=12175
+@BitBoxSwiss 2026-12-11 08:42 views=12324
 We can confirm that BitBox devices are not affected by what appears to be a Taproot related security issue in another manufacturers hardware wallets.
 https://x.com/BitBoxSwiss/status/2131308523342516437
 
-@dotkrueger 2026-12-11 16:12 views=11824
+@dotkrueger 2026-12-11 16:12 views=12202
 Whether you personally like it or not, Bitcoin will upgrade.   The custodians, exchanges, miners and devs will endorse.  This is going to happen.
 https://x.com/dotkrueger/status/2131421800466960751
 
@@ -113,7 +113,7 @@ https://x.com/pete_rizzo_/status/2131224955698176437
 2 months to flatten the elliptic curve. 🫠
 https://x.com/lopp/status/2131376859753390477
 
-@TFTC21 2026-12-11 16:33 views=10053
+@TFTC21 2026-12-11 16:33 views=10138
 LIVE: Bitcoin's Curve Ball | Rabbit Hole Recap at PubKey w/ @MartyBent, @tpacchia, @intangiblecoins & @Rob1Ham https://x.com/i/broadcasts/2brvmQEaoZbbaX
 https://x.com/TFTC21/status/2131427184359145514
 
@@ -126,50 +126,46 @@ URGENT: 🚨 Security warning for Ledger users storing Bitcoin in a taproot (bc1
 https://x.com/SimplyBitcoin/status/2131226009907196195
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-10 23:24Z views=588652
-See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
-https://x.com/Tesla/status/2131168125748216296
-
-@SawyerMerritt 2026-12-10 23:43Z views=120049
+@SawyerMerritt 2026-12-10 23:43Z views=120360
 New details about Tesla’s Cybercab rollout in Miami were revealed at tonight’s launch party: • There are currently 200 Cybercabs in the active fleet in Miami, with another ~100 being added tomorrow (300 total). • Thousands more will be added in the coming months • Tesla is
 https://x.com/SawyerMerritt/status/2131172877269348369
 
-@SawyerMerritt 2026-12-10 23:19Z views=91709
+@SawyerMerritt 2026-12-10 23:19Z views=92006
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
 
-@SawyerMerritt 2026-12-11 14:36Z views=57304
+@SawyerMerritt 2026-12-11 14:36Z views=58519
 The first Cybercab deliveries to customers for personal use are around the corner!
 https://x.com/SawyerMerritt/status/2131397786151288848
 
-@SawyerMerritt 2026-12-11 01:41Z views=57180
+@SawyerMerritt 2026-12-11 01:41Z views=57394
 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 https://x.com/SawyerMerritt/status/2131202658601967660
 
-@SawyerMerritt 2026-12-11 04:29Z views=53075
+@SawyerMerritt 2026-12-11 04:29Z views=53251
 Tesla’s Robotaxi app is now ranked #1 in the Travel category on Apple’s App Store in the U.S. following today’s launch of Cybercab rides in Miami. https://t.co/Cs92LUAtgi
 https://x.com/SawyerMerritt/status/2131244917993222234
 
-@SawyerMerritt 2026-12-11 18:16Z views=46651
+@SawyerMerritt 2026-12-11 18:16Z views=53022
 Elon on the New York Post report today that said he wanted a large premium for Tesla and a discount for SpaceX in the merger negotiations:
 https://x.com/SawyerMerritt/status/2131453151102243009
 
-@SawyerMerritt 2026-12-11 17:51Z views=45325
+@SawyerMerritt 2026-12-11 17:51Z views=48377
 Cybercab production is cooking right now https://t.co/Bi73GXzi8j
 https://x.com/SawyerMerritt/status/2131446707921834416
 
-@Teslarati 2026-12-11 03:11Z views=13162
+@Teslarati 2026-12-11 03:11Z views=13232
 I'd really love a Free Roam mode with FSD that lets us control upcoming Navigation with Grok via voice. Sometimes I just really want to sit in my Tesla and have it drive me around, vibe out to music and the ambient lighting
 https://x.com/Teslarati/status/2131225235470836108
 
-@Teslarati 2026-12-11 15:05Z views=10085
+@Teslarati 2026-12-11 15:05Z views=10280
 Looks like there was a Tesla Cybercab in an accident last night Here’s images of the accident scene; no details have been released https://t.co/uytbuOu9xM
 https://x.com/Teslarati/status/2131405108756050146
 
-@Teslarati 2026-12-10 23:24Z views=9767
+@Teslarati 2026-12-10 23:24Z views=9813
 Teslas are the safest cars in the world!
 https://x.com/Teslarati/status/2131168283462078876
 
-@Teslarati 2026-12-11 15:21Z views=8546
+@Teslarati 2026-12-11 15:21Z views=8751
 Mixing it up this morning and trying out Map View on Tesla FSD v15.0.3 https://t.co/octPt5nAlv
 https://x.com/Teslarati/status/2131409121769644530
