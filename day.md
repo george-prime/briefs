@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-11 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-11T15:00:06.837Z
+Updated: 2026-12-11T15:15:06.267Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -13,6 +13,10 @@ Open questions: Which app versions and which bc1p funds are exposed? Does an upd
 
 Viral posts:
 Bitcoin viral originals since 2026-12-11, views at least 8000:
+@saylor 2026-12-11 13:56 views=208786
+Bitcoin is secure. Worry about everything else.
+https://x.com/saylor/status/2131387588422291860
+
 @Excellion 2026-12-11 01:52 views=48592
 If Ledger had implemented Anti-Exfil (from @Blockstream in 2021) in their Bitcoin app before 2.6.0 (released Nov 2026), it wouldn’t have leaked Taproot keys via raw TRNG nonces. Update to 2.6.0+ and move bc1p funds to a 
 https://x.com/Excellion/status/2131205348304285842
@@ -49,7 +53,7 @@ https://x.com/BitcoinMagazine/status/2131398970148573336
 JUST IN: OVER 4,000 QUANTUM-SAFE #BITCOIN TRANSACTIONS HAVE NOW BEEN CONFIRMED ON THE BLOCKCHAIN   NO SOFT FORK OR UPGRADE REQUIRED  THE QUANTUM THREAT IS DIMINISHING BY THE DAY  DON’T BELIEVE THE FUD. HODL 🔥
 https://x.com/pete_rizzo_/status/2131224955698176437
 
-@BitBoxSwiss 2026-12-11 08:42 views=9402
+@BitBoxSwiss 2026-12-11 08:42 views=9677
 We can confirm that BitBox devices are not affected by what appears to be a Taproot related security issue in another manufacturers hardware wallets.
 https://x.com/BitBoxSwiss/status/2131308523342516437
 
@@ -62,42 +66,42 @@ URGENT: 🚨 Security warning for Ledger users storing Bitcoin in a taproot (bc1
 https://x.com/SimplyBitcoin/status/2131226009907196195
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-10 23:24Z views=492169
+@Tesla 2026-12-10 23:24Z views=498009
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@SawyerMerritt 2026-12-10 23:43Z views=111423
+@SawyerMerritt 2026-12-10 23:43Z views=112096
 New details about Tesla’s Cybercab rollout in Miami were revealed at tonight’s launch party: • There are currently 200 Cybercabs in the active fleet in Miami, with another ~100 being added tomorrow (300 total). • Thousands more will be added in the coming months • Tesla is
 https://x.com/SawyerMerritt/status/2131172877269348369
 
-@SawyerMerritt 2026-12-10 23:19Z views=83792
+@SawyerMerritt 2026-12-10 23:19Z views=84477
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
 
-@SawyerMerritt 2026-12-11 01:41Z views=52367
+@SawyerMerritt 2026-12-11 01:41Z views=52748
 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 https://x.com/SawyerMerritt/status/2131202658601967660
 
-@SawyerMerritt 2026-12-11 04:29Z views=46716
+@SawyerMerritt 2026-12-11 04:29Z views=47239
 Tesla’s Robotaxi app is now ranked #1 in the Travel category on Apple’s App Store in the U.S. following today’s launch of Cybercab rides in Miami. https://t.co/Cs92LUAtgi
 https://x.com/SawyerMerritt/status/2131244917993222234
 
-@DriveTeslaca 2026-12-10 23:10Z views=19349
-Tesla Adds New Phone Key Security Feature to Prevent Vehicle Theft https://t.co/79TBFbRdMu
-https://x.com/DriveTeslaca/status/2131164620760981890
-
-@SawyerMerritt 2026-12-11 14:36Z views=16515
+@SawyerMerritt 2026-12-11 14:36Z views=22584
 The first Cybercab deliveries to customers for personal use are around the corner!
 https://x.com/SawyerMerritt/status/2131397786151288848
 
-@Teslarati 2026-12-11 03:11Z views=11260
+@DriveTeslaca 2026-12-10 23:10Z views=19452
+Tesla Adds New Phone Key Security Feature to Prevent Vehicle Theft https://t.co/79TBFbRdMu
+https://x.com/DriveTeslaca/status/2131164620760981890
+
+@Teslarati 2026-12-11 03:11Z views=11411
 I'd really love a Free Roam mode with FSD that lets us control upcoming Navigation with Grok via voice. Sometimes I just really want to sit in my Tesla and have it drive me around, vibe out to music and the ambient lighting
 https://x.com/Teslarati/status/2131225235470836108
 
-@Teslarati 2026-12-10 23:20Z views=9983
+@Teslarati 2026-12-10 23:20Z views=10041
 🚨 Tesla has included this new Passport in the app that recaps your year Here’s mine: https://t.co/Gz0xelwEwl
 https://x.com/Teslarati/status/2131167304251478388
 
-@Teslarati 2026-12-10 23:24Z views=9003
+@Teslarati 2026-12-10 23:24Z views=9095
 Teslas are the safest cars in the world!
 https://x.com/Teslarati/status/2131168283462078876
