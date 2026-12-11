@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-11 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-11T14:45:06.407Z
+Updated: 2026-12-11T15:00:06.837Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -17,6 +17,10 @@ Bitcoin viral originals since 2026-12-11, views at least 8000:
 If Ledger had implemented Anti-Exfil (from @Blockstream in 2021) in their Bitcoin app before 2.6.0 (released Nov 2026), it wouldn’t have leaked Taproot keys via raw TRNG nonces. Update to 2.6.0+ and move bc1p funds to a 
 https://x.com/Excellion/status/2131205348304285842
 
+@BitcoinMagazine 2026-12-11 12:51 views=47048
+JUST IN: 🇺🇸 BlackRock bought nearly 5,000 BTC worth $237.6 million for its spot Bitcoin ETF over the last 3 days 👀  The world’s largest asset manager is grabbing cheap sats 🚀
+https://x.com/BitcoinMagazine/status/2131371416419442733
+
 @Excellion 2026-12-11 02:04 views=40323
 Sadly it seems this was indeed the next attack.  Ledger’s Bitcoin app used raw TRNG nonces for Taproot instead of BIP-340 synthetic nonces. The bias let attackers recover the private key. Anti-Exfil would’ve prevented it
 https://x.com/Excellion/status/2131208451380678912
@@ -25,15 +29,27 @@ https://x.com/Excellion/status/2131208451380678912
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin developers publish new code to secure the blockchain from quantum computers.
 https://x.com/DocumentingBTC/status/2131191131639828822
 
+@BitcoinMagazine 2026-12-11 13:45 views=28189
+JUST IN: World's largest crypto exchange Binance says "there is no public evidence that today's quantum computers can break the signatures that secure Bitcoin" 👀  "Users do not need to move their assets"
+https://x.com/BitcoinMagazine/status/2131384841950077192
+
+@BitcoinMagazine 2026-12-11 14:17 views=20657
+JUST IN: Michael Saylor says "Bitcoin is secure. Worry about everything else." 👀
+https://x.com/BitcoinMagazine/status/2131392989402443781
+
 @pete_rizzo_ 2026-12-11 00:46 views=17967
 BREAKING: BILLIONAIRE JACK DORSEY JUST SAID $40 BILLION BLOCK WILL ACTIVELY HELP UPGRADE #BITCOIN FOR QUANTUM  “WE WILL EVALUATE NEW RESEARCH AND SUPPORT RESPONSIBLE UPGRADES”  BLOCK IS AS WE SPEAK ASSISTING EFFORTS TO P
 https://x.com/pete_rizzo_/status/2131188912366166016
+
+@BitcoinMagazine 2026-12-11 14:41 views=15532
+LIVE: BTC Faces Record 10th Straight Down Week, Devs Accelerate Post-Quantum Proposal | BMTV Dec. 11, 2026 https://x.com/i/broadcasts/2nQXXLrmblgKLa
+https://x.com/BitcoinMagazine/status/2131398970148573336
 
 @pete_rizzo_ 2026-12-11 03:10 views=10674
 JUST IN: OVER 4,000 QUANTUM-SAFE #BITCOIN TRANSACTIONS HAVE NOW BEEN CONFIRMED ON THE BLOCKCHAIN   NO SOFT FORK OR UPGRADE REQUIRED  THE QUANTUM THREAT IS DIMINISHING BY THE DAY  DON’T BELIEVE THE FUD. HODL 🔥
 https://x.com/pete_rizzo_/status/2131224955698176437
 
-@BitBoxSwiss 2026-12-11 08:42 views=9146
+@BitBoxSwiss 2026-12-11 08:42 views=9402
 We can confirm that BitBox devices are not affected by what appears to be a Taproot related security issue in another manufacturers hardware wallets.
 https://x.com/BitBoxSwiss/status/2131308523342516437
 
@@ -46,42 +62,42 @@ URGENT: 🚨 Security warning for Ledger users storing Bitcoin in a taproot (bc1
 https://x.com/SimplyBitcoin/status/2131226009907196195
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-10 23:24Z views=486448
+@Tesla 2026-12-10 23:24Z views=492169
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@SawyerMerritt 2026-12-10 23:43Z views=110731
+@SawyerMerritt 2026-12-10 23:43Z views=111423
 New details about Tesla’s Cybercab rollout in Miami were revealed at tonight’s launch party: • There are currently 200 Cybercabs in the active fleet in Miami, with another ~100 being added tomorrow (300 total). • Thousands more will be added in the coming months • Tesla is
 https://x.com/SawyerMerritt/status/2131172877269348369
 
-@SawyerMerritt 2026-12-10 23:19Z views=83112
+@SawyerMerritt 2026-12-10 23:19Z views=83792
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
 
-@SawyerMerritt 2026-12-11 01:41Z views=52061
+@SawyerMerritt 2026-12-11 01:41Z views=52367
 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 https://x.com/SawyerMerritt/status/2131202658601967660
 
-@SawyerMerritt 2026-12-11 04:29Z views=46232
+@SawyerMerritt 2026-12-11 04:29Z views=46716
 Tesla’s Robotaxi app is now ranked #1 in the Travel category on Apple’s App Store in the U.S. following today’s launch of Cybercab rides in Miami. https://t.co/Cs92LUAtgi
 https://x.com/SawyerMerritt/status/2131244917993222234
 
-@DriveTeslaca 2026-12-10 23:10Z views=19253
+@DriveTeslaca 2026-12-10 23:10Z views=19349
 Tesla Adds New Phone Key Security Feature to Prevent Vehicle Theft https://t.co/79TBFbRdMu
 https://x.com/DriveTeslaca/status/2131164620760981890
 
-@Teslarati 2026-12-11 03:11Z views=11135
-I'd really love a Free Roam mode with FSD that lets us control upcoming Navigation with Grok via voice. Sometimes I just really want to sit in my Tesla and have it drive me around, vibe out to music and the ambient lighting
-https://x.com/Teslarati/status/2131225235470836108
-
-@Teslarati 2026-12-10 23:20Z views=9927
-🚨 Tesla has included this new Passport in the app that recaps your year Here’s mine: https://t.co/Gz0xelwEwl
-https://x.com/Teslarati/status/2131167304251478388
-
-@SawyerMerritt 2026-12-11 14:36Z views=9126
+@SawyerMerritt 2026-12-11 14:36Z views=16515
 The first Cybercab deliveries to customers for personal use are around the corner!
 https://x.com/SawyerMerritt/status/2131397786151288848
 
-@Teslarati 2026-12-10 23:24Z views=8968
+@Teslarati 2026-12-11 03:11Z views=11260
+I'd really love a Free Roam mode with FSD that lets us control upcoming Navigation with Grok via voice. Sometimes I just really want to sit in my Tesla and have it drive me around, vibe out to music and the ambient lighting
+https://x.com/Teslarati/status/2131225235470836108
+
+@Teslarati 2026-12-10 23:20Z views=9983
+🚨 Tesla has included this new Passport in the app that recaps your year Here’s mine: https://t.co/Gz0xelwEwl
+https://x.com/Teslarati/status/2131167304251478388
+
+@Teslarati 2026-12-10 23:24Z views=9003
 Teslas are the safest cars in the world!
 https://x.com/Teslarati/status/2131168283462078876
