@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-11 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-11T16:15:06.404Z
+Updated: 2026-12-11T16:30:06.870Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -37,11 +37,11 @@ https://x.com/DocumentingBTC/status/2131191131639828822
 JUST IN: World's largest crypto exchange Binance says "there is no public evidence that today's quantum computers can break the signatures that secure Bitcoin" 👀  "Users do not need to move their assets"
 https://x.com/BitcoinMagazine/status/2131384841950077192
 
-@BitcoinMagazine 2026-12-11 15:02 views=26425
+@BitcoinMagazine 2026-12-11 15:02 views=27548
 JUST IN: Ledger says taproot accounts that sent Bitcoin using its Bitcoin app before version 2.6.0 may be at risk and urges affected users to move funds today.
 https://x.com/BitcoinMagazine/status/2131404227486564677
 
-@adam3us 2026-12-11 13:47 views=24569
+@adam3us 2026-12-11 13:47 views=25130
 new draft paper "Hologram ZK-based rescue for Casascius coins" from @blksresearch @blockstream research by @olkurbatov @DmKjUA @kravchenkopo on how to reclaim UTXOs with ZKP proof of knowledge of the minikey (physical bi
 https://x.com/adam3us/status/2131385366766661648
 
@@ -57,7 +57,7 @@ https://x.com/pete_rizzo_/status/2131188912366166016
 LIVE: BTC Faces Record 10th Straight Down Week, Devs Accelerate Post-Quantum Proposal | BMTV Dec. 11, 2026 https://x.com/i/broadcasts/2nQXXLrmblgKLa
 https://x.com/BitcoinMagazine/status/2131398970148573336
 
-@Strategy 2026-12-11 15:05 views=11062
+@Strategy 2026-12-11 15:05 views=11660
 Strategy found Bitcoin in 2020 amid fear, uncertainty, and doubt. $MSTR
 https://x.com/Strategy/status/2131405099276665126
 
@@ -65,7 +65,7 @@ https://x.com/Strategy/status/2131405099276665126
 JUST IN: OVER 4,000 QUANTUM-SAFE #BITCOIN TRANSACTIONS HAVE NOW BEEN CONFIRMED ON THE BLOCKCHAIN   NO SOFT FORK OR UPGRADE REQUIRED  THE QUANTUM THREAT IS DIMINISHING BY THE DAY  DON’T BELIEVE THE FUD. HODL 🔥
 https://x.com/pete_rizzo_/status/2131224955698176437
 
-@BitBoxSwiss 2026-12-11 08:42 views=10397
+@BitBoxSwiss 2026-12-11 08:42 views=10532
 We can confirm that BitBox devices are not affected by what appears to be a Taproot related security issue in another manufacturers hardware wallets.
 https://x.com/BitBoxSwiss/status/2131308523342516437
 
@@ -78,38 +78,38 @@ URGENT: 🚨 Security warning for Ledger users storing Bitcoin in a taproot (bc1
 https://x.com/SimplyBitcoin/status/2131226009907196195
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-10 23:24Z views=523103
+@Tesla 2026-12-10 23:24Z views=528486
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@SawyerMerritt 2026-12-10 23:43Z views=114453
+@SawyerMerritt 2026-12-10 23:43Z views=114902
 New details about Tesla’s Cybercab rollout in Miami were revealed at tonight’s launch party: • There are currently 200 Cybercabs in the active fleet in Miami, with another ~100 being added tomorrow (300 total). • Thousands more will be added in the coming months • Tesla is
 https://x.com/SawyerMerritt/status/2131172877269348369
 
-@SawyerMerritt 2026-12-10 23:19Z views=86583
+@SawyerMerritt 2026-12-10 23:19Z views=87131
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
 
-@SawyerMerritt 2026-12-11 01:41Z views=53822
+@SawyerMerritt 2026-12-11 01:41Z views=54082
 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 https://x.com/SawyerMerritt/status/2131202658601967660
 
-@SawyerMerritt 2026-12-11 04:29Z views=48937
+@SawyerMerritt 2026-12-11 04:29Z views=49313
 Tesla’s Robotaxi app is now ranked #1 in the Travel category on Apple’s App Store in the U.S. following today’s launch of Cybercab rides in Miami. https://t.co/Cs92LUAtgi
 https://x.com/SawyerMerritt/status/2131244917993222234
 
-@SawyerMerritt 2026-12-11 14:36Z views=36921
+@SawyerMerritt 2026-12-11 14:36Z views=39109
 The first Cybercab deliveries to customers for personal use are around the corner!
 https://x.com/SawyerMerritt/status/2131397786151288848
 
-@Teslarati 2026-12-11 03:11Z views=11879
+@Teslarati 2026-12-11 03:11Z views=12010
 I'd really love a Free Roam mode with FSD that lets us control upcoming Navigation with Grok via voice. Sometimes I just really want to sit in my Tesla and have it drive me around, vibe out to music and the ambient lighting
 https://x.com/Teslarati/status/2131225235470836108
 
-@Teslarati 2026-12-10 23:20Z views=10238
+@Teslarati 2026-12-10 23:20Z views=10287
 🚨 Tesla has included this new Passport in the app that recaps your year Here’s mine: https://t.co/Gz0xelwEwl
 https://x.com/Teslarati/status/2131167304251478388
 
-@Teslarati 2026-12-10 23:24Z views=9304
+@Teslarati 2026-12-10 23:24Z views=9344
 Teslas are the safest cars in the world!
 https://x.com/Teslarati/status/2131168283462078876
