@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-11 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-11T04:30:06.091Z
+Updated: 2026-12-11T04:45:06.254Z
 
 Analysis
 Topic
@@ -27,22 +27,26 @@ Bitcoin viral originals since 2026-12-11, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-10 23:24Z views=255450
+@Tesla 2026-12-10 23:24Z views=262541
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@SawyerMerritt 2026-12-10 23:43Z views=74826
+@SawyerMerritt 2026-12-10 23:43Z views=76099
 New details about Tesla’s Cybercab rollout in Miami were revealed at tonight’s launch party: • There are currently 200 Cybercabs in the active fleet in Miami, with another ~100 being added tomorrow (300 total). • Thousands more will be added in the coming months • Tesla is
 https://x.com/SawyerMerritt/status/2131172877269348369
 
-@SawyerMerritt 2026-12-10 23:19Z views=60168
+@SawyerMerritt 2026-12-10 23:19Z views=61109
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
 
-@SawyerMerritt 2026-12-11 01:41Z views=35578
+@SawyerMerritt 2026-12-11 01:41Z views=36340
 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 https://x.com/SawyerMerritt/status/2131202658601967660
 
-@DriveTeslaca 2026-12-10 23:10Z views=14343
+@DriveTeslaca 2026-12-10 23:10Z views=14668
 Tesla Adds New Phone Key Security Feature to Prevent Vehicle Theft https://t.co/79TBFbRdMu
 https://x.com/DriveTeslaca/status/2131164620760981890
+
+@SawyerMerritt 2026-12-11 04:29Z views=9315
+Tesla’s Robotaxi app is now ranked #1 in the Travel category on Apple’s App Store in the U.S. following today’s launch of Cybercab rides in Miami. https://t.co/Cs92LUAtgi
+https://x.com/SawyerMerritt/status/2131244917993222234
