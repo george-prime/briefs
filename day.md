@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-11 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-11T13:15:05.570Z
+Updated: 2026-12-11T13:30:05.841Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -42,38 +42,38 @@ URGENT: 🚨 Security warning for Ledger users storing Bitcoin in a taproot (bc1
 https://x.com/SimplyBitcoin/status/2131226009907196195
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-10 23:24Z views=450810
+@Tesla 2026-12-10 23:24Z views=457040
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@SawyerMerritt 2026-12-10 23:43Z views=106152
+@SawyerMerritt 2026-12-10 23:43Z views=106864
 New details about Tesla’s Cybercab rollout in Miami were revealed at tonight’s launch party: • There are currently 200 Cybercabs in the active fleet in Miami, with another ~100 being added tomorrow (300 total). • Thousands more will be added in the coming months • Tesla is
 https://x.com/SawyerMerritt/status/2131172877269348369
 
-@SawyerMerritt 2026-12-10 23:19Z views=78884
+@SawyerMerritt 2026-12-10 23:19Z views=79470
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
 
-@SawyerMerritt 2026-12-11 01:41Z views=50001
+@SawyerMerritt 2026-12-11 01:41Z views=50369
 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 https://x.com/SawyerMerritt/status/2131202658601967660
 
-@SawyerMerritt 2026-12-11 04:29Z views=42621
+@SawyerMerritt 2026-12-11 04:29Z views=43244
 Tesla’s Robotaxi app is now ranked #1 in the Travel category on Apple’s App Store in the U.S. following today’s launch of Cybercab rides in Miami. https://t.co/Cs92LUAtgi
 https://x.com/SawyerMerritt/status/2131244917993222234
 
-@DriveTeslaca 2026-12-10 23:10Z views=18644
+@DriveTeslaca 2026-12-10 23:10Z views=18728
 Tesla Adds New Phone Key Security Feature to Prevent Vehicle Theft https://t.co/79TBFbRdMu
 https://x.com/DriveTeslaca/status/2131164620760981890
 
-@Teslarati 2026-12-11 03:11Z views=10321
+@Teslarati 2026-12-11 03:11Z views=10457
 I'd really love a Free Roam mode with FSD that lets us control upcoming Navigation with Grok via voice. Sometimes I just really want to sit in my Tesla and have it drive me around, vibe out to music and the ambient lighting
 https://x.com/Teslarati/status/2131225235470836108
 
-@Teslarati 2026-12-10 23:20Z views=9487
+@Teslarati 2026-12-10 23:20Z views=9559
 🚨 Tesla has included this new Passport in the app that recaps your year Here’s mine: https://t.co/Gz0xelwEwl
 https://x.com/Teslarati/status/2131167304251478388
 
-@Teslarati 2026-12-10 23:24Z views=8704
+@Teslarati 2026-12-10 23:24Z views=8755
 Teslas are the safest cars in the world!
 https://x.com/Teslarati/status/2131168283462078876
