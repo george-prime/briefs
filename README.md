@@ -11,27 +11,16 @@ Same text as the JSON files. No login required.
 
 Day Brief
 Window start: 2026-12-11 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-11T07:15:05.249Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-11T07:15:30.559Z
 
 Analysis
-Topic
-Next hours only. Unverified posts from 2026-12-10: quantum claims, a reported 2009 coin move, a reported theft worm, a Japan bid, a fork bill. Tesla stays separate.
-
-Bitcoin
-Reported, not checked. BitcoinMagazine says Remixpoint will redirect surplus cash to buy up to ¥500 million more bitcoin, and calls it Asia buying the dip. Coinbase posts say stored bitcoin is aimed at quantum resistance by January 19, with one line adding 85% of all assets by February 28, and that there is no immediate risk but the time to update is now. A quoted line says Coinbase prepared for years and is accelerating. DocumentingBTC says a first quantum resistant bitcoin transaction went on Lightning, and quotes Peter Wuille wanting to be realistic on a migration away from secp256k1. That quote cuts off. The same account says coins mined in May 2009 moved, among the oldest ever moved, and claims a mystery early user holds about $950M in bitcoin. callebtc says a bitcoin stealing worm is propagating through the primal web app. pete_rizzo_ says a Coinbase card can earn up to 4% back in bitcoin. DocumentingBTC says Senator Cynthia Lummis introduced the HOLD Act so single asset spot ETP issuers disclose fork policies if the network splits. That post cuts off.
-
-Tesla
-DriveTeslaca says FSD v15 is now on Model 3. An earlier post says the federal government stopped Tesla importing Model 3 from China, Model Y demand is still high, Tesla Etobicoke is packed with new Model Ys, and another record quarter is possible. Claims only.
-
-What lasts
-If real, the 2009 move can keep moving in the next hours. The January 19 and February 28 dates versus Wuille's caution are the durable split. A live theft worm, if real, is the holder risk today. Remixpoint's ceiling and the HOLD Act matter only if the posts hold.
-
-What is noise
-Repeat JUST IN wraps of the same Coinbase note. Dip talk is a frame, not a shown price. Card slogans and cut off hype add no new fact. The $950M line is a claim in a post.
-
-Open questions
-Did May 2009 coins move, and does the holder figure match? Is the primal worm still spreading? What did Coinbase commit to by January 19 versus February 28? Does the cut off Wuille line conflict? Is ¥500 million a cap or funded? What does the HOLD Act say past the cut off? Is the China Model 3 import stop in force, and how wide is FSD v15 on Model 3?
+Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
+Bitcoin: Excellion reports Ledger's Bitcoin app used raw TRNG nonces for Taproot instead of BIP-340 synthetic nonces, and that the bias let attackers recover the private key. He says Anti-Exfil, from Blockstream in 2021, would have prevented it if present before app 2.6.0, which he dates to Nov 2026. Reported step: update to 2.6.0 or later and move bc1p funds. SimplyBitcoin reports an urgent warning for Ledger users with taproot (bc1p) addresses: update firmware and the Bitcoin app to the latest versions. Lopp reports no action is required for CasaHODL users with a Ledger in their quorum. Separately, DocumentingBTC says developers published new code to secure the chain from quantum computers. pete_rizzo_ reports Jack Dorsey said a $40 billion Block will help upgrade Bitcoin for quantum, quoting "we will evaluate new research and support responsible upgrades." He also reports over 4,000 quantum-safe transactions confirmed, no soft fork required, and that the quantum threat is diminishing.
+Tesla: None supplied.
+What lasts: If the nonce report holds, exposed Taproot keys are the hours-scale issue. Reported response is update, then move bc1p funds, with the Casa quorum exception Lopp flags. Unverified.
+What is noise: Quantum breaking headlines, the Block size figure, and "threat is diminishing" wording. Not an action for the next hours.
+Open questions: Which app versions and which bc1p funds are exposed? Does an update stop it, or must funds still move? Does the Casa note cover only Casa quorums? What code was published, and what do the reported 4,000 transactions change?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-11, views at least 8000:
@@ -70,14 +59,14 @@ None.
 
 Week Brief
 Window start: 2026-12-07 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-11T07:15:09.493Z
+Horizon: Medium term. What has stayed loud this week. One day is not a trend.
+Updated: 2026-12-11T07:17:34.807Z
 
 Analysis
 
 Viral posts:
 Bitcoin viral originals since 2026-12-07, views at least 8000:
-@APompliano 2026-12-08 19:25 views=3281707
+@APompliano 2026-12-08 19:25 views=3288097
 Quantum computing is the new FUD for crypto.  Here’s why the fear is overblown.
 https://x.com/APompliano/status/2130383216242511964
 
@@ -89,11 +78,11 @@ https://x.com/pete_rizzo_/status/2129860354540753336
 Strategy has acquired 500 $BTC and repurchased $293M of $STRC. As of 12/6/26, we hold 853,000 BTC and $4.5B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-str
 https://x.com/Strategy/status/2129924483293266298
 
-@adam3us 2026-12-09 09:29 views=202081
+@adam3us 2026-12-09 09:29 views=202224
 bitcoin was early, pre-emptive on quantum, with an intense 18mo R&D drive. SHRINCS has been live on BTC layer2 for 9m already. bitcoin is ahead, which is how despite being the highest value, most conservative bitcoin lea
 https://x.com/adam3us/status/2130595727034179690
 
-@BitcoinMagazine 2026-12-09 13:06 views=164236
+@BitcoinMagazine 2026-12-09 13:06 views=164266
 JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀
 https://x.com/BitcoinMagazine/status/2130650193112477887
 
@@ -397,11 +386,11 @@ https://x.com/callebtc/status/2130247279571341641
 JUST IN: Finney Foundation’s Conner Brown says Bitcoin is ready to rise to the occasion as quantum and AI concerns mount.  “That is what we’ve been explaining to people in DC...Bitcoin is prepared for this moment” 👏
 https://x.com/BitcoinMagazine/status/2130385564792664156
 
-@DocumentingBTC 2026-12-10 17:14 views=33038
+@DocumentingBTC 2026-12-10 17:14 views=33164
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin mined in May of 2009 were just sent on the blockchain to more secure wallet addresses by the user. These are some of the oldest coins ever mined in the history of Bitcoin.
 https://x.com/DocumentingBTC/status/2131075123331674358
 
-@pete_rizzo_ 2026-12-10 17:33 views=32651
+@pete_rizzo_ 2026-12-10 17:33 views=32870
 BREAKING: 🇺🇸 LABOR DEPARTMENT JUST PUBLISHED THE FINAL RULE TO ALLOW #BITCOIN IN 401(K)s  EFFECTIVE FEBRUARY 2027  $13 TRILLION IN RETIREMENT MONEY IS HEADING FOR BTC  ABSOLUTE GAMECHANGER 🔥
 https://x.com/pete_rizzo_/status/2131079770146320845
 
@@ -553,16 +542,16 @@ https://x.com/TheBlueMatt/status/2131080003110711610
 Bitcoiners fight with Bitcoiners because they care about the future of Bitcoin.  The struggle makes us stronger 💪🏼
 https://x.com/lopp/status/2130725586414784690
 
-@pete_rizzo_ 2026-12-10 19:01 views=18177
+@pete_rizzo_ 2026-12-10 19:01 views=18284
 BREAKING: #BITCOIN CORE DEVELOPERS JUST PUBLISHED A FORMAL BIP TO UPGRADE BTC WITH POST-QUANTUM SIGNATURES  THE FULL SPEC AND REFERENCE CODE FOR SHRINCS, A HASH-BASED POST-QUANTUM SCHEME, IS NOW AVAILABLE  THE SMARTES MI
 https://x.com/pete_rizzo_/status/2131101969246806199
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-08 20:01Z views=3777258
+@Tesla 2026-12-08 20:01Z views=3777294
 https://t.co/Fe64GZ6Dv8
 https://x.com/Tesla/status/2130392430231093463
 
-@Tesla 2026-12-09 23:44Z views=805449
+@Tesla 2026-12-09 23:44Z views=805464
 🧘‍♀️
 https://x.com/Tesla/status/2130810759110369508
 
@@ -570,7 +559,7 @@ https://x.com/Tesla/status/2130810759110369508
 Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
 https://x.com/Tesla/status/2130009964563644433
 
-@Tesla 2026-12-07 21:59Z views=731114
+@Tesla 2026-12-07 21:59Z views=731115
 FSD Supervised lets you arrive relaxed
 https://x.com/Tesla/status/2130059749333033339
 
@@ -578,39 +567,39 @@ https://x.com/Tesla/status/2130059749333033339
 I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
 https://x.com/FredLambert/status/2130022081802752472
 
-@Tesla 2026-12-10 22:11Z views=431064
+@Tesla 2026-12-10 22:11Z views=431344
 FSD v15 preventing T-bone accident
 https://x.com/Tesla/status/2131149852444954871
 
-@Tesla 2026-12-10 23:24Z views=328685
+@Tesla 2026-12-10 23:24Z views=328919
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@SawyerMerritt 2026-12-10 19:45Z views=162158
+@SawyerMerritt 2026-12-10 19:45Z views=162214
 New video of Rivian's point to point self-driving system on city streets, the highway and in the rain. https://t.co/FLbyeFIVvr
 https://x.com/SawyerMerritt/status/2131113049159614626
 
-@SawyerMerritt 2026-12-10 22:25Z views=105283
+@SawyerMerritt 2026-12-10 22:25Z views=105303
 Tesla has just released a 2026 recap for your car. I used FSD more than 89% of Tesla owners in the world. My longest FSD streak this year was 1,258 miles, which puts me in the top 0.5% in the world. You can now view your recap in the Tesla app. https://t.co/F6x8t08qMu
 https://x.com/SawyerMerritt/status/2131153360560537653
 
-@SawyerMerritt 2026-12-10 23:43Z views=88823
+@SawyerMerritt 2026-12-10 23:43Z views=88854
 New details about Tesla’s Cybercab rollout in Miami were revealed at tonight’s launch party: • There are currently 200 Cybercabs in the active fleet in Miami, with another ~100 being added tomorrow (300 total). • Thousands more will be added in the coming months • Tesla is
 https://x.com/SawyerMerritt/status/2131172877269348369
 
-@SawyerMerritt 2026-12-10 23:19Z views=68797
+@SawyerMerritt 2026-12-10 23:19Z views=68817
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
 
-@SawyerMerritt 2026-12-10 21:43Z views=59106
+@SawyerMerritt 2026-12-10 21:43Z views=59113
 New 3D visuals just rolled out in the Tesla app. https://t.co/dR3EFJdMt8
 https://x.com/SawyerMerritt/status/2131142785130746327
 
-@SawyerMerritt 2026-12-10 20:36Z views=42888
+@SawyerMerritt 2026-12-10 20:36Z views=42890
 Tesla has just announced that FSD V14 is now available to all Tesla employees in Latin America. https://t.co/8znQE2EqOt
 https://x.com/SawyerMerritt/status/2131125871763427536
 
-@SawyerMerritt 2026-12-11 01:41Z views=41701
+@SawyerMerritt 2026-12-11 01:41Z views=41715
 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 https://x.com/SawyerMerritt/status/2131202658601967660
 
@@ -622,15 +611,15 @@ https://x.com/FredLambert/status/2130334146006315019
 Elon Musk can’t do interviews with real journalists because he would have to be pressed on his many lies, including lying about his relationship with Epstein. Instead, he sits down with Russian asset Tim Pool. Brillant. https://t.co/qEKecns7qO
 https://x.com/FredLambert/status/2129772292674867680
 
-@SawyerMerritt 2026-12-11 04:29Z views=29057
+@SawyerMerritt 2026-12-11 04:29Z views=29080
 Tesla’s Robotaxi app is now ranked #1 in the Travel category on Apple’s App Store in the U.S. following today’s launch of Cybercab rides in Miami. https://t.co/Cs92LUAtgi
 https://x.com/SawyerMerritt/status/2131244917993222234
 
-@Teslarati 2026-12-10 17:53Z views=17158
+@Teslarati 2026-12-10 17:53Z views=17165
 Tesla has registered 12,000,000 unsupervised miles in its Robotaxi suite
 https://x.com/Teslarati/status/2131084809669677302
 
-@DriveTeslaca 2026-12-10 23:10Z views=16477
+@DriveTeslaca 2026-12-10 23:10Z views=16483
 Tesla Adds New Phone Key Security Feature to Prevent Vehicle Theft https://t.co/79TBFbRdMu
 https://x.com/DriveTeslaca/status/2131164620760981890
 
@@ -642,15 +631,15 @@ https://x.com/TeslaNerdDE/status/2130996244671520857
 Hey guys, just throwing it out there. I saw all these posts about how Lemonade car insurance saves $$, especially with a Tesla, and sure enough, it did. I just personally switched from my major insurance carrier to @Lemonade_Inc. Saved me $400 bucks. Get a quote and let us know https://t.co/7RM1hMDdGM
 https://x.com/Teslarati/status/2131071506494919016
 
-@Teslarati 2026-12-10 20:17Z views=10300
+@Teslarati 2026-12-10 20:17Z views=10301
 Just got my tire patched The tire tech was pretty mind blown when he got in the car and saw Tesla Reality View 😂
 https://x.com/Teslarati/status/2131121209140023603
 
-@Teslarati 2026-12-10 19:14Z views=10080
+@Teslarati 2026-12-10 19:14Z views=10084
 Elon Musk on Tesla since its IPO: "When I took Tesla public, market cap was about one and a half billion. It's now a thousand times higher." $TSLA https://t.co/lKUaVrTu5r
 https://x.com/Teslarati/status/2131105230939156916
 
-@TeslaNerdDE 2026-12-10 16:07Z views=9221
+@TeslaNerdDE 2026-12-10 16:07Z views=9223
 🚨 Rückendeckung aus Belgien 🇧🇪 kurz vor der großen EU Abstimmung 🇪🇺🔥 Die flämische Mobilitätsministerin @AnnickDeRidder stellt sich heute öffentlich hinter TAD und sagt ganz klar, dass sie weiterhin zu 100 % hinter ihrer Entscheidung steht, Tesla Assisted Driving auf die https://t.co/TGFObq6fNK
 https://x.com/TeslaNerdDE/status/2131058333587009775
 
@@ -662,31 +651,16 @@ https://x.com/Teslarati/status/2131167304251478388
 
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about.
-Updated: 2026-12-11T07:15:13.892Z
+Horizon: Long term. What this month is about. Ignore one-day noise.
+Updated: 2026-12-11T07:18:20.343Z
 
 Analysis
-Topic
-Long-horizon theme is quantum fear versus reported engineering. One-day panic is not the month.
-
-Bitcoin
-Posts treat quantum computing as the current scare, not a broken network. Pompliano calls the fear overblown. Lopp says coins are moving from weak hands to strong hands in a bear market, and that the cryptography is nowhere near broken. PlanB still cites the 4-year cycle and groups 2026 AI and quantum fear with past cycle scares. He also claims Bitcoin at $44k, below the 200-week moving average and realized price. That price is his post, not a verified print.
-
-Build claims, reported only: Rizzo says Yale and NYU cryptographers sent a quantum-safe mainnet transaction with hash-based signatures, no soft fork, signing in under 20 seconds on a laptop, and that Olaoluwa Osuntokun published quantum-safe code. DocumentingBTC says the first quantum-proof transactions were sent. Adam Back says an AI and post-quantum upgrade is in progress, with a proposal set targeted for the end of January, after 18 months of work by a 10-person Blockstream research team. He later says SHRINCS has been live on a Bitcoin layer 2 for 9 months. Mallers says Bitcoin is not broken and that Bitcoin Core developers are targeting January 2027 for draft post-quantum signature proposals. Bitcoin Magazine cites a Google Quantum AI estimate: 13 quantum computers that do not currently exist, about 21 seconds to crack one key.
-
-Separate from the scare, Strategy reports buying 500 BTC and holding 853,000 BTC plus $4.5B of USD assets as of 12/6/26, alongside a $293M STRC repurchase.
-
-Tesla
-No Tesla posts in the supplied set.
-
-What lasts
-The gap between fear and code. Multi-month research, a stated proposal window, and reported experiments outlast a viral day. Corporate BTC buying is a slow bid. Cycle language repeats: a new villain, then the same weak-hand to strong-hand transfer.
-
-What is noise
-BREAKING wrappers and one-day quantum theater. Estimates about machines that do not exist are not a Bitcoin timeline. Recycled scare lists describe mood, not an upgrade path.
-
-Open questions
-Did the reported hash-based mainnet transactions need no consensus change, and what BTC did they lock? What is in the end-of-January or January 2027 proposal set? How does SHRINCS on a layer 2 relate to mainnet signatures? Which claims are demos, and which are shippable code?
+Topic: Quantum fear versus reported work on quantum-resistant Bitcoin. Tesla's chip fab dates sit beside that, not inside it. One-day spikes are not the month.
+Bitcoin: Posts only, not checked. Pompliano calls quantum computing the new FUD and says the fear is overblown. Rizzo reports Yale and NYU cryptographers sent a quantum-safe mainnet transaction, no soft fork, hash-based signatures, under 20 seconds on a laptop, locking real BTC. He also reports Olaoluwa Osuntokun published quantum-safe code. DocumentingBTC says the first quantum-proof Bitcoin transactions were sent. Adam Back says an AI/PQ upgrade is in progress, with a proposal set targeted for the end of January, a 10-person Blockstream research team on PQ for 18 months, and SHRINCS live on a Bitcoin layer 2 for 9 months. Mallers says Bitcoin is not broken and that Bitcoin Core developers are targeting January 2027 for draft post-quantum signature proposals. Bitcoin Magazine reports a Google Quantum AI estimate of 13 quantum computers, which it says do not exist, to crack one key in about 21 seconds. TheBlueMatt questions waiting for proof of a 256k1 break before protective action. The post cuts off. PlanB says he still believes in the 4-year cycle and writes Bitcoin $44k Below 200w MA and Realized Price, casting 2026 AI/QC fear as another cycle scare. Strategy says it bought 500 BTC, repurchased $293M of STRC, and as of 12/6/26 holds 853,000 BTC and $4.5B of USD assets.
+Tesla: Separate. Tesla says the Giga Texas chip fab will commission machinery in the first half of 2027, first test chip around June, volume production still targeting late 2028, and Terafab at full scale across 100M sq ft. The line stops after 2032. A shareholder note says the mission is abundance, done sustainably, responsibly, and safely. One post says FSD Supervised lets you arrive relaxed.
+What lasts: Whether the reported mainnet send, Osuntokun's code, SHRINCS, and the two proposal dates become shipped changes. Strategy's stated 853,000 BTC if later confirmed. Tesla's fab dates through late 2028.
+What is noise: Emergency tone, FUD labels, repeated cycle lines, a cut-off argument, a yoga emoji, a textless high-view Tesla post, and a photo caption, Light at the end of the tunnel. Views show attention, not truth.
+Open questions: Can the claimed mainnet send be reproduced? What did Osuntokun publish? Are the end-of-January proposals and the January 2027 drafts the same work? What is the rest of the 256k1 point? Do the Strategy figures match a filing? What follows 2032 in the fab post?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-01, views at least 8000:
@@ -730,7 +704,7 @@ https://x.com/100trillionUSD/status/2129600975337930939
 Emergency Press Conference: Bitcoin isn't broken and is preparing to become quantum-proof money.  Bitcoin Core developers are targeting January 2027 for draft proposals to add post-quantum signatures.  As a community, le
 https://x.com/jackmallers/status/2129307977270055165
 
-@BitcoinMagazine 2026-12-09 13:06 views=164236
+@BitcoinMagazine 2026-12-09 13:06 views=164266
 JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀
 https://x.com/BitcoinMagazine/status/2130650193112477887
 
@@ -1171,67 +1145,67 @@ I sat down with @polinapompliano and talked through the quantum and AI cyber fea
 https://x.com/APompliano/status/2130682931295215897
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-08 20:01Z views=3777258
+@Tesla 2026-12-08 20:01Z views=3777465
 https://t.co/Fe64GZ6Dv8
 https://x.com/Tesla/status/2130392430231093463
 
-@Tesla 2026-12-03 21:43Z views=2109782
+@Tesla 2026-12-03 21:43Z views=2109800
 Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June. Volume production still targeting late 2028. At full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth. After 2032, it https://t.co/tRqJM3Mvv1
 https://x.com/Tesla/status/2128606123565748272
 
-@Tesla 2026-12-09 23:44Z views=805449
+@Tesla 2026-12-09 23:44Z views=805536
 🧘‍♀️
 https://x.com/Tesla/status/2130810759110369508
 
-@Tesla 2026-12-07 18:42Z views=796561
+@Tesla 2026-12-07 18:42Z views=796567
 Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
 https://x.com/Tesla/status/2130009964563644433
 
-@Tesla 2026-12-03 21:43Z views=774437
+@Tesla 2026-12-03 21:43Z views=774439
 Thank you to our shareholders for being a part of this mission with us – we’re building a world of amazing abundance & we’re doing it sustainably, responsibly & safely
 https://x.com/Tesla/status/2128606169279397978
 
-@Tesla 2026-12-07 21:59Z views=731114
+@Tesla 2026-12-07 21:59Z views=731125
 FSD Supervised lets you arrive relaxed
 https://x.com/Tesla/status/2130059749333033339
 
-@FredLambert 2026-12-07 19:30Z views=670149
+@FredLambert 2026-12-07 19:30Z views=670151
 I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
 https://x.com/FredLambert/status/2130022081802752472
 
-@Tesla 2026-12-10 22:11Z views=431344
+@Tesla 2026-12-10 22:11Z views=432424
 FSD v15 preventing T-bone accident
 https://x.com/Tesla/status/2131149852444954871
 
-@Tesla 2026-12-10 23:24Z views=328919
+@Tesla 2026-12-10 23:24Z views=329794
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@SawyerMerritt 2026-12-10 19:45Z views=162158
+@SawyerMerritt 2026-12-10 19:45Z views=162404
 New video of Rivian's point to point self-driving system on city streets, the highway and in the rain. https://t.co/FLbyeFIVvr
 https://x.com/SawyerMerritt/status/2131113049159614626
 
-@SawyerMerritt 2026-12-10 22:25Z views=105283
+@SawyerMerritt 2026-12-10 22:25Z views=105371
 Tesla has just released a 2026 recap for your car. I used FSD more than 89% of Tesla owners in the world. My longest FSD streak this year was 1,258 miles, which puts me in the top 0.5% in the world. You can now view your recap in the Tesla app. https://t.co/F6x8t08qMu
 https://x.com/SawyerMerritt/status/2131153360560537653
 
-@SawyerMerritt 2026-12-10 23:43Z views=88823
+@SawyerMerritt 2026-12-10 23:43Z views=89000
 New details about Tesla’s Cybercab rollout in Miami were revealed at tonight’s launch party: • There are currently 200 Cybercabs in the active fleet in Miami, with another ~100 being added tomorrow (300 total). • Thousands more will be added in the coming months • Tesla is
 https://x.com/SawyerMerritt/status/2131172877269348369
 
-@SawyerMerritt 2026-12-10 23:19Z views=68817
+@SawyerMerritt 2026-12-10 23:19Z views=68889
 Cybercab launch party tonight in Miami https://t.co/MjZoLXVY3c
 https://x.com/SawyerMerritt/status/2131166951905116280
 
-@SawyerMerritt 2026-12-10 21:43Z views=59106
+@SawyerMerritt 2026-12-10 21:43Z views=59143
 New 3D visuals just rolled out in the Tesla app. https://t.co/dR3EFJdMt8
 https://x.com/SawyerMerritt/status/2131142785130746327
 
-@SawyerMerritt 2026-12-10 20:36Z views=42888
+@SawyerMerritt 2026-12-10 20:36Z views=42905
 Tesla has just announced that FSD V14 is now available to all Tesla employees in Latin America. https://t.co/8znQE2EqOt
 https://x.com/SawyerMerritt/status/2131125871763427536
 
-@SawyerMerritt 2026-12-11 01:41Z views=41715
+@SawyerMerritt 2026-12-11 01:41Z views=41768
 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 https://x.com/SawyerMerritt/status/2131202658601967660
 
@@ -1243,47 +1217,31 @@ https://x.com/FredLambert/status/2130334146006315019
 Elon Musk can’t do interviews with real journalists because he would have to be pressed on his many lies, including lying about his relationship with Epstein. Instead, he sits down with Russian asset Tim Pool. Brillant. https://t.co/qEKecns7qO
 https://x.com/FredLambert/status/2129772292674867680
 
-@SawyerMerritt 2026-12-11 04:29Z views=29057
+@SawyerMerritt 2026-12-11 04:29Z views=29180
 Tesla’s Robotaxi app is now ranked #1 in the Travel category on Apple’s App Store in the U.S. following today’s launch of Cybercab rides in Miami. https://t.co/Cs92LUAtgi
 https://x.com/SawyerMerritt/status/2131244917993222234
 
-@Teslarati 2026-12-10 17:53Z views=17158
+@Teslarati 2026-12-10 17:53Z views=17175
 Tesla has registered 12,000,000 unsupervised miles in its Robotaxi suite
 https://x.com/Teslarati/status/2131084809669677302
-
-@DriveTeslaca 2026-12-10 23:10Z views=16477
-Tesla Adds New Phone Key Security Feature to Prevent Vehicle Theft https://t.co/79TBFbRdMu
-https://x.com/DriveTeslaca/status/2131164620760981890
-
-@teslamag 2026-12-02 07:05Z views=15992
-Aktuell: Tesla-Assistent TAD muss laut EU-Kommission vor Zulassung verändert werden https://t.co/qWdQLuTprP
-https://x.com/teslamag/status/2128022757220696289
-
-@TeslaNerdDE 2026-12-10 12:01Z views=12731
-🚨 Der Text für die TAD Abstimmung liegt jetzt offiziell auf dem Tisch 🇪🇺📄 Die EU Kommission hat heute ihren Beschlussentwurf zu Tesla Assisted Driving ins Register gestellt, und er ist direkt der Sitzung am 15.12. zugeordnet 🗳️ Damit steht genau der Text fertig bereit, über https://t.co/O6rpi33Z2U
-https://x.com/TeslaNerdDE/status/2130996244671520857
 
 @FredLambert 2026-12-05 19:49Z views=12393
 I wonder if Tesla counts those miles in its fully driverless mileage counter
 https://x.com/FredLambert/status/2129302070062710841
 
-@Teslarati 2026-12-10 17:00Z views=11028
+@Teslarati 2026-12-10 17:00Z views=11042
 Hey guys, just throwing it out there. I saw all these posts about how Lemonade car insurance saves $$, especially with a Tesla, and sure enough, it did. I just personally switched from my major insurance carrier to @Lemonade_Inc. Saved me $400 bucks. Get a quote and let us know https://t.co/7RM1hMDdGM
 https://x.com/Teslarati/status/2131071506494919016
 
-@Teslarati 2026-12-10 20:17Z views=10300
+@Teslarati 2026-12-10 20:17Z views=10308
 Just got my tire patched The tire tech was pretty mind blown when he got in the car and saw Tesla Reality View 😂
 https://x.com/Teslarati/status/2131121209140023603
 
-@Teslarati 2026-12-10 19:14Z views=10084
+@Teslarati 2026-12-10 19:14Z views=10088
 Elon Musk on Tesla since its IPO: "When I took Tesla public, market cap was about one and a half billion. It's now a thousand times higher." $TSLA https://t.co/lKUaVrTu5r
 https://x.com/Teslarati/status/2131105230939156916
 
-@TeslaNerdDE 2026-12-10 16:07Z views=9221
-🚨 Rückendeckung aus Belgien 🇧🇪 kurz vor der großen EU Abstimmung 🇪🇺🔥 Die flämische Mobilitätsministerin @AnnickDeRidder stellt sich heute öffentlich hinter TAD und sagt ganz klar, dass sie weiterhin zu 100 % hinter ihrer Entscheidung steht, Tesla Assisted Driving auf die https://t.co/TGFObq6fNK
-https://x.com/TeslaNerdDE/status/2131058333587009775
-
-@Teslarati 2026-12-10 23:20Z views=8403
+@Teslarati 2026-12-10 23:20Z views=8407
 🚨 Tesla has included this new Passport in the app that recaps your year Here’s mine: https://t.co/Gz0xelwEwl
 https://x.com/Teslarati/status/2131167304251478388
 
