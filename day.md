@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-12 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-12T14:00:05.064Z
+Updated: 2026-12-12T14:15:06.324Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -13,7 +13,7 @@ Open questions: Which app versions and which bc1p funds are exposed? Does an upd
 
 Viral posts:
 Bitcoin viral originals since 2026-12-12, views at least 8000:
-@adam3us 2026-12-12 06:54 views=25224
+@adam3us 2026-12-12 06:54 views=25757
 on the idea of doing shrincs opcode only upgrade (and defer to a later upgrade 521r1, or make a bitcoin-only 512k curve): https://x.com/adam3us/status/2131624919301521677?s=20 which has been written about on delving and 
 https://x.com/adam3us/status/2131643891799429225
 
@@ -21,7 +21,7 @@ https://x.com/adam3us/status/2131643891799429225
 “Buy Bitcoin” commercials by Jack Dorsey’s company are being aired across the United States
 https://x.com/DocumentingBTC/status/2131562799835041944
 
-@pete_rizzo_ 2026-12-12 07:15 views=10386
+@pete_rizzo_ 2026-12-12 07:15 views=10786
 COINBASE CONFIRMED IT'S HELPING JPMORGAN, CITI, AND PNC CUSTOMERS BUY #BITCOIN DIRECTLY  MILLIONS OF AMERICANS NOW HAVE EASY ACCESS TO BTC INSIDE THEIR EXISTING BANKING APPS  WALL STREET IS TELLING YOU  2027 IS THE YEAR 
 https://x.com/pete_rizzo_/status/2131649000197832816
 
@@ -29,27 +29,27 @@ https://x.com/pete_rizzo_/status/2131649000197832816
 BREAKING: LARGEST #BITCOIN EXCHANGE BINANCE JUST INVESTED $10,000,000 TO UPGRADE FOR QUANTUM  THEY LAUNCHED A POST-QUANTUM SECURITY HUB FOR OPEN-SOURCE RESEARCH  THEY ALSO MOVED 340,525 BTC TO FRESH COLD WALLETS WITH UNE
 https://x.com/pete_rizzo_/status/2131554631398416738
 
-@giacomozucco 2026-12-12 08:24 views=9150
+@giacomozucco 2026-12-12 08:24 views=9829
 Just to clarify, my endorsement is of the very same kind:  1) I don't think it's reasonable to assume any actual technical threat to Bitcoin at this stage (most bad things are always possible in theory, of course, but ob
 https://x.com/giacomozucco/status/2131666605469839735
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-12 00:31Z views=99612
+@SawyerMerritt 2026-12-12 00:31Z views=100493
 Tesla just registered a record 337 Cybercabs for its Robotaxi fleet in Texas. Tesla has now registered a total of 2,295 Cybercab and Model Y robotaxis to date, with 68% of those being Cybercabs. This is the largest single-day increase in Cybercab registrations ever https://t.co/mO0uhER91Y
 https://x.com/SawyerMerritt/status/2131547392231063673
 
-@SawyerMerritt 2026-12-12 01:15Z views=89127
+@SawyerMerritt 2026-12-12 01:15Z views=90997
 Tesla has just announced that FSD (Supervised) will start rolling out soon in Chile, Colombia, Uruguay and Argentina. This marks the 5th continent that FSD Supervised will be available in. https://t.co/DCctFx3CvU
 https://x.com/SawyerMerritt/status/2131558618168271246
 
-@SawyerMerritt 2026-12-12 05:56Z views=61079
+@SawyerMerritt 2026-12-12 05:56Z views=62755
 Jess and her friend Eddy, who are both blind, share their experience riding in a @Tesla Model Y robotaxi in Miami: “For us, this is historical. It’s very liberating to be in a car where I feel safe. It’s very smooth and relaxing. I just want to thank everyone at Tesla for making
 https://x.com/SawyerMerritt/status/2131629169985384676
 
-@SawyerMerritt 2026-12-12 00:43Z views=59266
+@SawyerMerritt 2026-12-12 00:43Z views=59816
 Over the last ~2 weeks, Tesla has registered a record 1,023 Robotaxis for its fleet across Texas and Florida, with 87% being Cybercabs and 13% being Model Y Robotaxis. Tesla is about to surpass 3,000 registered Robotaxis to date across Texas and Florida. Incredible growth. https://t.co/5z0wB1w9j3
 https://x.com/SawyerMerritt/status/2131550510012580140
 
-@Teslarati 2026-12-12 01:55Z views=12122
+@Teslarati 2026-12-12 01:55Z views=12758
 Tesla just announced that Full Self-Driving is coming to Chile, Colombia, Uruguay and Argentina 🇨🇱 🇨🇴 🇺🇾 🇦🇷 https://t.co/xs6FMIQaN0
 https://x.com/Teslarati/status/2131568566650737053
