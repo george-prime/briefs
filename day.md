@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-12 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-12T01:30:05.736Z
+Updated: 2026-12-12T01:45:06.306Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -16,14 +16,14 @@ Bitcoin viral originals since 2026-12-12, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-12 00:31Z views=31552
+@SawyerMerritt 2026-12-12 00:31Z views=36296
 Tesla just registered a record 337 Cybercabs for its Robotaxi fleet in Texas. Tesla has now registered a total of 2,295 Cybercab and Model Y robotaxis to date, with 68% of those being Cybercabs. This is the largest single-day increase in Cybercab registrations ever https://t.co/mO0uhER91Y
 https://x.com/SawyerMerritt/status/2131547392231063673
 
-@SawyerMerritt 2026-12-12 00:43Z views=18745
+@SawyerMerritt 2026-12-12 00:43Z views=21912
 Over the last ~2 weeks, Tesla has registered a record 1,023 Robotaxis for its fleet across Texas and Florida, with 87% being Cybercabs and 13% being Model Y Robotaxis. Tesla is about to surpass 3,000 registered Robotaxis to date across Texas and Florida. Incredible growth. https://t.co/5z0wB1w9j3
 https://x.com/SawyerMerritt/status/2131550510012580140
 
-@SawyerMerritt 2026-12-12 01:15Z views=11521
+@SawyerMerritt 2026-12-12 01:15Z views=18380
 Tesla has just announced that FSD (Supervised) will start rolling out soon in Chile, Colombia, Uruguay and Argentina. This marks the 5th continent that FSD Supervised will be available in. https://t.co/DCctFx3CvU
 https://x.com/SawyerMerritt/status/2131558618168271246
