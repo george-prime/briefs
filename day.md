@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-12 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-12T07:15:05.710Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-12T07:17:28.773Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -22,4 +22,18 @@ BREAKING: LARGEST #BITCOIN EXCHANGE BINANCE JUST INVESTED $10,000,000 TO UPGRADE
 https://x.com/pete_rizzo_/status/2131554631398416738
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-12 00:31Z views=76421
+Tesla just registered a record 337 Cybercabs for its Robotaxi fleet in Texas. Tesla has now registered a total of 2,295 Cybercab and Model Y robotaxis to date, with 68% of those being Cybercabs. This is the largest single-day increase in Cybercab registrations ever https://t.co/mO0uhER91Y
+https://x.com/SawyerMerritt/status/2131547392231063673
+
+@SawyerMerritt 2026-12-12 01:15Z views=59679
+Tesla has just announced that FSD (Supervised) will start rolling out soon in Chile, Colombia, Uruguay and Argentina. This marks the 5th continent that FSD Supervised will be available in. https://t.co/DCctFx3CvU
+https://x.com/SawyerMerritt/status/2131558618168271246
+
+@SawyerMerritt 2026-12-12 00:43Z views=46308
+Over the last ~2 weeks, Tesla has registered a record 1,023 Robotaxis for its fleet across Texas and Florida, with 87% being Cybercabs and 13% being Model Y Robotaxis. Tesla is about to surpass 3,000 registered Robotaxis to date across Texas and Florida. Incredible growth. https://t.co/5z0wB1w9j3
+https://x.com/SawyerMerritt/status/2131550510012580140
+
+@SawyerMerritt 2026-12-12 05:56Z views=25649
+Jess and her friend Eddy, who are both blind, share their experience riding in a @Tesla Model Y robotaxi in Miami: “For us, this is historical. It’s very liberating to be in a car where I feel safe. It’s very smooth and relaxing. I just want to thank everyone at Tesla for making
+https://x.com/SawyerMerritt/status/2131629169985384676
