@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-12 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-12T16:15:05.628Z
+Updated: 2026-12-12T16:30:05.658Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -13,15 +13,15 @@ Open questions: Which app versions and which bc1p funds are exposed? Does an upd
 
 Viral posts:
 Bitcoin viral originals since 2026-12-12, views at least 8000:
+@100trillionUSD 2026-12-12 15:35 views=46923
+3.5 years and 1 halving later ... this rule is still going strong ...
+https://x.com/100trillionUSD/status/2131775000713535803
+
 @pete_rizzo_ 2026-12-12 11:55 views=46720
 CYPHERPUNK LEGEND ADAM BACK ANNOUNCES ON CNBC THAT HE’S BETTING ON #BITCOIN TO HIT $1,000,000 IN JUST 2 YEARS   A 2,400% INCREASE FROM HERE  "95% OF ADOPTION IS YET TO COME"    ₿ELIEVE 🚀
 https://x.com/pete_rizzo_/status/2131719463569646061
 
-@100trillionUSD 2026-12-12 15:35 views=42225
-3.5 years and 1 halving later ... this rule is still going strong ...
-https://x.com/100trillionUSD/status/2131775000713535803
-
-@adam3us 2026-12-12 06:54 views=29607
+@adam3us 2026-12-12 06:54 views=29928
 on the idea of doing shrincs opcode only upgrade (and defer to a later upgrade 521r1, or make a bitcoin-only 512k curve): https://x.com/adam3us/status/2131624919301521677?s=20 which has been written about on delving and 
 https://x.com/adam3us/status/2131643891799429225
 
@@ -29,15 +29,15 @@ https://x.com/adam3us/status/2131643891799429225
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs saw $571.3 million in net inflows this week 🚀
 https://x.com/BitcoinMagazine/status/2131745404672979233
 
-@BitcoinMagazine 2026-12-12 14:57 views=25348
+@BitcoinMagazine 2026-12-12 14:57 views=26863
 JUST IN: Tether CEO Paolo Ardoino says "Bitcoin will support post-quantum cryptography soon. No one is disputing that it shouldn't." 👀
 https://x.com/BitcoinMagazine/status/2131765405563695151
 
-@giacomozucco 2026-12-12 08:24 views=14450
+@giacomozucco 2026-12-12 08:24 views=14965
 Just to clarify, my endorsement is of the very same kind:  1) I don't think it's reasonable to assume any actual technical threat to Bitcoin at this stage (most bad things are always possible in theory, of course, but ob
 https://x.com/giacomozucco/status/2131666605469839735
 
-@pete_rizzo_ 2026-12-12 07:15 views=13330
+@pete_rizzo_ 2026-12-12 07:15 views=13598
 COINBASE CONFIRMED IT'S HELPING JPMORGAN, CITI, AND PNC CUSTOMERS BUY #BITCOIN DIRECTLY  MILLIONS OF AMERICANS NOW HAVE EASY ACCESS TO BTC INSIDE THEIR EXISTING BANKING APPS  WALL STREET IS TELLING YOU  2027 IS THE YEAR 
 https://x.com/pete_rizzo_/status/2131649000197832816
 
@@ -45,35 +45,47 @@ https://x.com/pete_rizzo_/status/2131649000197832816
 “Buy Bitcoin” commercials by Jack Dorsey’s company are being aired across the United States
 https://x.com/DocumentingBTC/status/2131562799835041944
 
+@DocumentingBTC 2026-12-12 15:07 views=10411
+On this day in history, 16 years ago, Satoshi Nakamoto made a final post, then disappeared.
+https://x.com/DocumentingBTC/status/2131767856786452575
+
 @pete_rizzo_ 2026-12-12 01:00 views=9911
 BREAKING: LARGEST #BITCOIN EXCHANGE BINANCE JUST INVESTED $10,000,000 TO UPGRADE FOR QUANTUM  THEY LAUNCHED A POST-QUANTUM SECURITY HUB FOR OPEN-SOURCE RESEARCH  THEY ALSO MOVED 340,525 BTC TO FRESH COLD WALLETS WITH UNE
 https://x.com/pete_rizzo_/status/2131554631398416738
 
-@DocumentingBTC 2026-12-12 15:07 views=9370
-On this day in history, 16 years ago, Satoshi Nakamoto made a final post, then disappeared.
-https://x.com/DocumentingBTC/status/2131767856786452575
-
-@theinstagibbs 2026-12-12 12:54 views=8556
+@theinstagibbs 2026-12-12 12:54 views=9300
 Why Bitcoin needs to move off secp256k1 quickly - @real_or_random  https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588
 https://x.com/theinstagibbs/status/2131734387611849048
 
+@blocktrainer 2026-12-12 10:23 views=8132
+HARD FORK DURCH BLACKROCK? 💥 HOLD ACT SOLL DAS VERHINDERN!  Bei einem Fork bestimmt @BlackRock laut ETF-Regeln selbst, welche Chain Bitcoin ist. @SenLummis legt nun einen Gesetzesentwurf vor, der genau das verhindern sol
+https://x.com/blocktrainer/status/2131696311170629749
+
+@lopp 2026-12-12 15:31 views=8099
+If the most entertaining outcome is the most likely then I expect Bitcoin will break its longest streak without a consensus change by rolling out hardened cryptography, nothing bad happens, and we eventually discover tha
+https://x.com/lopp/status/2131773942897447208
+
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-12 00:31Z views=108085
+@SawyerMerritt 2026-12-12 00:31Z views=108906
 Tesla just registered a record 337 Cybercabs for its Robotaxi fleet in Texas. Tesla has now registered a total of 2,295 Cybercab and Model Y robotaxis to date, with 68% of those being Cybercabs. This is the largest single-day increase in Cybercab registrations ever https://t.co/mO0uhER91Y
 https://x.com/SawyerMerritt/status/2131547392231063673
 
-@SawyerMerritt 2026-12-12 01:15Z views=105385
+@SawyerMerritt 2026-12-12 01:15Z views=107142
 Tesla has just announced that FSD (Supervised) will start rolling out soon in Chile, Colombia, Uruguay and Argentina. This marks the 5th continent that FSD Supervised will be available in. https://t.co/DCctFx3CvU
 https://x.com/SawyerMerritt/status/2131558618168271246
 
-@SawyerMerritt 2026-12-12 05:56Z views=76065
+@SawyerMerritt 2026-12-12 05:56Z views=77526
 Jess and her friend Eddy, who are both blind, share their experience riding in a @Tesla Model Y robotaxi in Miami: “For us, this is historical. It’s very liberating to be in a car where I feel safe. It’s very smooth and relaxing. I just want to thank everyone at Tesla for making
 https://x.com/SawyerMerritt/status/2131629169985384676
 
-@SawyerMerritt 2026-12-12 00:43Z views=63546
+@SawyerMerritt 2026-12-12 00:43Z views=63968
 Over the last ~2 weeks, Tesla has registered a record 1,023 Robotaxis for its fleet across Texas and Florida, with 87% being Cybercabs and 13% being Model Y Robotaxis. Tesla is about to surpass 3,000 registered Robotaxis to date across Texas and Florida. Incredible growth. https://t.co/5z0wB1w9j3
 https://x.com/SawyerMerritt/status/2131550510012580140
 
-@Teslarati 2026-12-12 01:55Z views=16132
+@Teslarati 2026-12-12 01:55Z views=16495
 Tesla just announced that Full Self-Driving is coming to Chile, Colombia, Uruguay and Argentina 🇨🇱 🇨🇴 🇺🇾 🇦🇷 https://t.co/xs6FMIQaN0
 https://x.com/Teslarati/status/2131568566650737053
+
+@SawyerMerritt 2026-12-12 16:16Z views=10424
+Tesla FSD (Supervised) V14 being used in Chile. https://t.co/WoIXLrEZyv
+https://x.com/SawyerMerritt/status/2131785306395328786
