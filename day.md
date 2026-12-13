@@ -1,15 +1,21 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T07:15:04.995Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-13T07:15:46.513Z
 
 Analysis
-Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
-Bitcoin: Excellion reports Ledger's Bitcoin app used raw TRNG nonces for Taproot instead of BIP-340 synthetic nonces, and that the bias let attackers recover the private key. He says Anti-Exfil, from Blockstream in 2021, would have prevented it if present before app 2.6.0, which he dates to Nov 2026. Reported step: update to 2.6.0 or later and move bc1p funds. SimplyBitcoin reports an urgent warning for Ledger users with taproot (bc1p) addresses: update firmware and the Bitcoin app to the latest versions. Lopp reports no action is required for CasaHODL users with a Ledger in their quorum. Separately, DocumentingBTC says developers published new code to secure the chain from quantum computers. pete_rizzo_ reports Jack Dorsey said a $40 billion Block will help upgrade Bitcoin for quantum, quoting "we will evaluate new research and support responsible upgrades." He also reports over 4,000 quantum-safe transactions confirmed, no soft fork required, and that the quantum threat is diminishing.
-Tesla: None supplied.
-What lasts: If the nonce report holds, exposed Taproot keys are the hours-scale issue. Reported response is update, then move bc1p funds, with the Casa quorum exception Lopp flags. Unverified.
-What is noise: Quantum breaking headlines, the Block size figure, and "threat is diminishing" wording. Not an action for the next hours.
-Open questions: Which app versions and which bc1p funds are exposed? Does an update stop it, or must funds still move? Does the Casa note cover only Casa quorums? What code was published, and what do the reported 4,000 transactions change?
+Topic
+Next hours. Two Bitcoin posts in the supplied set. No Tesla posts.
+Bitcoin
+Bitcoin Magazine (2026-12-13 00:36, 41945 views) reports that SHRINCS, called Bitcoin's proposed post-quantum signature scheme, is being stress-tested by AI agents from over 100 contributors. The post quotes Nic Carter: "Current status: saving bitcoin". Pete Rizzo (2026-12-13 01:12, 12492 views) reports Bhutan's government has sold off over 96% of its national bitcoin holdings. He says they had 13,000 BTC and hold only 500 today, and calls that embarrassing. Claims as posted, not verified. No prices in the posts.
+Tesla
+None.
+What lasts
+Only if checked against a source: the SHRINCS stress test, and the claimed move from 13,000 BTC to 500. Until then they are posts, not facts.
+What is noise
+The line "saving bitcoin", emoji, all caps, "scarcest asset in human history", and "embarrassing". Views show how far the posts traveled, not whether they are right.
+Open questions
+What is being stress-tested, by whom, and does any result arrive in the next hours? What primary record shows 13,000 BTC and then 500, and when were sales made? These posts do not say.
 
 Viral posts:
 Bitcoin viral originals since 2026-12-13, views at least 8000:
