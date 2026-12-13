@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T13:30:06.650Z
+Updated: 2026-12-13T13:45:05.918Z
 
 Analysis
 Topic
@@ -19,19 +19,31 @@ What is being stress-tested, by whom, and does any result arrive in the next hou
 
 Viral posts:
 Bitcoin viral originals since 2026-12-13, views at least 8000:
+@adam3us 2026-12-13 11:00 views=54435
+some context on ciphersuite life-cycle management, security margin intuition for elliptic curves post-AI, and lattice margin for post-quantum.  both discrete log on prime fields and RSA in ~1980-2000 period suffered seve
+https://x.com/adam3us/status/2132068153035206730
+
 @BitcoinMagazine 2026-12-13 00:36 views=41945
 JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀  "Current status: saving bitcoin" - Nic Carter 🫡
 https://x.com/BitcoinMagazine/status/2131911137671434263
+
+@adam3us 2026-12-13 11:09 views=41533
+more detail than you want to know about SHRINCS+521r1 upgrade for PQ and AI risk. TL;DR don't panic: bitcoin is upgrading defensively, phasing in algorithms is normal, AI is not magic, maybe it even helps prove lower sec
+https://x.com/adam3us/status/2132070524117295585
+
+@pete_rizzo_ 2026-12-13 09:12 views=17091
+JUST IN: ODDS THE FED HIKES RATES IN JANUARY FALL TO JUST 3% ON KALSHI   THE ERA OF HIKES IS ENDING  THE FED WILL PAUSE. #BITCOIN WILL SOAR   IT’S COMING 🚀
+https://x.com/pete_rizzo_/status/2132040831309881463
 
 @pete_rizzo_ 2026-12-13 01:12 views=12492
 BHUTAN'S GOVERNMENT HAS NOW SOLD OFF OVER 96% OF ITS NATIONAL #BITCOIN HOLDINGS   THEY HAD 13,000 BTC BUT HOLD ONLY 500 TODAY  THEY SOLD A MASSIVE RESERVE OF THE SCARCEST ASSET IN HUMAN HISTORY   EMBARASSING 💀
 https://x.com/pete_rizzo_/status/2131920035253981638
 
-@pete_rizzo_ 2026-12-13 11:10 views=8568
+@pete_rizzo_ 2026-12-13 11:10 views=8978
 JUST IN: STEAK 'N SHAKE ANNOUNCES IT’S NOW GIVING FREE FRIES TO ANY CUSTOMER WHO PAYS IN #BITCOIN  WHILE THE WORLD IS PANICKING, THEY ARE USING EVERY AVAILABLE MEANS TO ACQUIRE MORE BTC  A FAST FOOD GIANT IS USING CRYPTO
 https://x.com/pete_rizzo_/status/2132070526927683742
 
-@callebtc 2026-12-13 09:52 views=8187
+@callebtc 2026-12-13 09:52 views=8674
 I want to add one nuance to the ECC upgrade debate that I haven't seen anyone mention yet. It is that the urgency that companies like Google take this upgrade with does not map one-to-one to Bitcoin.  Most of these inter
 https://x.com/callebtc/status/2132051030699319764
 
