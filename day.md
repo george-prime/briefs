@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T15:00:07.201Z
+Updated: 2026-12-13T15:15:04.881Z
 
 Analysis
 Topic
@@ -47,15 +47,15 @@ https://x.com/pete_rizzo_/status/2132040831309881463
 BHUTAN'S GOVERNMENT HAS NOW SOLD OFF OVER 96% OF ITS NATIONAL #BITCOIN HOLDINGS   THEY HAD 13,000 BTC BUT HOLD ONLY 500 TODAY  THEY SOLD A MASSIVE RESERVE OF THE SCARCEST ASSET IN HUMAN HISTORY   EMBARASSING 💀
 https://x.com/pete_rizzo_/status/2131920035253981638
 
-@callebtc 2026-12-13 09:52 views=10534
+@callebtc 2026-12-13 09:52 views=10787
 I want to add one nuance to the ECC upgrade debate that I haven't seen anyone mention yet. It is that the urgency that companies like Google take this upgrade with does not map one-to-one to Bitcoin.  Most of these inter
 https://x.com/callebtc/status/2132051030699319764
 
-@pete_rizzo_ 2026-12-13 11:10 views=10460
+@pete_rizzo_ 2026-12-13 11:10 views=10694
 JUST IN: STEAK 'N SHAKE ANNOUNCES IT’S NOW GIVING FREE FRIES TO ANY CUSTOMER WHO PAYS IN #BITCOIN  WHILE THE WORLD IS PANICKING, THEY ARE USING EVERY AVAILABLE MEANS TO ACQUIRE MORE BTC  A FAST FOOD GIANT IS USING CRYPTO
 https://x.com/pete_rizzo_/status/2132070526927683742
 
-@giacomozucco 2026-12-13 07:54 views=8249
+@giacomozucco 2026-12-13 07:54 views=8442
 The Bitcoin network ignoring the BIP110 madness was very bullish for Bitcoin.  The Bitcoin network ignoring the Avengers Quantum mandness will be even *more* bullish, considering the government support and the higher IQ 
 https://x.com/giacomozucco/status/2132021233231290531
 
