@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T20:45:06.194Z
+Updated: 2026-12-13T21:00:05.677Z
 
 Analysis
 Topic
@@ -19,15 +19,15 @@ What is being stress-tested, by whom, and does any result arrive in the next hou
 
 Viral posts:
 Bitcoin viral originals since 2026-12-13, views at least 8000:
-@BitcoinMagazine 2026-12-13 17:41 views=70035
+@BitcoinMagazine 2026-12-13 17:41 views=76318
 JUST IN: A developer inscribed an open-source AI language model directly on the Bitcoin blockchain so it can't be banned 👀  "They want to ban open-source language models. So I inscribed a language model on Bitcoin." 👏
 https://x.com/BitcoinMagazine/status/2132169018555425041
 
-@DocumentingBTC 2026-12-13 15:51 views=63768
+@DocumentingBTC 2026-12-13 15:51 views=66317
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Developer inscribes an entire AI open-source large language model permanently inside the Bitcoin blockchain that can never be censored.
 https://x.com/DocumentingBTC/status/2132141453208064011
 
-@Strategy 2026-12-13 16:16 views=56499
+@Strategy 2026-12-13 16:16 views=57668
 Deep reserves create durable credit. $STRC stays covered through a 74% $BTC decline from here. $MSTR
 https://x.com/Strategy/status/2132147536034959419
 
@@ -51,31 +51,31 @@ https://x.com/BitcoinMagazine/status/2132110007378551245
 JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀    "Stay humble and stack Bitcoins." 🚀
 https://x.com/BitcoinMagazine/status/2132104733301092576
 
-@natbrunell 2026-12-13 15:06 views=20566
+@natbrunell 2026-12-13 15:06 views=20969
 When your loved ones tell you to sell your Bitcoin…
 https://x.com/natbrunell/status/2132130094084694235
+
+@callebtc 2026-12-13 09:52 views=17245
+I want to add one nuance to the ECC upgrade debate that I haven't seen anyone mention yet. It is that the urgency that companies like Google take this upgrade with does not map one-to-one to Bitcoin.  Most of these inter
+https://x.com/callebtc/status/2132051030699319764
 
 @pete_rizzo_ 2026-12-13 09:12 views=17091
 JUST IN: ODDS THE FED HIKES RATES IN JANUARY FALL TO JUST 3% ON KALSHI   THE ERA OF HIKES IS ENDING  THE FED WILL PAUSE. #BITCOIN WILL SOAR   IT’S COMING 🚀
 https://x.com/pete_rizzo_/status/2132040831309881463
 
-@callebtc 2026-12-13 09:52 views=16702
-I want to add one nuance to the ECC upgrade debate that I haven't seen anyone mention yet. It is that the urgency that companies like Google take this upgrade with does not map one-to-one to Bitcoin.  Most of these inter
-https://x.com/callebtc/status/2132051030699319764
+@DocumentingBTC 2026-12-13 19:39 views=15901
+Real swarms of AI bots testing new Bitcoin code
+https://x.com/DocumentingBTC/status/2132198731554398676
 
 @pete_rizzo_ 2026-12-13 16:05 views=15576
 ADAM BACK IS DOING ABSOLUTELY EVERYTHING HE POSSIBLY CAN TO PROTECT #BITCOIN FROM QUANTUM  ⚡ HE IS URGING DEVELOPERS TO WORK 24/7 ⚡ HE HAS PLEDGED PROPOSALS BY JANUARY ⚡ HE IS REVIEWING CODE AND BIPS FOR THE UPGRADE AS W
 https://x.com/pete_rizzo_/status/2132144766477619267
 
-@DocumentingBTC 2026-12-13 19:39 views=13979
-Real swarms of AI bots testing new Bitcoin code
-https://x.com/DocumentingBTC/status/2132198731554398676
-
-@pete_rizzo_ 2026-12-13 11:10 views=13934
+@pete_rizzo_ 2026-12-13 11:10 views=14024
 JUST IN: STEAK 'N SHAKE ANNOUNCES IT’S NOW GIVING FREE FRIES TO ANY CUSTOMER WHO PAYS IN #BITCOIN  WHILE THE WORLD IS PANICKING, THEY ARE USING EVERY AVAILABLE MEANS TO ACQUIRE MORE BTC  A FAST FOOD GIANT IS USING CRYPTO
 https://x.com/pete_rizzo_/status/2132070526927683742
 
-@SimplyBitcoin 2026-12-13 12:03 views=13505
+@SimplyBitcoin 2026-12-13 12:03 views=13681
 Much respect to the Bitcoiners quietly stacking a few thousand sats at a time.  Working normal jobs, raising families, making sacrifices that nobody on this timeline will ever hear about.  Those are our people.
 https://x.com/SimplyBitcoin/status/2132084063162757250
 
@@ -83,7 +83,7 @@ https://x.com/SimplyBitcoin/status/2132084063162757250
 BHUTAN'S GOVERNMENT HAS NOW SOLD OFF OVER 96% OF ITS NATIONAL #BITCOIN HOLDINGS   THEY HAD 13,000 BTC BUT HOLD ONLY 500 TODAY  THEY SOLD A MASSIVE RESERVE OF THE SCARCEST ASSET IN HUMAN HISTORY   EMBARASSING 💀
 https://x.com/pete_rizzo_/status/2131920035253981638
 
-@giacomozucco 2026-12-13 07:54 views=11326
+@giacomozucco 2026-12-13 07:54 views=11421
 The Bitcoin network ignoring the BIP110 madness was very bullish for Bitcoin.  The Bitcoin network ignoring the Avengers Quantum mandness will be even *more* bullish, considering the government support and the higher IQ 
 https://x.com/giacomozucco/status/2132021233231290531
 
@@ -91,31 +91,19 @@ https://x.com/giacomozucco/status/2132021233231290531
 PSA: @pwuille is an imposter account. AFAIK Pieter Wuille does *not* have an account here.
 https://x.com/TheBlueMatt/status/2132108462851227971
 
-@callebtc 2026-12-13 14:02 views=8829
+@callebtc 2026-12-13 14:02 views=8970
 same for me but bitcoin
 https://x.com/callebtc/status/2132113939764850946
 
-@blocktrainer 2026-12-13 12:06 views=8103
+@blocktrainer 2026-12-13 12:06 views=8164
 Mittlerweile gibt es mehrere unterschiedliche Upgrade-Vorschläge für Bitcoin.  Doch sollte das Netzwerk wirklich auf Basis der vagen Informationen zu einer nicht näher spezifizierten Gefahr verändert werden? 🤔  Neues @Yo
 https://x.com/blocktrainer/status/2132084687258673474
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-13 15:38Z views=112720
-Tesla’s Cybercab launch in Miami this week was the most successful new city Robotaxi launch ever. Videos of local residents taking Cybercab rides and sharing their experiences generated a combined 1 billion views across all social media platforms, with rave reviews. https://t.co/vJWIi91JkR
-https://x.com/SawyerMerritt/status/2132137998720348574
-
-@SawyerMerritt 2026-12-13 15:25Z views=88484
-Starship Super Heavy Booster has made it to Florida. What a sight https://t.co/RWnxQcfyfr
-https://x.com/SawyerMerritt/status/2132134818779459814
-
-@TeslaNerdDE 2026-12-13 12:20Z views=12668
+@TeslaNerdDE 2026-12-13 12:20Z views=12969
 🇩🇪 Die Vorbereitungen für TAD in Deutschland laufen🔥 Die Kamerahalterung sitzt und ich habe heute ein Vergleichsvideo aufgenommen, damit man später genau sieht, was sich ändert 🎥 Der Autopilot, der heute bei uns erlaubt ist, ruckelt durch die Kurven, will ständig die Hände am https://t.co/ID8gOScTbt
 https://x.com/TeslaNerdDE/status/2132088260201497068
 
-@Teslarati 2026-12-13 13:03Z views=9533
-🚀 SpaceX is targeting tonight to launch the U.S. Space Force's USSF-321 mission on Falcon 9 from Vandenberg, California. The 4-hour window opens at 7:11 PM ET, with a backup Monday. It's the booster's 8th flight. Sonic booms are possible in Santa Barbara, SLO and Ventura https://t.co/WC7uKCBVfv
-https://x.com/Teslarati/status/2132099153505255532
-
-@alex_avoigt 2026-12-13 17:39Z views=9368
+@alex_avoigt 2026-12-13 17:39Z views=9879
 No ads needed.
 https://x.com/alex_avoigt/status/2132168572197867873
