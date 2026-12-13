@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-14 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T23:15:06.450Z
+Updated: 2026-12-13T23:30:05.799Z
 
 Analysis
 Topic
@@ -22,4 +22,6 @@ Bitcoin viral originals since 2026-12-14, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-13 23:15Z views=15182
+Tesla's 2026 Holiday Update has just officially started rolling out to AI4 vehicles. It comes with FSD V15.1.1. Downloading now on my Model Y. What's new: • Rear view camera is now available on the Model 3/Y. Remains visible when blind spot camera is on. • New higher quality https://t.co/wBoSYGuXoc
+https://x.com/SawyerMerritt/status/2132253126686110085
