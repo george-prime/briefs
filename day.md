@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T06:15:04.683Z
+Updated: 2026-12-13T06:30:05.131Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -13,7 +13,9 @@ Open questions: Which app versions and which bc1p funds are exposed? Does an upd
 
 Viral posts:
 Bitcoin viral originals since 2026-12-13, views at least 8000:
-None.
+@pete_rizzo_ 2026-12-13 01:12 views=12492
+BHUTAN'S GOVERNMENT HAS NOW SOLD OFF OVER 96% OF ITS NATIONAL #BITCOIN HOLDINGS   THEY HAD 13,000 BTC BUT HOLD ONLY 500 TODAY  THEY SOLD A MASSIVE RESERVE OF THE SCARCEST ASSET IN HUMAN HISTORY   EMBARASSING 💀
+https://x.com/pete_rizzo_/status/2131920035253981638
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
 None.
