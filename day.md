@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T06:30:05.131Z
+Updated: 2026-12-13T06:45:06.212Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
@@ -13,6 +13,10 @@ Open questions: Which app versions and which bc1p funds are exposed? Does an upd
 
 Viral posts:
 Bitcoin viral originals since 2026-12-13, views at least 8000:
+@BitcoinMagazine 2026-12-13 00:36 views=41945
+JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀  "Current status: saving bitcoin" - Nic Carter 🫡
+https://x.com/BitcoinMagazine/status/2131911137671434263
+
 @pete_rizzo_ 2026-12-13 01:12 views=12492
 BHUTAN'S GOVERNMENT HAS NOW SOLD OFF OVER 96% OF ITS NATIONAL #BITCOIN HOLDINGS   THEY HAD 13,000 BTC BUT HOLD ONLY 500 TODAY  THEY SOLD A MASSIVE RESERVE OF THE SCARCEST ASSET IN HUMAN HISTORY   EMBARASSING 💀
 https://x.com/pete_rizzo_/status/2131920035253981638
