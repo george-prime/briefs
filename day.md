@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T16:30:05.683Z
+Updated: 2026-12-13T16:45:06.407Z
 
 Analysis
 Topic
@@ -43,35 +43,43 @@ https://x.com/BitcoinMagazine/status/2132104733301092576
 JUST IN: ODDS THE FED HIKES RATES IN JANUARY FALL TO JUST 3% ON KALSHI   THE ERA OF HIKES IS ENDING  THE FED WILL PAUSE. #BITCOIN WILL SOAR   IT’S COMING 🚀
 https://x.com/pete_rizzo_/status/2132040831309881463
 
+@DocumentingBTC 2026-12-13 15:51 views=13807
+₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Developer inscribes an entire AI open-source large language model permanently inside the Bitcoin blockchain that can never be censored.
+https://x.com/DocumentingBTC/status/2132141453208064011
+
+@Strategy 2026-12-13 16:16 views=13738
+Deep reserves create durable credit. $STRC stays covered through a 74% $BTC decline from here. $MSTR
+https://x.com/Strategy/status/2132147536034959419
+
+@callebtc 2026-12-13 09:52 views=12890
+I want to add one nuance to the ECC upgrade debate that I haven't seen anyone mention yet. It is that the urgency that companies like Google take this upgrade with does not map one-to-one to Bitcoin.  Most of these inter
+https://x.com/callebtc/status/2132051030699319764
+
 @pete_rizzo_ 2026-12-13 01:12 views=12492
 BHUTAN'S GOVERNMENT HAS NOW SOLD OFF OVER 96% OF ITS NATIONAL #BITCOIN HOLDINGS   THEY HAD 13,000 BTC BUT HOLD ONLY 500 TODAY  THEY SOLD A MASSIVE RESERVE OF THE SCARCEST ASSET IN HUMAN HISTORY   EMBARASSING 💀
 https://x.com/pete_rizzo_/status/2131920035253981638
 
-@callebtc 2026-12-13 09:52 views=12435
-I want to add one nuance to the ECC upgrade debate that I haven't seen anyone mention yet. It is that the urgency that companies like Google take this upgrade with does not map one-to-one to Bitcoin.  Most of these inter
-https://x.com/callebtc/status/2132051030699319764
-
-@pete_rizzo_ 2026-12-13 11:10 views=11571
+@pete_rizzo_ 2026-12-13 11:10 views=11728
 JUST IN: STEAK 'N SHAKE ANNOUNCES IT’S NOW GIVING FREE FRIES TO ANY CUSTOMER WHO PAYS IN #BITCOIN  WHILE THE WORLD IS PANICKING, THEY ARE USING EVERY AVAILABLE MEANS TO ACQUIRE MORE BTC  A FAST FOOD GIANT IS USING CRYPTO
 https://x.com/pete_rizzo_/status/2132070526927683742
 
-@DocumentingBTC 2026-12-13 15:51 views=11133
-₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Developer inscribes an entire AI open-source large language model permanently inside the Bitcoin blockchain that can never be censored.
-https://x.com/DocumentingBTC/status/2132141453208064011
-
-@SimplyBitcoin 2026-12-13 12:03 views=10122
+@SimplyBitcoin 2026-12-13 12:03 views=10478
 Much respect to the Bitcoiners quietly stacking a few thousand sats at a time.  Working normal jobs, raising families, making sacrifices that nobody on this timeline will ever hear about.  Those are our people.
 https://x.com/SimplyBitcoin/status/2132084063162757250
 
-@giacomozucco 2026-12-13 07:54 views=9179
-The Bitcoin network ignoring the BIP110 madness was very bullish for Bitcoin.  The Bitcoin network ignoring the Avengers Quantum mandness will be even *more* bullish, considering the government support and the higher IQ 
-https://x.com/giacomozucco/status/2132021233231290531
-
-@natbrunell 2026-12-13 15:06 views=8774
+@natbrunell 2026-12-13 15:06 views=10154
 When your loved ones tell you to sell your Bitcoin…
 https://x.com/natbrunell/status/2132130094084694235
 
+@giacomozucco 2026-12-13 07:54 views=9360
+The Bitcoin network ignoring the BIP110 madness was very bullish for Bitcoin.  The Bitcoin network ignoring the Avengers Quantum mandness will be even *more* bullish, considering the government support and the higher IQ 
+https://x.com/giacomozucco/status/2132021233231290531
+
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@alex_avoigt 2026-12-13 11:22Z views=9339
-There is a reason why I do not own shares in Nvidia, Anthropic, or SpaceX, and I won't touch them from distance. It is worth noting that 52% of SpaceX’s business comes from the data center segment, with 72% of that portion tied to a single client: Anthropic. This is a massive
-https://x.com/alex_avoigt/status/2132073653848191199
+@SawyerMerritt 2026-12-13 15:38Z views=43104
+Tesla’s Cybercab launch in Miami this week was the most successful new city Robotaxi launch ever. Videos of local residents taking Cybercab rides and sharing their experiences generated a combined 1 billion views across all social media platforms, with rave reviews. https://t.co/vJWIi91JkR
+https://x.com/SawyerMerritt/status/2132137998720348574
+
+@SawyerMerritt 2026-12-13 15:25Z views=39627
+Starship Super Heavy Booster has made it to Florida. What a sight https://t.co/RWnxQcfyfr
+https://x.com/SawyerMerritt/status/2132134818779459814
