@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T14:00:06.590Z
+Updated: 2026-12-13T14:15:05.868Z
 
 Analysis
 Topic
@@ -31,7 +31,7 @@ https://x.com/BitcoinMagazine/status/2131911137671434263
 more detail than you want to know about SHRINCS+521r1 upgrade for PQ and AI risk. TL;DR don't panic: bitcoin is upgrading defensively, phasing in algorithms is normal, AI is not magic, maybe it even helps prove lower sec
 https://x.com/adam3us/status/2132070524117295585
 
-@BitcoinMagazine 2026-12-13 13:25 views=21654
+@BitcoinMagazine 2026-12-13 13:25 views=24473
 JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀    "Stay humble and stack Bitcoins." 🚀
 https://x.com/BitcoinMagazine/status/2132104733301092576
 
@@ -43,11 +43,11 @@ https://x.com/pete_rizzo_/status/2132040831309881463
 BHUTAN'S GOVERNMENT HAS NOW SOLD OFF OVER 96% OF ITS NATIONAL #BITCOIN HOLDINGS   THEY HAD 13,000 BTC BUT HOLD ONLY 500 TODAY  THEY SOLD A MASSIVE RESERVE OF THE SCARCEST ASSET IN HUMAN HISTORY   EMBARASSING 💀
 https://x.com/pete_rizzo_/status/2131920035253981638
 
-@pete_rizzo_ 2026-12-13 11:10 views=9349
+@pete_rizzo_ 2026-12-13 11:10 views=9654
 JUST IN: STEAK 'N SHAKE ANNOUNCES IT’S NOW GIVING FREE FRIES TO ANY CUSTOMER WHO PAYS IN #BITCOIN  WHILE THE WORLD IS PANICKING, THEY ARE USING EVERY AVAILABLE MEANS TO ACQUIRE MORE BTC  A FAST FOOD GIANT IS USING CRYPTO
 https://x.com/pete_rizzo_/status/2132070526927683742
 
-@callebtc 2026-12-13 09:52 views=9033
+@callebtc 2026-12-13 09:52 views=9513
 I want to add one nuance to the ECC upgrade debate that I haven't seen anyone mention yet. It is that the urgency that companies like Google take this upgrade with does not map one-to-one to Bitcoin.  Most of these inter
 https://x.com/callebtc/status/2132051030699319764
 
