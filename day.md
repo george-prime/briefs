@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-13 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-13T05:30:05.633Z
+Updated: 2026-12-13T05:45:05.760Z
 
 Analysis
 Topic: Next hours. A reported Ledger Taproot key leak is the concrete Bitcoin item. Quantum posts are claims, not an immediate action.
