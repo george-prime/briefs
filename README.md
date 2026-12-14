@@ -11,8 +11,8 @@ Same text as the JSON files. No login required.
 
 Day Brief
 Window start: 2026-12-14 Europe/Zurich
-Horizon: Short term. What matters in the next hours. Ignore last month.
-Updated: 2026-12-14T07:15:53.422Z
+Horizon: Short term. What matters in the next hours.
+Updated: 2026-12-14T07:30:04.572Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -27,44 +27,16 @@ Bitcoin viral originals since 2026-12-14, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-14 02:44Z views=200583
-Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
-https://x.com/SawyerMerritt/status/2132305805550506361
-
-@SawyerMerritt 2026-12-14 04:29Z views=132011
-UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the Cybercabs fault. NBC: "The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the Cybercab" https://t.co/R6PV4vAwqM
-https://x.com/SawyerMerritt/status/2132332199122805142
-
-@SawyerMerritt 2026-12-14 01:12Z views=97117
-This is Tesla's new rearview camera feature in the Model 3 and Model Y. You can swipe to split the view. You can also choose 2x zoom. This is similar to Tesla’s Robotaxis. https://t.co/tA0CetMyFs
-https://x.com/SawyerMerritt/status/2132282629718413398
-
-@SawyerMerritt 2026-12-14 03:09Z views=73586
-Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone. It's actually really fun lol. https://t.co/H1fd1BRyRC
-https://x.com/SawyerMerritt/status/2132311885928132976
-
-@SawyerMerritt 2026-12-14 01:16Z views=69062
-Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
-https://x.com/SawyerMerritt/status/2132283472278622262
-
-@SawyerMerritt 2026-12-14 01:19Z views=40246
-The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
-https://x.com/SawyerMerritt/status/2132284258307772699
-
-@SawyerMerritt 2026-12-14 05:00Z views=33360
-Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Model 3s. https://t.co/5nZTAoA2cP
-https://x.com/SawyerMerritt/status/2132340048968171953
-
-@SawyerMerritt 2026-12-14 05:22Z views=25030
-Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Cybertrucks.
-https://x.com/SawyerMerritt/status/2132345487223030053
+@TeslaNerdDE 2026-12-14 07:29Z views=0
+🚨 Tesla Assisted Driving als Beifahrer in Deutschland 🇩🇪 ist aktuell nicht mehr buchbar‼️ Auf der Tesla Seite, über die man TAD bisher vom Beifahrersitz aus erleben konnte, steht jetzt nur noch „Keine anstehenden Events in Ihrer Nähe“ 👀 Ob das schon mit der Abstimmung morgen https://t.co/FWZAbfiSZa
+https://x.com/TeslaNerdDE/status/2132377497719206386
 
 ## week
 
 Week Brief
 Window start: 2026-12-14 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week. One day is not a trend.
-Updated: 2026-12-14T07:16:36.694Z
+Horizon: Medium term. What has stayed loud this week.
+Updated: 2026-12-14T07:30:08.904Z
 
 Analysis
 Topic: Medium term. What stayed loud since 2026-12-14. One day is not a trend. Supplied posts only.
@@ -79,43 +51,43 @@ Bitcoin viral originals since 2026-12-14, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-14 02:44Z views=201366
+@SawyerMerritt 2026-12-14 02:44Z views=231201
 Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
 https://x.com/SawyerMerritt/status/2132305805550506361
 
-@SawyerMerritt 2026-12-14 04:29Z views=132889
+@SawyerMerritt 2026-12-14 04:29Z views=143950
 UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the Cybercabs fault. NBC: "The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the Cybercab" https://t.co/R6PV4vAwqM
 https://x.com/SawyerMerritt/status/2132332199122805142
 
-@SawyerMerritt 2026-12-14 01:12Z views=97239
+@SawyerMerritt 2026-12-14 01:12Z views=98734
 This is Tesla's new rearview camera feature in the Model 3 and Model Y. You can swipe to split the view. You can also choose 2x zoom. This is similar to Tesla’s Robotaxis. https://t.co/tA0CetMyFs
 https://x.com/SawyerMerritt/status/2132282629718413398
 
-@SawyerMerritt 2026-12-14 03:09Z views=74621
+@SawyerMerritt 2026-12-14 03:09Z views=98650
 Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone. It's actually really fun lol. https://t.co/H1fd1BRyRC
 https://x.com/SawyerMerritt/status/2132311885928132976
 
-@SawyerMerritt 2026-12-14 01:16Z views=69105
+@SawyerMerritt 2026-12-14 01:16Z views=70061
 Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
 https://x.com/SawyerMerritt/status/2132283472278622262
 
-@SawyerMerritt 2026-12-14 01:19Z views=40275
+@SawyerMerritt 2026-12-14 01:19Z views=40546
 The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
 https://x.com/SawyerMerritt/status/2132284258307772699
 
-@SawyerMerritt 2026-12-14 05:00Z views=33430
+@SawyerMerritt 2026-12-14 05:00Z views=34234
 Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Model 3s. https://t.co/5nZTAoA2cP
 https://x.com/SawyerMerritt/status/2132340048968171953
 
-@SawyerMerritt 2026-12-14 05:22Z views=25070
+@SawyerMerritt 2026-12-14 05:22Z views=25892
 Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Cybertrucks.
 https://x.com/SawyerMerritt/status/2132345487223030053
 
-@Teslarati 2026-12-14 01:00Z views=8627
+@Teslarati 2026-12-14 01:00Z views=8711
 Elon confirms once again that all AI4 vehicles are capable of fully autonomous driving. He’s previously noted that AI5 will be reserved for Optimus. He also said, “Cybercab V1 is just an extreme optimization of fully-loaded cost per mile.” 🤖 🚗
 https://x.com/Teslarati/status/2132279418542239936
 
-@Teslarati 2026-12-14 02:04Z views=8363
+@Teslarati 2026-12-14 02:04Z views=8475
 Look at the awesome Mini Map that appears as you’re making a turn Great addition from @Tesla https://t.co/4LNSkx4HHe
 https://x.com/Teslarati/status/2132295645801169326
 
@@ -123,8 +95,8 @@ https://x.com/Teslarati/status/2132295645801169326
 
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about. Ignore one-day noise.
-Updated: 2026-12-14T07:18:38.676Z
+Horizon: Long term. What this month is about.
+Updated: 2026-12-14T07:30:13.286Z
 
 Analysis
 Topic: Quantum fear versus reported work on Bitcoin resistance to it. Tesla is a separate thread, a long chip fab schedule plus short clips.
@@ -140,7 +112,7 @@ Bitcoin viral originals since 2026-12-01, views at least 8000:
 Quantum computing is the new FUD for crypto.  Here’s why the fear is overblown.
 https://x.com/APompliano/status/2130383216242511964
 
-@DocumentingBTC 2026-12-11 17:44 views=636935
+@DocumentingBTC 2026-12-11 17:44 views=636991
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bill Gates says AI has made it possible to break into Bitcoin’s cryptographic algorithms.
 https://x.com/DocumentingBTC/status/2131445082502914156
 
@@ -180,7 +152,7 @@ https://x.com/saylor/status/2131387588422291860
 bitcoin was early, pre-emptive on quantum, with an intense 18mo R&D drive. SHRINCS has been live on BTC layer2 for 9m already. bitcoin is ahead, which is how despite being the highest value, most conservative bitcoin lea
 https://x.com/adam3us/status/2130595727034179690
 
-@BitcoinMagazine 2026-12-13 17:41 views=202901
+@BitcoinMagazine 2026-12-13 17:41 views=204718
 JUST IN: A developer inscribed an open-source AI language model directly on the Bitcoin blockchain so it can't be banned 👀  "They want to ban open-source language models. So I inscribed a language model on Bitcoin." 👏
 https://x.com/BitcoinMagazine/status/2132169018555425041
 
@@ -196,11 +168,11 @@ https://x.com/jackmallers/status/2129307977270055165
 JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀
 https://x.com/BitcoinMagazine/status/2130650193112477887
 
-@jamesob 2026-12-11 19:45 views=165590
+@jamesob 2026-12-11 19:45 views=165614
 Hashcover: a proposal to safeguard Bitcoin from an ECC break with minimal risk.  ---  An important step for Bitcoin is generalizing its security beyond a single crypto system. While we are not aware of any substantiated 
 https://x.com/jamesob/status/2131475522525831211
 
-@Strategy 2026-12-11 20:30 views=162040
+@Strategy 2026-12-11 20:30 views=162073
 A fortress balance sheet, built on Bitcoin. $45B of liquid assets against $6.7B of debt, a higher ratio than any Mag 7 company. $MSTR
 https://x.com/Strategy/status/2131486783762210870
 
@@ -216,7 +188,7 @@ https://x.com/BitcoinMagazine/status/2131088315902243219
 Bitcoin crashes are important  Crashes allow newcomers to enter. $120k+ feels like you missed it, $40k feels like an opportunity  Crashes flush out the quick buck tourists. You want investors that share the bitcoin visio
 https://x.com/100trillionUSD/status/2130279097930600608
 
-@callebtc 2026-12-12 17:00 views=147723
+@callebtc 2026-12-12 17:00 views=148044
 the vibes are so back right now, it's beautiful   the trader bros are gone  the meat-eating balls-sunning raw-milk lifestyle bitcoiners are gone  the bitcoin will save western culture and prevent wars schizos are gone  t
 https://x.com/callebtc/status/2131796403743605075
 
@@ -244,7 +216,7 @@ https://x.com/APompliano/status/2129264502608683213
 Regarding the desires for a “choose your own adventure” approach to Bitcoin cryptography migration:  We want people to migrate to safety. We can’t just look at the “let me make my own decisions” response but also have to
 https://x.com/TheBlueMatt/status/2130673100710924623
 
-@DocumentingBTC 2026-12-13 15:51 views=119515
+@DocumentingBTC 2026-12-13 15:51 views=119991
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Developer inscribes an entire AI open-source large language model permanently inside the Bitcoin blockchain that can never be censored.
 https://x.com/DocumentingBTC/status/2132141453208064011
 
@@ -276,7 +248,7 @@ https://x.com/BitcoinMagazine/status/2130294668080685075
 my hunch is that they will reveal that P-256 has only 85-bit security and that it will take >1000 years and >$1T to crack just a single bitcoin address.  I don't want to sound like a degen but I'm convinced this is a gen
 https://x.com/callebtc/status/2129284009805123675
 
-@darosior 2026-12-12 16:59 views=107169
+@darosior 2026-12-12 16:59 views=107307
 Tim Ruffing, who has spent much of the past decade developing and securing Bitcoin's secp256k1-based cryptography and is a maintainer of libsecp256k1, just posted "Why Bitcoin needs to move off secp256k1 quickly".  Cross
 https://x.com/darosior/status/2131796184519917977
 
@@ -324,7 +296,7 @@ https://x.com/BitcoinMagazine/status/2131106312100454561
 Trump is probably cooking up a bitcoin tweet for the weekend.  I don’t think he can help himself.  Will tell us Satoshi told him to do it.
 https://x.com/APompliano/status/2129037971903148086
 
-@BitcoinMagazine 2026-12-12 14:57 views=94254
+@BitcoinMagazine 2026-12-12 14:57 views=94302
 JUST IN: Tether CEO Paolo Ardoino says "Bitcoin will support post-quantum cryptography soon. No one is disputing that it shouldn't." 👀
 https://x.com/BitcoinMagazine/status/2131765405563695151
 
@@ -617,5 +589,111 @@ BREAKING: TRILLIONAIRE ELON MUSK JUST SAID #BITCOIN WILL GO QUICKLY HIGHER ONCE 
 https://x.com/pete_rizzo_/status/2129043138480161202
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@Tesla 2026-12-08 20:01Z views=3911164
+https://t.co/Fe64GZ6Dv8
+https://x.com/Tesla/status/2130392430231093463
+
+@Tesla 2026-12-03 21:43Z views=2124008
+Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June. Volume production still targeting late 2028. At full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth. After 2032, it https://t.co/tRqJM3Mvv1
+https://x.com/Tesla/status/2128606123565748272
+
+@Tesla 2026-12-09 23:44Z views=875917
+🧘‍♀️
+https://x.com/Tesla/status/2130810759110369508
+
+@Tesla 2026-12-10 22:11Z views=829035
+FSD v15 preventing T-bone accident
+https://x.com/Tesla/status/2131149852444954871
+
+@Tesla 2026-12-07 18:42Z views=806216
+Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
+https://x.com/Tesla/status/2130009964563644433
+
+@Tesla 2026-12-03 21:43Z views=779135
+Thank you to our shareholders for being a part of this mission with us – we’re building a world of amazing abundance & we’re doing it sustainably, responsibly & safely
+https://x.com/Tesla/status/2128606169279397978
+
+@Tesla 2026-12-07 21:59Z views=743670
+FSD Supervised lets you arrive relaxed
+https://x.com/Tesla/status/2130059749333033339
+
+@Tesla 2026-12-10 23:24Z views=727717
+See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
+https://x.com/Tesla/status/2131168125748216296
+
+@FredLambert 2026-12-07 19:30Z views=671629
+I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
+https://x.com/FredLambert/status/2130022081802752472
+
+@SawyerMerritt 2026-12-14 02:44Z views=231201
+Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
+https://x.com/SawyerMerritt/status/2132305805550506361
+
+@SawyerMerritt 2026-12-14 04:29Z views=143950
+UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the Cybercabs fault. NBC: "The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the Cybercab" https://t.co/R6PV4vAwqM
+https://x.com/SawyerMerritt/status/2132332199122805142
+
+@SawyerMerritt 2026-12-14 01:12Z views=98734
+This is Tesla's new rearview camera feature in the Model 3 and Model Y. You can swipe to split the view. You can also choose 2x zoom. This is similar to Tesla’s Robotaxis. https://t.co/tA0CetMyFs
+https://x.com/SawyerMerritt/status/2132282629718413398
+
+@SawyerMerritt 2026-12-14 03:09Z views=98650
+Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone. It's actually really fun lol. https://t.co/H1fd1BRyRC
+https://x.com/SawyerMerritt/status/2132311885928132976
+
+@SawyerMerritt 2026-12-14 01:16Z views=70061
+Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
+https://x.com/SawyerMerritt/status/2132283472278622262
+
+@TeslaNerdDE 2026-12-12 21:39Z views=51061
+🚨 Die neue Heck und Seitenkameraansicht erinnert sofort an den Cybertruck 🛻🔥 Die Rückfahrkamera mit den toten Winkeln erscheint jetzt während der Fahrt oben auf dem Display, ganz wie der digitale Rückspiegel im Cybertruck 📷😍 Ein Wischen von oben auf dem Touchscreen reicht, https://t.co/efaIJ7GGJi
+https://x.com/TeslaNerdDE/status/2131866589897122122
+
+@SawyerMerritt 2026-12-14 01:19Z views=40546
+The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
+https://x.com/SawyerMerritt/status/2132284258307772699
+
+@FredLambert 2026-12-08 16:10Z views=38938
+Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
+https://x.com/FredLambert/status/2130334146006315019
+
+@SawyerMerritt 2026-12-14 05:00Z views=34234
+Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Model 3s. https://t.co/5nZTAoA2cP
+https://x.com/SawyerMerritt/status/2132340048968171953
+
+@FredLambert 2026-12-07 02:57Z views=30690
+Elon Musk can’t do interviews with real journalists because he would have to be pressed on his many lies, including lying about his relationship with Epstein. Instead, he sits down with Russian asset Tim Pool. Brillant. https://t.co/qEKecns7qO
+https://x.com/FredLambert/status/2129772292674867680
+
+@SawyerMerritt 2026-12-14 05:22Z views=25892
+Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Cybertrucks.
+https://x.com/SawyerMerritt/status/2132345487223030053
+
+@alex_avoigt 2026-12-13 17:39Z views=22457
+No ads needed.
+https://x.com/alex_avoigt/status/2132168572197867873
+
+@TeslaNerdDE 2026-12-13 12:20Z views=19577
+🇩🇪 Die Vorbereitungen für TAD in Deutschland laufen🔥 Die Kamerahalterung sitzt und ich habe heute ein Vergleichsvideo aufgenommen, damit man später genau sieht, was sich ändert 🎥 Der Autopilot, der heute bei uns erlaubt ist, ruckelt durch die Kurven, will ständig die Hände am https://t.co/ID8gOScTbt
+https://x.com/TeslaNerdDE/status/2132088260201497068
+
+@FredLambert 2026-12-10 15:14Z views=18160
+Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
+https://x.com/FredLambert/status/2131045007209455919
+
+@teslamag 2026-12-02 07:05Z views=15998
+Aktuell: Tesla-Assistent TAD muss laut EU-Kommission vor Zulassung verändert werden https://t.co/qWdQLuTprP
+https://x.com/teslamag/status/2128022757220696289
+
+@TeslaNerdDE 2026-12-13 09:39Z views=9752
+🇪🇺 TAD News der Woche 🗓️ Noch zwei Tage bis Brüssel und alles steuert auf Dienstag zu 👇 🗳️ Dienstag wird es ernst Am 15. Dezember steht TAD beim TCMV als Punkt 4 auf der Tagesordnung, mit möglicher Abstimmung zwischen 10.40 und 11.10 Uhr 🇪🇺 Kroatien hat @TADWatcherDE sogar https://t.co/twnOmTqWMH
+https://x.com/TeslaNerdDE/status/2132047807884231071
+
+@Teslarati 2026-12-14 01:00Z views=8715
+Elon confirms once again that all AI4 vehicles are capable of fully autonomous driving. He’s previously noted that AI5 will be reserved for Optimus. He also said, “Cybercab V1 is just an extreme optimization of fully-loaded cost per mile.” 🤖 🚗
+https://x.com/Teslarati/status/2132279418542239936
+
+@Teslarati 2026-12-14 02:04Z views=8475
+Look at the awesome Mini Map that appears as you’re making a turn Great addition from @Tesla https://t.co/4LNSkx4HHe
+https://x.com/Teslarati/status/2132295645801169326
 
