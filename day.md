@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-14 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-14T15:00:06.652Z
+Updated: 2026-12-14T15:15:06.460Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -17,19 +17,23 @@ Bitcoin viral originals since 2026-12-14, views at least 8000:
 Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy
 https://x.com/saylor/status/2132461467370676389
 
-@BitcoinMagazine 2026-12-14 11:51 views=70279
+@BitcoinMagazine 2026-12-14 11:51 views=73756
 JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
-@pete_rizzo_ 2026-12-14 08:45 views=51227
+@pete_rizzo_ 2026-12-14 08:45 views=53284
 BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK  HERE'S HOW IT WORKS:  ⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY  ⚡ I
 https://x.com/pete_rizzo_/status/2132396465796337974
 
-@Strategy 2026-12-14 13:02 views=48512
+@Strategy 2026-12-14 13:02 views=52484
 Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy
 https://x.com/Strategy/status/2132461243634008159
 
-@BitcoinMagazine 2026-12-14 10:50 views=43753
+@BitcoinMagazine 2026-12-14 13:42 views=46247
+JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀  1,192 findings accepted so far 🫡
+https://x.com/BitcoinMagazine/status/2132471276459417695
+
+@BitcoinMagazine 2026-12-14 10:50 views=44673
 JUST IN: 🇯🇵 Japanese public company Remixpoint announces they bought ¥30 million worth of the Bitcoin dip 👀  Their limit orders filled as the price dropped 👏
 https://x.com/BitcoinMagazine/status/2132427881791869377
 
@@ -37,7 +41,11 @@ https://x.com/BitcoinMagazine/status/2132427881791869377
 JUST IN: 🇺🇸 Public companies Strategy and Strive just bought $28 million worth of Bitcoin 🚀  Strategy: 500 BTC Strive: 99 BTC
 https://x.com/BitcoinMagazine/status/2132461569619505601
 
-@blocktrainer 2026-12-14 09:43 views=14862
+@BitcoinMagazine 2026-12-14 14:51 views=15883
+LIVE: Bitcoin vs. Gold: The Quantum Test | BMTV Dec. 14, 2026 https://x.com/i/broadcasts/2rJRprVOeXlXMN
+https://x.com/BitcoinMagazine/status/2132488663556640846
+
+@blocktrainer 2026-12-14 09:43 views=15151
 Darf das Finanzamt den xpub einer Bitcoin-Wallet verlangen?   Welche Auskunftspflichten bestehen und wo die rechtlichen Grenzen liegen, erklären Dr. Ingo Heuel und Elias Tück in dieser Steuerkolumne. 👇🧐  https://www.bloc
 https://x.com/blocktrainer/status/2132411098720772421
 
@@ -45,7 +53,11 @@ https://x.com/blocktrainer/status/2132411098720772421
 BILLIONAIRE PANTERA CEO SAYS IT'S "INEVITABLE" CHINA, THE MIDDLE EAST AND RUSSIA WILL ALL HOLD TRILLIONS IN #BITCOIN  "IT’S CRAZY TO KEEP YOUR COUNTRY’S SAVINGS IN AN ASSET  CONTROLLED BY YOUR ENEMIES"  "THE DOLLAR WILL 
 https://x.com/pete_rizzo_/status/2132343576214573432
 
-@pete_rizzo_ 2026-12-14 10:44 views=10206
+@BitcoinMagazine 2026-12-14 15:02 views=11209
+JUST IN: 🇨🇿 Bitcoin hardware wallet maker Trezor says 114,133 customers were affected by a data breach at its shipping partner Skladon 👀  Exposed data includes names, delivery addresses, phone numbers and emails, and som
+https://x.com/BitcoinMagazine/status/2132491382845780474
+
+@pete_rizzo_ 2026-12-14 10:44 views=10451
 JUST IN: INVESTMENT LEGEND CATHIE WOOD JUST SAID #BITCOIN WILL BE THE CURRENCY THAT WINS THE AI REVOLUTION  “ENERGY AND MASS WILL DEFINE THE CURRENCY THAT DOMINATES THIS TECHNOLOGY REVOLUTION”  “BTC IS AHEAD OF THE CURVE
 https://x.com/pete_rizzo_/status/2132426524917690673
 
@@ -54,50 +66,50 @@ ANCHORWATCH CEO ROB HAMILTON IS AS WE SPEAK DOING EVERYTHING HE CAN TO AUDIT #BI
 https://x.com/pete_rizzo_/status/2132310861423198340
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-14 02:44Z views=856486
+@SawyerMerritt 2026-12-14 02:44Z views=881094
 Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
 https://x.com/SawyerMerritt/status/2132305805550506361
 
-@SawyerMerritt 2026-12-14 03:09Z views=356595
+@SawyerMerritt 2026-12-14 03:09Z views=361649
 Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone. It's actually really fun lol. https://t.co/H1fd1BRyRC
 https://x.com/SawyerMerritt/status/2132311885928132976
 
-@SawyerMerritt 2026-12-14 04:29Z views=334605
+@SawyerMerritt 2026-12-14 04:29Z views=339372
 UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the Cybercabs fault. NBC: "The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the Cybercab" https://t.co/R6PV4vAwqM
 https://x.com/SawyerMerritt/status/2132332199122805142
 
-@SawyerMerritt 2026-12-14 01:16Z views=108845
+@SawyerMerritt 2026-12-14 01:16Z views=110360
 Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
 https://x.com/SawyerMerritt/status/2132283472278622262
 
-@SawyerMerritt 2026-12-14 05:00Z views=55407
+@SawyerMerritt 2026-12-14 05:00Z views=56129
 Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Model 3s. https://t.co/5nZTAoA2cP
 https://x.com/SawyerMerritt/status/2132340048968171953
 
-@SawyerMerritt 2026-12-14 01:19Z views=47253
+@SawyerMerritt 2026-12-14 01:19Z views=47415
 The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
 https://x.com/SawyerMerritt/status/2132284258307772699
 
-@SawyerMerritt 2026-12-14 05:22Z views=43194
+@SawyerMerritt 2026-12-14 05:22Z views=43698
 Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Cybertrucks.
 https://x.com/SawyerMerritt/status/2132345487223030053
 
-@SawyerMerritt 2026-12-14 13:00Z views=31946
+@SawyerMerritt 2026-12-14 13:00Z views=33872
 A German politician wants a Tesla Cybertruck as a government vehicle. “I really like the Cybertruck. That's something I could certainly imagine as an addition to the vehicle fleet of the state of Saxony-Anhalt,” - Ulrich Siegmund https://t.co/odUxp2hCgW
 https://x.com/SawyerMerritt/status/2132460626664620162
 
-@Teslarati 2026-12-14 02:04Z views=10996
+@Teslarati 2026-12-14 02:04Z views=11082
 Look at the awesome Mini Map that appears as you’re making a turn Great addition from @Tesla https://t.co/4LNSkx4HHe
 https://x.com/Teslarati/status/2132295645801169326
 
-@Teslarati 2026-12-14 02:25Z views=9121
+@Teslarati 2026-12-14 02:25Z views=9163
 Loving the @bot integration with @Tesla’s 2026 Holiday Update! https://t.co/biGzIgGfMs
 https://x.com/Teslarati/status/2132300870020698434
 
-@Teslarati 2026-12-14 02:01Z views=8537
+@Teslarati 2026-12-14 02:01Z views=8585
 Tesla included a toggle that allows you to Reduce Toybox Sound Effects A lot of people complained about the sounds continuing in special modes, which got annoying throughout the drive. Tesla now allows you to turn these off https://t.co/juzDoB4GOs
 https://x.com/Teslarati/status/2132294848837235154
 
-@Teslarati 2026-12-14 02:49Z views=8175
+@Teslarati 2026-12-14 02:49Z views=8224
 Uploaded a handful of the new features in video form, check out our page for those! Tomorrow expect some more fun with this, plus v15.1.1 experimentation!
 https://x.com/Teslarati/status/2132306834237067722
