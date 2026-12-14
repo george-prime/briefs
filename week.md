@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-14 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-14T17:15:09.646Z
+Updated: 2026-12-14T17:30:11.130Z
 
 Analysis
 Topic: Medium term. What stayed loud since 2026-12-14. One day is not a trend. Supplied posts only.
@@ -17,27 +17,27 @@ Bitcoin viral originals since 2026-12-14, views at least 8000:
 Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy
 https://x.com/saylor/status/2132461467370676389
 
-@BitcoinMagazine 2026-12-14 11:51 views=97918
+@BitcoinMagazine 2026-12-14 11:51 views=100618
 JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
-@Strategy 2026-12-14 13:02 views=71926
+@Strategy 2026-12-14 13:02 views=74011
 Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy
 https://x.com/Strategy/status/2132461243634008159
 
-@BitcoinMagazine 2026-12-14 13:42 views=68963
+@BitcoinMagazine 2026-12-14 13:42 views=70539
 JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀  1,192 findings accepted so far 🫡
 https://x.com/BitcoinMagazine/status/2132471276459417695
 
-@pete_rizzo_ 2026-12-14 08:45 views=63444
+@pete_rizzo_ 2026-12-14 08:45 views=64678
 BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK  HERE'S HOW IT WORKS:  ⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY  ⚡ I
 https://x.com/pete_rizzo_/status/2132396465796337974
 
-@BitcoinMagazine 2026-12-14 10:50 views=54270
+@BitcoinMagazine 2026-12-14 10:50 views=54922
 JUST IN: 🇯🇵 Japanese public company Remixpoint announces they bought ¥30 million worth of the Bitcoin dip 👀  Their limit orders filled as the price dropped 👏
 https://x.com/BitcoinMagazine/status/2132427881791869377
 
-@BitcoinMagazine 2026-12-14 16:03 views=30024
+@BitcoinMagazine 2026-12-14 16:03 views=31481
 JUST IN: Bitcoin developer Maxim Orlovsky unveils “Golditree,” a soft fork proposal to raise Bitcoin’s classical elliptic curve security from about 128 bits to 224 bits 👀
 https://x.com/BitcoinMagazine/status/2132506665278689722
 
@@ -45,7 +45,7 @@ https://x.com/BitcoinMagazine/status/2132506665278689722
 JUST IN: 🇺🇸 Public companies Strategy and Strive just bought $28 million worth of Bitcoin 🚀  Strategy: 500 BTC Strive: 99 BTC
 https://x.com/BitcoinMagazine/status/2132461569619505601
 
-@blocktrainer 2026-12-14 09:43 views=16833
+@blocktrainer 2026-12-14 09:43 views=17001
 Darf das Finanzamt den xpub einer Bitcoin-Wallet verlangen?   Welche Auskunftspflichten bestehen und wo die rechtlichen Grenzen liegen, erklären Dr. Ingo Heuel und Elias Tück in dieser Steuerkolumne. 👇🧐  https://www.bloc
 https://x.com/blocktrainer/status/2132411098720772421
 
@@ -53,19 +53,19 @@ https://x.com/blocktrainer/status/2132411098720772421
 LIVE: Bitcoin vs. Gold: The Quantum Test | BMTV Dec. 14, 2026 https://x.com/i/broadcasts/2rJRprVOeXlXMN
 https://x.com/BitcoinMagazine/status/2132488663556640846
 
-@pete_rizzo_ 2026-12-14 10:44 views=11967
+@pete_rizzo_ 2026-12-14 10:44 views=12138
 JUST IN: INVESTMENT LEGEND CATHIE WOOD JUST SAID #BITCOIN WILL BE THE CURRENCY THAT WINS THE AI REVOLUTION  “ENERGY AND MASS WILL DEFINE THE CURRENCY THAT DOMINATES THIS TECHNOLOGY REVOLUTION”  “BTC IS AHEAD OF THE CURVE
 https://x.com/pete_rizzo_/status/2132426524917690673
+
+@pete_rizzo_ 2026-12-14 14:44 views=11866
+BREAKING: #BITCOIN DEVELOPER DR. MAXIM ORLOVSKY JUST RELEASED A NEW SOFT FORK PROPOSAL TO MAKE BTC QUANTUM PROOF  NOBODY'S COINS GET FROZEN, NOT EVEN SATOSHI'S  THERE ARE NO DEADLINES AND NOBODY IS FORCED TO MOVE THEIR B
+https://x.com/pete_rizzo_/status/2132487011227385980
 
 @pete_rizzo_ 2026-12-14 05:15 views=11700
 BILLIONAIRE PANTERA CEO SAYS IT'S "INEVITABLE" CHINA, THE MIDDLE EAST AND RUSSIA WILL ALL HOLD TRILLIONS IN #BITCOIN  "IT’S CRAZY TO KEEP YOUR COUNTRY’S SAVINGS IN AN ASSET  CONTROLLED BY YOUR ENEMIES"  "THE DOLLAR WILL 
 https://x.com/pete_rizzo_/status/2132343576214573432
 
-@pete_rizzo_ 2026-12-14 14:44 views=11444
-BREAKING: #BITCOIN DEVELOPER DR. MAXIM ORLOVSKY JUST RELEASED A NEW SOFT FORK PROPOSAL TO MAKE BTC QUANTUM PROOF  NOBODY'S COINS GET FROZEN, NOT EVEN SATOSHI'S  THERE ARE NO DEADLINES AND NOBODY IS FORCED TO MOVE THEIR B
-https://x.com/pete_rizzo_/status/2132487011227385980
-
-@TheBitcoinConf 2026-12-14 14:21 views=11285
+@TheBitcoinConf 2026-12-14 14:21 views=11655
 🚨 FORBES SAYS '2027 WILL BE UNLIKE ANYTHING WE'VE EVER SEEN' WITH #BITCOIN HEADING TOWARDS THE $10.8 TRILLION SITTING IN U.S. 401(K)S ⚡️   THIS IS HUGE FOR MASS ADOPTION! 👏
 https://x.com/TheBitcoinConf/status/2132481180683419813
 
@@ -77,7 +77,7 @@ https://x.com/BitcoinMagazine/status/2132491382845780474
 ANCHORWATCH CEO ROB HAMILTON IS AS WE SPEAK DOING EVERYTHING HE CAN TO AUDIT #BITCOIN’S QUANTUM UPGRADE  HE IS USING A GLOBAL AI SWARM TO REVIEW EVERY LINE OF CODE   WHILE OTHERS ARE PANICKING, HE IS MARSHALING AN ARMY T
 https://x.com/pete_rizzo_/status/2132310861423198340
 
-@natbrunell 2026-12-14 14:50 views=8864
+@natbrunell 2026-12-14 14:50 views=9101
 Bitcoin developers are debating the biggest security upgrade in the network’s history. The Fed defied Trump. And millions of Americans are locked out of their own retirement accounts.  Another eventful week. I break it d
 https://x.com/natbrunell/status/2132488339601215793
 
@@ -86,50 +86,50 @@ This is why Bitcoin developers are WORRIED
 https://x.com/DocumentingBTC/status/2132482850394087556
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-14 02:44Z views=1023987
+@SawyerMerritt 2026-12-14 02:44Z views=1037560
 Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
 https://x.com/SawyerMerritt/status/2132305805550506361
 
-@SawyerMerritt 2026-12-14 03:09Z views=393492
+@SawyerMerritt 2026-12-14 03:09Z views=396023
 Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone. It's actually really fun lol. https://t.co/H1fd1BRyRC
 https://x.com/SawyerMerritt/status/2132311885928132976
 
-@SawyerMerritt 2026-12-14 04:29Z views=368624
+@SawyerMerritt 2026-12-14 04:29Z views=371070
 UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the Cybercabs fault. NBC: "The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the Cybercab" https://t.co/R6PV4vAwqM
 https://x.com/SawyerMerritt/status/2132332199122805142
 
-@SawyerMerritt 2026-12-14 01:16Z views=124484
+@SawyerMerritt 2026-12-14 01:16Z views=125957
 Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
 https://x.com/SawyerMerritt/status/2132283472278622262
 
-@SawyerMerritt 2026-12-14 05:00Z views=60929
+@SawyerMerritt 2026-12-14 05:00Z views=61608
 Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Model 3s. https://t.co/5nZTAoA2cP
 https://x.com/SawyerMerritt/status/2132340048968171953
 
-@SawyerMerritt 2026-12-14 13:00Z views=51270
+@SawyerMerritt 2026-12-14 13:00Z views=52767
 A German politician wants a Tesla Cybertruck as a government vehicle. “I really like the Cybertruck. That's something I could certainly imagine as an addition to the vehicle fleet of the state of Saxony-Anhalt,” - Ulrich Siegmund https://t.co/odUxp2hCgW
 https://x.com/SawyerMerritt/status/2132460626664620162
 
-@SawyerMerritt 2026-12-14 01:19Z views=48858
+@SawyerMerritt 2026-12-14 01:19Z views=48990
 The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
 https://x.com/SawyerMerritt/status/2132284258307772699
 
-@SawyerMerritt 2026-12-14 05:22Z views=46690
+@SawyerMerritt 2026-12-14 05:22Z views=46943
 Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Cybertrucks.
 https://x.com/SawyerMerritt/status/2132345487223030053
 
-@Teslarati 2026-12-14 02:04Z views=11610
+@Teslarati 2026-12-14 02:04Z views=11670
 Look at the awesome Mini Map that appears as you’re making a turn Great addition from @Tesla https://t.co/4LNSkx4HHe
 https://x.com/Teslarati/status/2132295645801169326
 
-@Teslarati 2026-12-14 12:34Z views=10522
+@Teslarati 2026-12-14 12:34Z views=11108
 Tesla FSD v15 is rolling out to the Model 3!
 https://x.com/Teslarati/status/2132454215171690651
 
-@Teslarati 2026-12-14 02:25Z views=9486
+@Teslarati 2026-12-14 02:25Z views=9517
 Loving the @bot integration with @Tesla’s 2026 Holiday Update! https://t.co/biGzIgGfMs
 https://x.com/Teslarati/status/2132300870020698434
 
-@Teslarati 2026-12-14 02:49Z views=8464
+@Teslarati 2026-12-14 02:49Z views=8488
 Uploaded a handful of the new features in video form, check out our page for those! Tomorrow expect some more fun with this, plus v15.1.1 experimentation!
 https://x.com/Teslarati/status/2132306834237067722
