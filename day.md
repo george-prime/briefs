@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-14 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-14T13:00:05.379Z
+Updated: 2026-12-14T13:15:06.171Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -13,15 +13,15 @@ Open questions: Is the NBC headline change also in the article body, or only in 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-14, views at least 8000:
-@BitcoinMagazine 2026-12-14 10:50 views=35751
+@BitcoinMagazine 2026-12-14 10:50 views=37302
 JUST IN: 🇯🇵 Japanese public company Remixpoint announces they bought ¥30 million worth of the Bitcoin dip 👀  Their limit orders filled as the price dropped 👏
 https://x.com/BitcoinMagazine/status/2132427881791869377
 
-@pete_rizzo_ 2026-12-14 08:45 views=30705
+@pete_rizzo_ 2026-12-14 08:45 views=33418
 BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK  HERE'S HOW IT WORKS:  ⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY  ⚡ I
 https://x.com/pete_rizzo_/status/2132396465796337974
 
-@blocktrainer 2026-12-14 09:43 views=11882
+@blocktrainer 2026-12-14 09:43 views=12295
 Darf das Finanzamt den xpub einer Bitcoin-Wallet verlangen?   Welche Auskunftspflichten bestehen und wo die rechtlichen Grenzen liegen, erklären Dr. Ingo Heuel und Elias Tück in dieser Steuerkolumne. 👇🧐  https://www.bloc
 https://x.com/blocktrainer/status/2132411098720772421
 
@@ -33,7 +33,7 @@ https://x.com/pete_rizzo_/status/2132343576214573432
 ANCHORWATCH CEO ROB HAMILTON IS AS WE SPEAK DOING EVERYTHING HE CAN TO AUDIT #BITCOIN’S QUANTUM UPGRADE  HE IS USING A GLOBAL AI SWARM TO REVIEW EVERY LINE OF CODE   WHILE OTHERS ARE PANICKING, HE IS MARSHALING AN ARMY T
 https://x.com/pete_rizzo_/status/2132310861423198340
 
-@pete_rizzo_ 2026-12-14 10:44 views=8123
+@pete_rizzo_ 2026-12-14 10:44 views=8494
 JUST IN: INVESTMENT LEGEND CATHIE WOOD JUST SAID #BITCOIN WILL BE THE CURRENCY THAT WINS THE AI REVOLUTION  “ENERGY AND MASS WILL DEFINE THE CURRENCY THAT DOMINATES THIS TECHNOLOGY REVOLUTION”  “BTC IS AHEAD OF THE CURVE
 https://x.com/pete_rizzo_/status/2132426524917690673
 
