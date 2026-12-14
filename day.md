@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-14 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-14T03:00:06.642Z
+Updated: 2026-12-14T03:15:07.308Z
 
 Analysis
 Topic
@@ -22,34 +22,30 @@ Bitcoin viral originals since 2026-12-14, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-13 23:33Z views=84140
-Tesla has added a new Home Garage choice to the arrivals options with FSD V15.1.1 https://t.co/C9pTDWMaZs
-https://x.com/SawyerMerritt/status/2132257706949870049
-
-@SawyerMerritt 2026-12-14 00:57Z views=57343
-This is cool, a small map now pops up as you arrive to your destination with FSD V15 in Reality View. https://t.co/jlWgt44Tcm
-https://x.com/SawyerMerritt/status/2132278660119830772
-
-@SawyerMerritt 2026-12-14 01:05Z views=52020
+@SawyerMerritt 2026-12-14 01:05Z views=108087
 This is awesome. Your Grok @Bots are now available directly in your Tesla. They can send text messages for you, including emojis. You can talk to each of your Bots directly, and check their status at a glance. https://t.co/9KUOgwCJPM
 https://x.com/SawyerMerritt/status/2132280676263026901
 
-@SawyerMerritt 2026-12-14 01:12Z views=47931
+@SawyerMerritt 2026-12-14 00:57Z views=60704
+This is cool, a small map now pops up as you arrive to your destination with FSD V15 in Reality View. https://t.co/jlWgt44Tcm
+https://x.com/SawyerMerritt/status/2132278660119830772
+
+@SawyerMerritt 2026-12-14 01:12Z views=52537
 This is Tesla's new rearview camera feature in the Model 3 and Model Y. You can swipe to split the view. You can also choose 2x zoom. This is similar to Tesla’s Robotaxis. https://t.co/tA0CetMyFs
 https://x.com/SawyerMerritt/status/2132282629718413398
 
-@SawyerMerritt 2026-12-14 01:07Z views=47520
+@SawyerMerritt 2026-12-14 01:07Z views=51125
 In Tesla's new Santa Mode, Optimus sits on the back of the sleigh and points in the direction you're signaling to turn. The arrows in Reality View are also red and green in the new Santa Mode. The sleigh has rocket thrusters. https://t.co/aMlfz0Aq4g
 https://x.com/SawyerMerritt/status/2132281280511291419
 
-@SawyerMerritt 2026-12-14 01:16Z views=40932
+@SawyerMerritt 2026-12-14 01:16Z views=44402
 Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
 https://x.com/SawyerMerritt/status/2132283472278622262
 
-@SawyerMerritt 2026-12-14 01:19Z views=28468
+@SawyerMerritt 2026-12-14 01:19Z views=29942
 The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
 https://x.com/SawyerMerritt/status/2132284258307772699
 
-@SawyerMerritt 2026-12-14 02:44Z views=13928
+@SawyerMerritt 2026-12-14 02:44Z views=21840
 Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
 https://x.com/SawyerMerritt/status/2132305805550506361
