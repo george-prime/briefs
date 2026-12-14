@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-14 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-14T15:15:06.460Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-14T15:17:06.631Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -66,38 +66,6 @@ ANCHORWATCH CEO ROB HAMILTON IS AS WE SPEAK DOING EVERYTHING HE CAN TO AUDIT #BI
 https://x.com/pete_rizzo_/status/2132310861423198340
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-14 02:44Z views=881094
-Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
-https://x.com/SawyerMerritt/status/2132305805550506361
-
-@SawyerMerritt 2026-12-14 03:09Z views=361649
-Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone. It's actually really fun lol. https://t.co/H1fd1BRyRC
-https://x.com/SawyerMerritt/status/2132311885928132976
-
-@SawyerMerritt 2026-12-14 04:29Z views=339372
-UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the Cybercabs fault. NBC: "The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the Cybercab" https://t.co/R6PV4vAwqM
-https://x.com/SawyerMerritt/status/2132332199122805142
-
-@SawyerMerritt 2026-12-14 01:16Z views=110360
-Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
-https://x.com/SawyerMerritt/status/2132283472278622262
-
-@SawyerMerritt 2026-12-14 05:00Z views=56129
-Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Model 3s. https://t.co/5nZTAoA2cP
-https://x.com/SawyerMerritt/status/2132340048968171953
-
-@SawyerMerritt 2026-12-14 01:19Z views=47415
-The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
-https://x.com/SawyerMerritt/status/2132284258307772699
-
-@SawyerMerritt 2026-12-14 05:22Z views=43698
-Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Cybertrucks.
-https://x.com/SawyerMerritt/status/2132345487223030053
-
-@SawyerMerritt 2026-12-14 13:00Z views=33872
-A German politician wants a Tesla Cybertruck as a government vehicle. “I really like the Cybertruck. That's something I could certainly imagine as an addition to the vehicle fleet of the state of Saxony-Anhalt,” - Ulrich Siegmund https://t.co/odUxp2hCgW
-https://x.com/SawyerMerritt/status/2132460626664620162
-
 @Teslarati 2026-12-14 02:04Z views=11082
 Look at the awesome Mini Map that appears as you’re making a turn Great addition from @Tesla https://t.co/4LNSkx4HHe
 https://x.com/Teslarati/status/2132295645801169326
