@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-14 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-14T00:15:09.698Z
+Updated: 2026-12-14T00:30:11.008Z
 
 Analysis
 Topic
@@ -41,10 +41,10 @@ Bitcoin viral originals since 2026-12-14, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-13 23:15Z views=66980
+@SawyerMerritt 2026-12-13 23:15Z views=80689
 Tesla's 2026 Holiday Update has just officially started rolling out to AI4 vehicles. It comes with FSD V15.1.1. Downloading now on my Model Y. What's new: • Rear view camera is now available on the Model 3/Y. Remains visible when blind spot camera is on. • New higher quality https://t.co/wBoSYGuXoc
 https://x.com/SawyerMerritt/status/2132253126686110085
 
-@SawyerMerritt 2026-12-13 23:33Z views=31491
+@SawyerMerritt 2026-12-13 23:33Z views=39705
 Tesla has added a new Home Garage choice to the arrivals options with FSD V15.1.1 https://t.co/C9pTDWMaZs
 https://x.com/SawyerMerritt/status/2132257706949870049
