@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-14 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-14T11:30:10.711Z
+Updated: 2026-12-14T11:45:11.253Z
 
 Analysis
 Topic: Medium term. What stayed loud since 2026-12-14. One day is not a trend. Supplied posts only.
@@ -13,7 +13,11 @@ Open questions: Did any Tesla post stay loud after 2026-12-14? Are there Bitcoin
 
 Viral posts:
 Bitcoin viral originals since 2026-12-14, views at least 8000:
-@pete_rizzo_ 2026-12-14 08:45 views=18997
+@BitcoinMagazine 2026-12-14 10:50 views=25192
+JUST IN: 🇯🇵 Japanese public company Remixpoint announces they bought ¥30 million worth of the Bitcoin dip 👀  Their limit orders filled as the price dropped 👏
+https://x.com/BitcoinMagazine/status/2132427881791869377
+
+@pete_rizzo_ 2026-12-14 08:45 views=20814
 BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK  HERE'S HOW IT WORKS:  ⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY  ⚡ I
 https://x.com/pete_rizzo_/status/2132396465796337974
 
@@ -25,55 +29,55 @@ https://x.com/pete_rizzo_/status/2132343576214573432
 ANCHORWATCH CEO ROB HAMILTON IS AS WE SPEAK DOING EVERYTHING HE CAN TO AUDIT #BITCOIN’S QUANTUM UPGRADE  HE IS USING A GLOBAL AI SWARM TO REVIEW EVERY LINE OF CODE   WHILE OTHERS ARE PANICKING, HE IS MARSHALING AN ARMY T
 https://x.com/pete_rizzo_/status/2132310861423198340
 
-@blocktrainer 2026-12-14 09:43 views=8057
+@blocktrainer 2026-12-14 09:43 views=9038
 Darf das Finanzamt den xpub einer Bitcoin-Wallet verlangen?   Welche Auskunftspflichten bestehen und wo die rechtlichen Grenzen liegen, erklären Dr. Ingo Heuel und Elias Tück in dieser Steuerkolumne. 👇🧐  https://www.bloc
 https://x.com/blocktrainer/status/2132411098720772421
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-14 02:44Z views=543647
+@SawyerMerritt 2026-12-14 02:44Z views=561849
 Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
 https://x.com/SawyerMerritt/status/2132305805550506361
 
-@SawyerMerritt 2026-12-14 03:09Z views=254342
+@SawyerMerritt 2026-12-14 03:09Z views=262429
 Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone. It's actually really fun lol. https://t.co/H1fd1BRyRC
 https://x.com/SawyerMerritt/status/2132311885928132976
 
-@SawyerMerritt 2026-12-14 04:29Z views=247545
+@SawyerMerritt 2026-12-14 04:29Z views=253900
 UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the Cybercabs fault. NBC: "The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the Cybercab" https://t.co/R6PV4vAwqM
 https://x.com/SawyerMerritt/status/2132332199122805142
 
-@SawyerMerritt 2026-12-14 01:12Z views=120484
+@SawyerMerritt 2026-12-14 01:12Z views=121663
 This is Tesla's new rearview camera feature in the Model 3 and Model Y. You can swipe to split the view. You can also choose 2x zoom. This is similar to Tesla’s Robotaxis. https://t.co/tA0CetMyFs
 https://x.com/SawyerMerritt/status/2132282629718413398
 
-@SawyerMerritt 2026-12-14 01:16Z views=85616
+@SawyerMerritt 2026-12-14 01:16Z views=86715
 Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
 https://x.com/SawyerMerritt/status/2132283472278622262
 
-@SawyerMerritt 2026-12-14 01:19Z views=43874
+@SawyerMerritt 2026-12-14 01:19Z views=44085
 The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
 https://x.com/SawyerMerritt/status/2132284258307772699
 
-@SawyerMerritt 2026-12-14 05:00Z views=42910
+@SawyerMerritt 2026-12-14 05:00Z views=43701
 Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Model 3s. https://t.co/5nZTAoA2cP
 https://x.com/SawyerMerritt/status/2132340048968171953
 
-@SawyerMerritt 2026-12-14 05:22Z views=33613
+@SawyerMerritt 2026-12-14 05:22Z views=34199
 Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Cybertrucks.
 https://x.com/SawyerMerritt/status/2132345487223030053
 
-@Teslarati 2026-12-14 01:00Z views=10470
+@Teslarati 2026-12-14 01:00Z views=10566
 Elon confirms once again that all AI4 vehicles are capable of fully autonomous driving. He’s previously noted that AI5 will be reserved for Optimus. He also said, “Cybercab V1 is just an extreme optimization of fully-loaded cost per mile.” 🤖 🚗
 https://x.com/Teslarati/status/2132279418542239936
 
-@Teslarati 2026-12-14 02:04Z views=9704
+@Teslarati 2026-12-14 02:04Z views=9783
 Look at the awesome Mini Map that appears as you’re making a turn Great addition from @Tesla https://t.co/4LNSkx4HHe
 https://x.com/Teslarati/status/2132295645801169326
 
-@Teslarati 2026-12-14 01:55Z views=8329
+@Teslarati 2026-12-14 01:55Z views=8402
 Here’s a look at Tesla’s new Rear View Mirror and Side Camera that can be accessed by swiping down from the top of the screen You can also hold down the Camera button on the steering wheel. It can be magnified as well!! https://t.co/wVAjfhJp1h
 https://x.com/Teslarati/status/2132293348710908216
 
-@Teslarati 2026-12-14 02:25Z views=8074
+@Teslarati 2026-12-14 02:25Z views=8150
 Loving the @bot integration with @Tesla’s 2026 Holiday Update! https://t.co/biGzIgGfMs
 https://x.com/Teslarati/status/2132300870020698434
