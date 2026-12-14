@@ -1,21 +1,15 @@
 Day Brief
 Window start: 2026-12-14 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-14T07:15:05.484Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-14T07:15:53.422Z
 
 Analysis
-Topic
-Next hours. Two Bitcoin posts in the supplied set. No Tesla posts.
-Bitcoin
-Bitcoin Magazine (2026-12-13 00:36, 41945 views) reports that SHRINCS, called Bitcoin's proposed post-quantum signature scheme, is being stress-tested by AI agents from over 100 contributors. The post quotes Nic Carter: "Current status: saving bitcoin". Pete Rizzo (2026-12-13 01:12, 12492 views) reports Bhutan's government has sold off over 96% of its national bitcoin holdings. He says they had 13,000 BTC and hold only 500 today, and calls that embarrassing. Claims as posted, not verified. No prices in the posts.
-Tesla
-None.
-What lasts
-Only if checked against a source: the SHRINCS stress test, and the claimed move from 13,000 BTC to 500. Until then they are posts, not facts.
-What is noise
-The line "saving bitcoin", emoji, all caps, "scarcest asset in human history", and "embarrassing". Views show how far the posts traveled, not whether they are right.
-Open questions
-What is being stress-tested, by whom, and does any result arrive in the next hours? What primary record shows 13,000 BTC and then 500, and when were sales made? These posts do not say.
+Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
+Bitcoin: None. No viral originals since 2026-12-14 with views of at least 8000.
+Tesla: Source is @SawyerMerritt on 2026-12-14. Treat every claim as reported, not verified. Top clip is a first 16-minute drive on FSD V15.1.1, 200583 views. He says the build feels polished and confident on that initial drive, and he points to Holiday Update items: Grok Bot, Santa Mode, a new rearview camera feature, and a popup map. Next, 132011 views: he says NBC 6 deleted a post and updated a headline to say a pickup collided with the Cybercab, and that it was not the Cybercab's fault. Also posted: Model 3 and Model Y rearview camera with swipe to split the view and 2x zoom, which he says is similar to Robotaxis, 97117 views. Roadster game using a phone as controller, 73586 views. Santa Mode intro, 69062 views. Last Grok Bot used now shows in the top menu bar, 40246 views.
+What lasts: The NBC item. He reports a deleted post and a headline now saying the pickup collided with the Cybercab. That is the claim most likely to be checked in the next hours. The split view and 2x zoom is a concrete feature claim for Model 3 and Model Y.
+What is noise: Santa Mode, the Roadster game, and Grok Bot menu placement. They drew views. They do not change the next few hours.
+Open questions: Is the NBC headline change also in the article body, or only in the lines he posted? Do other drivers on V15.1.1 report the same polished feel, or is this one 16-minute initial drive?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-14, views at least 8000:
