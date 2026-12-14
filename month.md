@@ -1,7 +1,7 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about. Ignore one-day noise.
-Updated: 2026-12-14T15:21:04.804Z
+Horizon: Long term. What this month is about.
+Updated: 2026-12-14T15:30:12.538Z
 
 Analysis
 Topic: The quantum question. Fear, reported fixes, and no verified break in these posts.
@@ -17,7 +17,7 @@ Bitcoin viral originals since 2026-12-01, views at least 8000:
 Quantum computing is the new FUD for crypto.  Here’s why the fear is overblown.
 https://x.com/APompliano/status/2130383216242511964
 
-@DocumentingBTC 2026-12-11 17:44 views=639260
+@DocumentingBTC 2026-12-11 17:44 views=639345
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bill Gates says AI has made it possible to break into Bitcoin’s cryptographic algorithms.
 https://x.com/DocumentingBTC/status/2131445082502914156
 
@@ -41,7 +41,7 @@ https://x.com/100trillionUSD/status/2129270098309312586
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: First quantum-proof Bitcoin transactions have been sent on the blockchain.
 https://x.com/DocumentingBTC/status/2129549116510232783
 
-@BitcoinMagazine 2026-12-13 17:41 views=252449
+@BitcoinMagazine 2026-12-13 17:41 views=253644
 JUST IN: A developer inscribed an open-source AI language model directly on the Bitcoin blockchain so it can't be banned 👀  "They want to ban open-source language models. So I inscribed a language model on Bitcoin." 👏
 https://x.com/BitcoinMagazine/status/2132169018555425041
 
@@ -389,6 +389,10 @@ https://x.com/APompliano/status/2131782278023917857
 some quick math on different bitcoin PQ migration scenarios  - bitcoin has 162M UTXOs - a full migration needs around 19-24 GB of block space - migrating the entire UTXO set would take 104-164 days if 100% of block space
 https://x.com/callebtc/status/2129277771314557043
 
+@Strategy 2026-12-14 13:02 views=56043
+Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy
+https://x.com/Strategy/status/2132461243634008159
+
 @pete_rizzo_ 2026-12-05 16:45 views=55981
 LEGENDARY STANFORD CRYPTOGRAPHER DAN BONEH JUST SAID THERE IS ABSOLUTELY NO REASON FOR #BITCOIN TO PANIC OVER QUANTUM   "IF YOU THINK QUANTUM IS GOING TO AFFECT THE SECURITY OF BLOCKCHAINS, YOU'RE WRONG"  “THE WORLD TODA
 https://x.com/pete_rizzo_/status/2129255729622344019
@@ -453,10 +457,6 @@ https://x.com/BitcoinMagazine/status/2130092280170057966
 BREAKING: BILLIONAIRE MICHAEL SAYLOR JUST ANNOUNCED STRATEGY IS BUYING MORE #BITCOIN  HE IS BUYING THE ABSOLUTE GENERATIONAL BOTTOM   LET’S F*CKING GO 🚀
 https://x.com/pete_rizzo_/status/2129567813295800827
 
-@Strategy 2026-12-14 13:02 views=53785
-Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy
-https://x.com/Strategy/status/2132461243634008159
-
 @lopp 2026-12-05 17:57 views=53570
 Joint statement TL;DR  "Researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet... These findings... aren't an immediate threat to the public."  GFY, vague c
 https://x.com/lopp/status/2129273885850050956
@@ -494,4 +494,114 @@ Cem thinks the next big opportunity in Bitcoin comes "when it is washed out and 
 https://x.com/natbrunell/status/2129208800360169946
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@Tesla 2026-12-08 20:01Z views=3917761
+https://t.co/Fe64GZ6Dv8
+https://x.com/Tesla/status/2130392430231093463
+
+@Tesla 2026-12-03 21:43Z views=2125118
+Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June. Volume production still targeting late 2028. At full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth. After 2032, it https://t.co/tRqJM3Mvv1
+https://x.com/Tesla/status/2128606123565748272
+
+@SawyerMerritt 2026-12-14 02:44Z views=904552
+Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc. Overall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr
+https://x.com/SawyerMerritt/status/2132305805550506361
+
+@Tesla 2026-12-09 23:44Z views=878627
+🧘‍♀️
+https://x.com/Tesla/status/2130810759110369508
+
+@Tesla 2026-12-10 22:11Z views=832794
+FSD v15 preventing T-bone accident
+https://x.com/Tesla/status/2131149852444954871
+
+@Tesla 2026-12-07 18:42Z views=806963
+Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
+https://x.com/Tesla/status/2130009964563644433
+
+@Tesla 2026-12-03 21:43Z views=779536
+Thank you to our shareholders for being a part of this mission with us – we’re building a world of amazing abundance & we’re doing it sustainably, responsibly & safely
+https://x.com/Tesla/status/2128606169279397978
+
+@Tesla 2026-12-07 21:59Z views=744558
+FSD Supervised lets you arrive relaxed
+https://x.com/Tesla/status/2130059749333033339
+
+@Tesla 2026-12-10 23:24Z views=730973
+See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
+https://x.com/Tesla/status/2131168125748216296
+
+@FredLambert 2026-12-07 19:30Z views=671743
+I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
+https://x.com/FredLambert/status/2130022081802752472
+
+@SawyerMerritt 2026-12-14 03:09Z views=366470
+Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone. It's actually really fun lol. https://t.co/H1fd1BRyRC
+https://x.com/SawyerMerritt/status/2132311885928132976
+
+@SawyerMerritt 2026-12-14 04:29Z views=344387
+UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the Cybercabs fault. NBC: "The headline of the story was updated, and a social media post was replaced, to make clear that the pickup collided with the Cybercab" https://t.co/R6PV4vAwqM
+https://x.com/SawyerMerritt/status/2132332199122805142
+
+@SawyerMerritt 2026-12-14 01:16Z views=111990
+Here's the new Santa Mode intro in Tesla’s Holiday Update https://t.co/OC2sOoyVJ6
+https://x.com/SawyerMerritt/status/2132283472278622262
+
+@SawyerMerritt 2026-12-14 05:00Z views=56756
+Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Model 3s. https://t.co/5nZTAoA2cP
+https://x.com/SawyerMerritt/status/2132340048968171953
+
+@SawyerMerritt 2026-12-14 01:19Z views=47602
+The Grok Bot you most recently interacted with now appears in the top menu bar in your Tesla. It’ll bring that bot up if you tap on it. https://t.co/392INihTvh
+https://x.com/SawyerMerritt/status/2132284258307772699
+
+@SawyerMerritt 2026-12-14 05:22Z views=44186
+Tesla FSD V15 and the Holiday Update has just officially started rolling out to customer Cybertrucks.
+https://x.com/SawyerMerritt/status/2132345487223030053
+
+@FredLambert 2026-12-08 16:10Z views=38942
+Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
+https://x.com/FredLambert/status/2130334146006315019
+
+@SawyerMerritt 2026-12-14 13:00Z views=36270
+A German politician wants a Tesla Cybertruck as a government vehicle. “I really like the Cybertruck. That's something I could certainly imagine as an addition to the vehicle fleet of the state of Saxony-Anhalt,” - Ulrich Siegmund https://t.co/odUxp2hCgW
+https://x.com/SawyerMerritt/status/2132460626664620162
+
+@FredLambert 2026-12-07 02:57Z views=30700
+Elon Musk can’t do interviews with real journalists because he would have to be pressed on his many lies, including lying about his relationship with Epstein. Instead, he sits down with Russian asset Tim Pool. Brillant. https://t.co/qEKecns7qO
+https://x.com/FredLambert/status/2129772292674867680
+
+@alex_avoigt 2026-12-13 17:39Z views=25779
+No ads needed.
+https://x.com/alex_avoigt/status/2132168572197867873
+
+@TeslaNerdDE 2026-12-13 12:20Z views=24114
+🇩🇪 Die Vorbereitungen für TAD in Deutschland laufen🔥 Die Kamerahalterung sitzt und ich habe heute ein Vergleichsvideo aufgenommen, damit man später genau sieht, was sich ändert 🎥 Der Autopilot, der heute bei uns erlaubt ist, ruckelt durch die Kurven, will ständig die Hände am https://t.co/ID8gOScTbt
+https://x.com/TeslaNerdDE/status/2132088260201497068
+
+@FredLambert 2026-12-10 15:14Z views=18186
+Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
+https://x.com/FredLambert/status/2131045007209455919
+
+@teslamag 2026-12-02 07:05Z views=15999
+Aktuell: Tesla-Assistent TAD muss laut EU-Kommission vor Zulassung verändert werden https://t.co/qWdQLuTprP
+https://x.com/teslamag/status/2128022757220696289
+
+@Teslarati 2026-12-14 02:04Z views=11162
+Look at the awesome Mini Map that appears as you’re making a turn Great addition from @Tesla https://t.co/4LNSkx4HHe
+https://x.com/Teslarati/status/2132295645801169326
+
+@TeslaNerdDE 2026-12-13 09:39Z views=10799
+🇪🇺 TAD News der Woche 🗓️ Noch zwei Tage bis Brüssel und alles steuert auf Dienstag zu 👇 🗳️ Dienstag wird es ernst Am 15. Dezember steht TAD beim TCMV als Punkt 4 auf der Tagesordnung, mit möglicher Abstimmung zwischen 10.40 und 11.10 Uhr 🇪🇺 Kroatien hat @TADWatcherDE sogar https://t.co/twnOmTqWMH
+https://x.com/TeslaNerdDE/status/2132047807884231071
+
+@Teslarati 2026-12-14 02:25Z views=9214
+Loving the @bot integration with @Tesla’s 2026 Holiday Update! https://t.co/biGzIgGfMs
+https://x.com/Teslarati/status/2132300870020698434
+
+@Teslarati 2026-12-14 02:01Z views=8638
+Tesla included a toggle that allows you to Reduce Toybox Sound Effects A lot of people complained about the sounds continuing in special modes, which got annoying throughout the drive. Tesla now allows you to turn these off https://t.co/juzDoB4GOs
+https://x.com/Teslarati/status/2132294848837235154
+
+@Teslarati 2026-12-14 02:49Z views=8255
+Uploaded a handful of the new features in video form, check out our page for those! Tomorrow expect some more fun with this, plus v15.1.1 experimentation!
+https://x.com/Teslarati/status/2132306834237067722
