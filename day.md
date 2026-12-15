@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-15 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-15T07:00:05.499Z
+Updated: 2026-12-15T07:15:07.392Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -26,26 +26,26 @@ JUST IN: BILLIONAIRE JACK DORSEY’S BLOCK JUST GAVE AWAY NEARLY $1,000,000 IN F
 https://x.com/pete_rizzo_/status/2132675766097969256
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-15 00:39Z views=112612
+@SawyerMerritt 2026-12-15 00:39Z views=115263
 Tesla has updated its Robotaxi mile counter to account for a larger vehicle fleet. The fleet is now driving 367,000 miles per day on average, up from 230,000 miles per day 12 days ago, a 60% increase. That's also a nearly 4.3x increase in miles per day from two months ago. https://t.co/H65kugyx3L
 https://x.com/SawyerMerritt/status/2132636652249980996
 
-@SawyerMerritt 2026-12-15 01:21Z views=92136
+@SawyerMerritt 2026-12-15 01:21Z views=93516
 With FSD V15.1.1, Tron Mode now tints the entire screen red in Tesla’s new Reality View. You can also now activate it while driving, without having to put the car in Park. And in Halloween Mode, your car is now translucent. https://t.co/VRtaQtmwRy
 https://x.com/SawyerMerritt/status/2132647162156867979
 
-@SawyerMerritt 2026-12-15 00:20Z views=44521
+@SawyerMerritt 2026-12-15 00:20Z views=44826
 Tesla FSD V15.1.2 has just started rolling out. Downloading now on my Model Y. No change to release notes. https://t.co/7PiaaVsObh
 https://x.com/SawyerMerritt/status/2132631812543221845
 
-@SawyerMerritt 2026-12-15 05:04Z views=26173
+@SawyerMerritt 2026-12-15 05:04Z views=27411
 👀👀
 https://x.com/SawyerMerritt/status/2132703353247588807
 
-@DriveTeslaca 2026-12-15 03:58Z views=9110
+@DriveTeslaca 2026-12-15 03:58Z views=10543
 Tesla faces proposed Canadian class action over Full Self-Driving hardware https://t.co/3LzWgFDIfl
 https://x.com/DriveTeslaca/status/2132686827714941334
 
-@Teslarati 2026-12-15 03:37Z views=8139
+@Teslarati 2026-12-15 03:37Z views=8266
 Elon at Mar-a-Lago for the G20 Leaders Summit dinner: https://t.co/7AleUqyFgb
 https://x.com/Teslarati/status/2132681444749365645
