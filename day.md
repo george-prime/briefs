@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-15 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-15T01:00:06.441Z
+Updated: 2026-12-15T01:15:07.548Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -16,10 +16,10 @@ Bitcoin viral originals since 2026-12-15, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-15 00:20Z views=17589
+@SawyerMerritt 2026-12-15 00:20Z views=21094
 Tesla FSD V15.1.2 has just started rolling out. Downloading now on my Model Y. No change to release notes. https://t.co/7PiaaVsObh
 https://x.com/SawyerMerritt/status/2132631812543221845
 
-@SawyerMerritt 2026-12-15 00:39Z views=14010
+@SawyerMerritt 2026-12-15 00:39Z views=20838
 Tesla has updated its Robotaxi mile counter to account for a larger vehicle fleet. The fleet is now driving 367,000 miles per day on average, up from 230,000 miles per day 12 days ago, a 60% increase. That's also a nearly 4.3x increase in miles per day from two months ago. https://t.co/H65kugyx3L
 https://x.com/SawyerMerritt/status/2132636652249980996
