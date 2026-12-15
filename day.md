@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-15 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-15T00:15:06.598Z
+Updated: 2026-12-15T00:30:06.797Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
