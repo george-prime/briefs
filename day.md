@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-15 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-15T03:00:05.737Z
+Updated: 2026-12-15T03:15:07.668Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -16,14 +16,14 @@ Bitcoin viral originals since 2026-12-15, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-15 00:39Z views=51589
+@SawyerMerritt 2026-12-15 00:39Z views=56871
 Tesla has updated its Robotaxi mile counter to account for a larger vehicle fleet. The fleet is now driving 367,000 miles per day on average, up from 230,000 miles per day 12 days ago, a 60% increase. That's also a nearly 4.3x increase in miles per day from two months ago. https://t.co/H65kugyx3L
 https://x.com/SawyerMerritt/status/2132636652249980996
 
-@SawyerMerritt 2026-12-15 01:21Z views=49309
+@SawyerMerritt 2026-12-15 01:21Z views=53870
 With FSD V15.1.1, Tron Mode now tints the entire screen red in Tesla’s new Reality View. You can also now activate it while driving, without having to put the car in Park. And in Halloween Mode, your car is now translucent. https://t.co/VRtaQtmwRy
 https://x.com/SawyerMerritt/status/2132647162156867979
 
-@SawyerMerritt 2026-12-15 00:20Z views=34813
+@SawyerMerritt 2026-12-15 00:20Z views=35970
 Tesla FSD V15.1.2 has just started rolling out. Downloading now on my Model Y. No change to release notes. https://t.co/7PiaaVsObh
 https://x.com/SawyerMerritt/status/2132631812543221845
