@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-15 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-15T15:15:06.403Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-15T15:17:06.488Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -93,19 +93,3 @@ https://x.com/SawyerMerritt/status/2132703353247588807
 @SawyerMerritt 2026-12-15 00:20Z views=53781
 Tesla FSD V15.1.2 has just started rolling out. Downloading now on my Model Y. No change to release notes. https://t.co/7PiaaVsObh
 https://x.com/SawyerMerritt/status/2132631812543221845
-
-@Teslarati 2026-12-15 03:37Z views=16103
-Elon at Mar-a-Lago for the G20 Leaders Summit dinner: https://t.co/7AleUqyFgb
-https://x.com/Teslarati/status/2132681444749365645
-
-@Teslarati 2026-12-15 01:54Z views=9902
-I'm currently using @bot to help me Christmas shop My wife and I had two rules this year: no lists and no ordering online; we have to buy in-store @bot is not only helping me with gift ideas for her hobbies, but also helping me find those items nearby
-https://x.com/Teslarati/status/2132655456279470312
-
-@Teslarati 2026-12-15 04:53Z views=8599
-I don’t believe that anyone currently has a better overall ownership experience than Tesla owners -best autonomy platform -best infrastructure at the best price -best software update program among major automakers -best and most responsive executive group
-https://x.com/Teslarati/status/2132700604573315251
-
-@Teslarati 2026-12-15 02:31Z views=8426
-Already getting Tesla Full Self-Driving v15.1.2! I’m going Christmas shopping tomorrow so lots of footage and frequent thoughts will be incoming tomorrow https://t.co/2WogVb6MRX
-https://x.com/Teslarati/status/2132664732238884912
