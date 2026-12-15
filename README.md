@@ -138,7 +138,8 @@ Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our 
 https://x.com/Strategy/status/2132461243634008159
 
 @BitcoinMagazine 2026-12-14 11:51 views=172740
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @BitcoinMagazine 2026-12-14 13:42 views=133721
@@ -472,7 +473,8 @@ Emergency Press Conference: Bitcoin isn't broken and is preparing to become quan
 https://x.com/jackmallers/status/2129307977270055165
 
 @BitcoinMagazine 2026-12-14 11:51 views=172740
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @jamesob 2026-12-11 19:45 views=167024
