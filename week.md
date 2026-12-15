@@ -14,7 +14,8 @@ Open questions: Did any Tesla post stay loud after 2026-12-14? Are there Bitcoin
 Viral posts:
 Bitcoin viral originals since 2026-12-14, views at least 8000:
 @BitcoinMagazine 2026-12-14 11:51 views=155921
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @Strategy 2026-12-14 13:02 views=139229

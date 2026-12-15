@@ -86,7 +86,8 @@ the vibes are so back right now, it's beautiful   the trader bros are gone  the 
 https://x.com/callebtc/status/2131796403743605075
 
 @BitcoinMagazine 2026-12-14 11:51 views=155921
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @lopp 2026-12-05 13:44 views=155368

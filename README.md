@@ -12,7 +12,7 @@ Same text as the JSON files. No login required.
 Day Brief
 Window start: 2026-12-15 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-15T06:15:06.150Z
+Updated: 2026-12-15T06:30:03.810Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -24,24 +24,16 @@ Open questions: Is the NBC headline change also in the article body, or only in 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-15, views at least 8000:
-None.
+@pete_rizzo_ 2026-12-15 01:00 views=27116
+JUST IN: WORLD’S LARGEST MINER BITDEER JUST MINED 250 #BITCOIN THIS WEEK AND SOLD EVERY SINGLE SAT  THEY NOW HOLD ZERO BTC  THEY ARE CONTINUING TO DUMP MILLIONS’ WORTH OF BTC INTO THIS CRASH  THEY ARE SELLING AT HISTORIC
+https://x.com/pete_rizzo_/status/2132641802444226937
+
+@pete_rizzo_ 2026-12-15 03:15 views=8007
+JUST IN: BILLIONAIRE JACK DORSEY’S BLOCK JUST GAVE AWAY NEARLY $1,000,000 IN FREE #BITCOIN THIS MONTH  HE’S PUTTING FREEDOM MONEY IN PEOPLE’S HANDS DURING THE BIGGEST BEAR MARKET IN YEARS  HE IS DOING EVERYTHING HE CAN T
+https://x.com/pete_rizzo_/status/2132675766097969256
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-15 00:39Z views=103449
-Tesla has updated its Robotaxi mile counter to account for a larger vehicle fleet. The fleet is now driving 367,000 miles per day on average, up from 230,000 miles per day 12 days ago, a 60% increase. That's also a nearly 4.3x increase in miles per day from two months ago. https://t.co/H65kugyx3L
-https://x.com/SawyerMerritt/status/2132636652249980996
-
-@SawyerMerritt 2026-12-15 01:21Z views=87649
-With FSD V15.1.1, Tron Mode now tints the entire screen red in Tesla’s new Reality View. You can also now activate it while driving, without having to put the car in Park. And in Halloween Mode, your car is now translucent. https://t.co/VRtaQtmwRy
-https://x.com/SawyerMerritt/status/2132647162156867979
-
-@SawyerMerritt 2026-12-15 00:20Z views=43520
-Tesla FSD V15.1.2 has just started rolling out. Downloading now on my Model Y. No change to release notes. https://t.co/7PiaaVsObh
-https://x.com/SawyerMerritt/status/2132631812543221845
-
-@SawyerMerritt 2026-12-15 05:04Z views=21291
-👀👀
-https://x.com/SawyerMerritt/status/2132703353247588807
+None.
 
 ## week
 
@@ -61,7 +53,8 @@ Open questions: Did any Tesla post stay loud after 2026-12-14? Are there Bitcoin
 Viral posts:
 Bitcoin viral originals since 2026-12-14, views at least 8000:
 @BitcoinMagazine 2026-12-14 11:51 views=155921
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @Strategy 2026-12-14 13:02 views=139229
@@ -355,7 +348,8 @@ the vibes are so back right now, it's beautiful   the trader bros are gone  the 
 https://x.com/callebtc/status/2131796403743605075
 
 @BitcoinMagazine 2026-12-14 11:51 views=155921
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @lopp 2026-12-05 13:44 views=155368
