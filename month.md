@@ -1,7 +1,7 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about. Ignore one-day noise.
-Updated: 2026-12-15T15:21:12.026Z
+Horizon: Long term. What this month is about.
+Updated: 2026-12-15T15:30:11.983Z
 
 Analysis
 Topic: Quantum fear versus reported work on a quantum-safe Bitcoin path. That is the month. One-day headlines are not.
@@ -41,7 +41,7 @@ https://x.com/100trillionUSD/status/2129270098309312586
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: First quantum-proof Bitcoin transactions have been sent on the blockchain.
 https://x.com/DocumentingBTC/status/2129549116510232783
 
-@BitcoinMagazine 2026-12-13 17:41 views=297470
+@BitcoinMagazine 2026-12-13 17:41 views=297664
 JUST IN: A developer inscribed an open-source AI language model directly on the Bitcoin blockchain so it can't be banned 👀  "They want to ban open-source language models. So I inscribed a language model on Bitcoin." 👏
 https://x.com/BitcoinMagazine/status/2132169018555425041
 
@@ -61,7 +61,7 @@ https://x.com/saylor/status/2131387588422291860
 bitcoin was early, pre-emptive on quantum, with an intense 18mo R&D drive. SHRINCS has been live on BTC layer2 for 9m already. bitcoin is ahead, which is how despite being the highest value, most conservative bitcoin lea
 https://x.com/adam3us/status/2130595727034179690
 
-@Strategy 2026-12-14 13:02 views=186908
+@Strategy 2026-12-14 13:02 views=188707
 Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy
 https://x.com/Strategy/status/2132461243634008159
 
@@ -69,7 +69,7 @@ https://x.com/Strategy/status/2132461243634008159
 Same shit, different pile:  2026 AI/QC fud + Binance hack 2022 Luna/3AC blowup + FTX default 2018 ICO crackdown + Faketoshi BSV fork 2014 MtGox default + Bitstamp hack  Notice the leading role of government and their med
 https://x.com/100trillionUSD/status/2129600975337930939
 
-@BitcoinMagazine 2026-12-14 11:51 views=175038
+@BitcoinMagazine 2026-12-14 11:51 views=175288
 JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
@@ -89,7 +89,7 @@ https://x.com/BitcoinMagazine/status/2130650193112477887
 A fortress balance sheet, built on Bitcoin. $45B of liquid assets against $6.7B of debt, a higher ratio than any Mag 7 company. $MSTR
 https://x.com/Strategy/status/2131486783762210870
 
-@callebtc 2026-12-12 17:00 views=157745
+@callebtc 2026-12-12 17:00 views=157752
 the vibes are so back right now, it's beautiful   the trader bros are gone  the meat-eating balls-sunning raw-milk lifestyle bitcoiners are gone  the bitcoin will save western culture and prevent wars schizos are gone  t
 https://x.com/callebtc/status/2131796403743605075
 
@@ -393,6 +393,10 @@ https://x.com/Strategy/status/2130728468769890726
 In an age of abundance, the hardest asset prevails. $BTC
 https://x.com/Strategy/status/2130697039063437705
 
+@BitcoinMagazine 2026-12-15 12:57 views=61263
+Last week, Microsoft co-founder Bill Gates claimed AI could break Bitcoin's cryptography.  This week, a wave of AI-assisted attacks exploiting a flaw in Microsoft's server software hit ~80 US agencies.  Maybe fix your ow
+https://x.com/BitcoinMagazine/status/2132822273723634134
+
 @saifedean 2026-12-12 16:36 views=60391
 This must look impressive if you think dancing in front of a central bank matters more than increasing money supply.
 https://x.com/saifedean/status/2131790243174969836
@@ -412,10 +416,6 @@ https://x.com/APompliano/status/2131782278023917857
 @DocumentingBTC 2026-12-10 14:24 views=57926
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Architect of Bitcoin’s cryptographic core software, Peter Wuille issues new statement on the quantum proof development plan:  “I do want to be realistic here. A migration away from secp256k1 is an extremely amb
 https://x.com/DocumentingBTC/status/2131032284023152870
-
-@BitcoinMagazine 2026-12-15 12:57 views=56763
-Last week, Microsoft co-founder Bill Gates claimed AI could break Bitcoin's cryptography.  This week, a wave of AI-assisted attacks exploiting a flaw in Microsoft's server software hit ~80 US agencies.  Maybe fix your ow
-https://x.com/BitcoinMagazine/status/2132822273723634134
 
 @BitcoinMagazine 2026-12-11 15:02 views=56699
 JUST IN: Ledger says taproot accounts that sent Bitcoin using its Bitcoin app before version 2.6.0 may be at risk and urges affected users to move funds today.
@@ -494,4 +494,94 @@ Joint statement TL;DR  "Researchers at Anthropic and OpenAI separately found wea
 https://x.com/lopp/status/2129273885850050956
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@Tesla 2026-12-08 20:01Z views=3936383
+https://t.co/Fe64GZ6Dv8
+https://x.com/Tesla/status/2130392430231093463
+
+@Tesla 2026-12-09 23:44Z views=887267
+🧘‍♀️
+https://x.com/Tesla/status/2130810759110369508
+
+@Tesla 2026-12-10 22:11Z views=844902
+FSD v15 preventing T-bone accident
+https://x.com/Tesla/status/2131149852444954871
+
+@Tesla 2026-12-07 18:42Z views=809689
+Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
+https://x.com/Tesla/status/2130009964563644433
+
+@Tesla 2026-12-03 21:43Z views=781155
+Thank you to our shareholders for being a part of this mission with us – we’re building a world of amazing abundance & we’re doing it sustainably, responsibly & safely
+https://x.com/Tesla/status/2128606169279397978
+
+@Tesla 2026-12-07 21:59Z views=747711
+FSD Supervised lets you arrive relaxed
+https://x.com/Tesla/status/2130059749333033339
+
+@Tesla 2026-12-10 23:24Z views=742755
+See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
+https://x.com/Tesla/status/2131168125748216296
+
+@Tesla 2026-12-14 22:06Z views=693147
+Running errands with Cybercab
+https://x.com/Tesla/status/2132598218299236812
+
+@FredLambert 2026-12-07 19:30Z views=671968
+I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
+https://x.com/FredLambert/status/2130022081802752472
+
+@SawyerMerritt 2026-12-15 00:39Z views=179692
+Tesla has updated its Robotaxi mile counter to account for a larger vehicle fleet. The fleet is now driving 367,000 miles per day on average, up from 230,000 miles per day 12 days ago, a 60% increase. That's also a nearly 4.3x increase in miles per day from two months ago. https://t.co/H65kugyx3L
+https://x.com/SawyerMerritt/status/2132636652249980996
+
+@SawyerMerritt 2026-12-14 19:03Z views=162895
+SpaceX has officially announced that it is currently targeting December 20th at 4 PM ET for Starship's 16th flight. Flight info & changes vs flight 15: • Will attempt to return and catch both Starship and Super Heavy at Starbase • Increased Super Heavy propellant reserves for https://t.co/KQzMkdjPSS
+https://x.com/SawyerMerritt/status/2132552102685651107
+
+@SawyerMerritt 2026-12-15 01:21Z views=129053
+With FSD V15.1.1, Tron Mode now tints the entire screen red in Tesla’s new Reality View. You can also now activate it while driving, without having to put the car in Park. And in Halloween Mode, your car is now translucent. https://t.co/VRtaQtmwRy
+https://x.com/SawyerMerritt/status/2132647162156867979
+
+@SawyerMerritt 2026-12-14 13:00Z views=98890
+A German politician wants a Tesla Cybertruck as a government vehicle. “I really like the Cybertruck. That's something I could certainly imagine as an addition to the vehicle fleet of the state of Saxony-Anhalt,” - Ulrich Siegmund https://t.co/odUxp2hCgW
+https://x.com/SawyerMerritt/status/2132460626664620162
+
+@SawyerMerritt 2026-12-15 12:05Z views=62682
+European Commission spokeswoman on today's approval of @Tesla Assisted Driving (FSD Supervised): "The Commission will now adopt a decision authorizing the Netherlands to grant an EU type-approval to the Tesla Assisted Driving system in January, which means that the system can be
+https://x.com/SawyerMerritt/status/2132809190590533650
+
+@SawyerMerritt 2026-12-15 05:04Z views=55821
+👀👀
+https://x.com/SawyerMerritt/status/2132703353247588807
+
+@SawyerMerritt 2026-12-15 00:20Z views=54010
+Tesla FSD V15.1.2 has just started rolling out. Downloading now on my Model Y. No change to release notes. https://t.co/7PiaaVsObh
+https://x.com/SawyerMerritt/status/2132631812543221845
+
+@FredLambert 2026-12-08 16:10Z views=38963
+Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
+https://x.com/FredLambert/status/2130334146006315019
+
+@FredLambert 2026-12-10 15:14Z views=18301
+Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
+https://x.com/FredLambert/status/2131045007209455919
+
+@Teslarati 2026-12-15 03:37Z views=16276
+Elon at Mar-a-Lago for the G20 Leaders Summit dinner: https://t.co/7AleUqyFgb
+https://x.com/Teslarati/status/2132681444749365645
+
+@Teslarati 2026-12-15 01:54Z views=9992
+I'm currently using @bot to help me Christmas shop My wife and I had two rules this year: no lists and no ordering online; we have to buy in-store @bot is not only helping me with gift ideas for her hobbies, but also helping me find those items nearby
+https://x.com/Teslarati/status/2132655456279470312
+
+@Teslarati 2026-12-15 04:53Z views=8683
+I don’t believe that anyone currently has a better overall ownership experience than Tesla owners -best autonomy platform -best infrastructure at the best price -best software update program among major automakers -best and most responsive executive group
+https://x.com/Teslarati/status/2132700604573315251
+
+@Teslarati 2026-12-15 02:31Z views=8456
+Already getting Tesla Full Self-Driving v15.1.2! I’m going Christmas shopping tomorrow so lots of footage and frequent thoughts will be incoming tomorrow https://t.co/2WogVb6MRX
+https://x.com/Teslarati/status/2132664732238884912
+
+@Teslarati 2026-12-14 22:31Z views=8028
+SpaceX is aiming for as early as Sunday, December 20 for the 16th test flight of Starship Elon Musk says SpaceX will aim to catch both the Ship and Booster 🤞 https://t.co/gQZAwe4kBW
+https://x.com/Teslarati/status/2132604348987285906

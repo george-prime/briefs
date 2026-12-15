@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-15 Europe/Zurich
-Horizon: Short term. What matters in the next hours. Ignore last month.
-Updated: 2026-12-15T15:17:06.488Z
+Horizon: Short term. What matters in the next hours.
+Updated: 2026-12-15T15:30:03.443Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -13,51 +13,51 @@ Open questions: Is the NBC headline change also in the article body, or only in 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-15, views at least 8000:
-@BitcoinMagazine 2026-12-15 12:57 views=54868
+@BitcoinMagazine 2026-12-15 12:57 views=61263
 Last week, Microsoft co-founder Bill Gates claimed AI could break Bitcoin's cryptography.  This week, a wave of AI-assisted attacks exploiting a flaw in Microsoft's server software hit ~80 US agencies.  Maybe fix your ow
 https://x.com/BitcoinMagazine/status/2132822273723634134
 
-@APompliano 2026-12-15 13:11 views=34013
+@APompliano 2026-12-15 13:11 views=38079
 Bitcoin. Gold. Productive land.  The money printer is never, ever going to stop.  Protect yourself.
 https://x.com/APompliano/status/2132825990951043241
 
-@pete_rizzo_ 2026-12-15 11:32 views=32386
+@pete_rizzo_ 2026-12-15 11:32 views=34529
 4 DAYS AGO, BILL GATES SAID AI HAS MADE IT POSSIBLE TO “BREAK #BITCOIN’S CRYPTOGRAPHY”  TODAY FRANCE’S MINISTRY OF FINANCE JUST ANNOUNCED THEY GOT HACKED VIA A MICROSOFT SOFTWARE BUG  ZERO BTC HACKED. MEANWHILE MICROSOFT
 https://x.com/pete_rizzo_/status/2132801077997101463
 
-@adam3us 2026-12-15 08:08 views=29610
+@adam3us 2026-12-15 08:08 views=30037
 in context of PQ/AI bitcoin planning, a design rationale self-question "what would simplicity do?" not much because you can "microcode" anything... implication wallet security best-practices can be covered in a separate 
 https://x.com/adam3us/status/2132749539803103509
+
+@callebtc 2026-12-15 08:43 views=28375
+France’s Ministry of Finance hacked  KYC = Kill Your Customer https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
+https://x.com/callebtc/status/2132758550287982885
 
 @pete_rizzo_ 2026-12-15 01:00 views=27116
 JUST IN: WORLD’S LARGEST MINER BITDEER JUST MINED 250 #BITCOIN THIS WEEK AND SOLD EVERY SINGLE SAT  THEY NOW HOLD ZERO BTC  THEY ARE CONTINUING TO DUMP MILLIONS’ WORTH OF BTC INTO THIS CRASH  THEY ARE SELLING AT HISTORIC
 https://x.com/pete_rizzo_/status/2132641802444226937
 
-@callebtc 2026-12-15 08:43 views=26927
-France’s Ministry of Finance hacked  KYC = Kill Your Customer https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
-https://x.com/callebtc/status/2132758550287982885
+@Strategy 2026-12-15 14:43 views=23792
+The world needs a Digital Capital network. $BTC is the winner.
+https://x.com/Strategy/status/2132849127033581918
 
-@pete_rizzo_ 2026-12-15 09:41 views=20600
+@pete_rizzo_ 2026-12-15 09:41 views=21510
 JUST IN: #BITCOIN DEVELOPER PETER RIZUN JUST BUILT A QUANTUM-RESISTANT HARDWARE WALLET ON A CHIP THAT COSTS ONLY $5  IT SIGNS TRANSACTIONS IN A FRACTION OF A SECOND WITH ZERO ADDRESS REUSE  AND RECOVERS FROM A NORMAL 12-
 https://x.com/pete_rizzo_/status/2132772921273692523
 
-@BitcoinMagazine 2026-12-15 14:37 views=19446
+@BitcoinMagazine 2026-12-15 14:37 views=21248
 LIVE: Can Bitcoin Upgrade in Time? | BMTV Dec. 14, 2026 https://x.com/i/broadcasts/2gqYPEjozPRNKy
 https://x.com/BitcoinMagazine/status/2132847591247303084
-
-@Strategy 2026-12-15 14:43 views=18274
-The world needs a Digital Capital network. $BTC is the winner.
-https://x.com/Strategy/status/2132849127033581918
 
 @DocumentingBTC 2026-12-15 01:21 views=17771
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Developer sends quantum proof Bitcoin transaction using a $5 hardware wallet
 https://x.com/DocumentingBTC/status/2132647151737954365
 
-@DocumentingBTC 2026-12-15 12:41 views=15721
+@DocumentingBTC 2026-12-15 12:41 views=16314
 No one is talking about this tradeoff. Quantum proof transactions take up much more space.
 https://x.com/DocumentingBTC/status/2132818241932120298
 
-@relai_app 2026-12-15 04:49 views=12360
+@relai_app 2026-12-15 04:49 views=12765
 Is 5 Bitcoin enough to retire on?
 https://x.com/relai_app/status/2132699471347851528
 
@@ -65,31 +65,17 @@ https://x.com/relai_app/status/2132699471347851528
 Bitcoin to $20k or $200k?  I sat down with @Scaramucci, who shared what he got wrong about Bitcoin, why he still hasn't sold, and where he thinks the price goes in 2027.  Chapters: 00:00 Trailer 00:54 What Really Caused 
 https://x.com/natbrunell/status/2132839652365045823
 
-@saifedean 2026-12-15 12:15 views=10506
+@saifedean 2026-12-15 12:15 views=10595
 BitGo CEO Mike Belshe joins me to discuss AI and quantum threats to bitcoin, possible upgrade paths, and the trade-offs involved.
 https://x.com/saifedean/status/2132811771274568175
+
+@pete_rizzo_ 2026-12-15 13:31 views=8496
+JUST IN: #BITCOIN CORE DEVELOPER MATT CORALLO JUST SAID HE IS “VERY CONFIDENT” THE QUANTUM UPGRADE WILL ACTIVATE WITH “NO PROBLEM”  “I’M NOT WORRIED ABOUT ACTIVATION AT ALL”  “I’M REALLY FOCUSED RIGHT NOW ON JUST GETTING
+https://x.com/pete_rizzo_/status/2132830885049147661
 
 @pete_rizzo_ 2026-12-15 03:15 views=8007
 JUST IN: BILLIONAIRE JACK DORSEY’S BLOCK JUST GAVE AWAY NEARLY $1,000,000 IN FREE #BITCOIN THIS MONTH  HE’S PUTTING FREEDOM MONEY IN PEOPLE’S HANDS DURING THE BIGGEST BEAR MARKET IN YEARS  HE IS DOING EVERYTHING HE CAN T
 https://x.com/pete_rizzo_/status/2132675766097969256
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-15 00:39Z views=177807
-Tesla has updated its Robotaxi mile counter to account for a larger vehicle fleet. The fleet is now driving 367,000 miles per day on average, up from 230,000 miles per day 12 days ago, a 60% increase. That's also a nearly 4.3x increase in miles per day from two months ago. https://t.co/H65kugyx3L
-https://x.com/SawyerMerritt/status/2132636652249980996
-
-@SawyerMerritt 2026-12-15 01:21Z views=127695
-With FSD V15.1.1, Tron Mode now tints the entire screen red in Tesla’s new Reality View. You can also now activate it while driving, without having to put the car in Park. And in Halloween Mode, your car is now translucent. https://t.co/VRtaQtmwRy
-https://x.com/SawyerMerritt/status/2132647162156867979
-
-@SawyerMerritt 2026-12-15 12:05Z views=60686
-European Commission spokeswoman on today's approval of @Tesla Assisted Driving (FSD Supervised): "The Commission will now adopt a decision authorizing the Netherlands to grant an EU type-approval to the Tesla Assisted Driving system in January, which means that the system can be
-https://x.com/SawyerMerritt/status/2132809190590533650
-
-@SawyerMerritt 2026-12-15 05:04Z views=55183
-👀👀
-https://x.com/SawyerMerritt/status/2132703353247588807
-
-@SawyerMerritt 2026-12-15 00:20Z views=53781
-Tesla FSD V15.1.2 has just started rolling out. Downloading now on my Model Y. No change to release notes. https://t.co/7PiaaVsObh
-https://x.com/SawyerMerritt/status/2132631812543221845
+None.
