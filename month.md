@@ -1,7 +1,7 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
 Horizon: Long term. What this month is about.
-Updated: 2026-12-16T12:00:14.282Z
+Updated: 2026-12-16T12:15:14.194Z
 
 Analysis
 Topic: Quantum fear versus reported work on a quantum-safe Bitcoin path. That is the month. One-day headlines are not.
@@ -41,7 +41,7 @@ https://x.com/100trillionUSD/status/2129270098309312586
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: First quantum-proof Bitcoin transactions have been sent on the blockchain.
 https://x.com/DocumentingBTC/status/2129549116510232783
 
-@BitcoinMagazine 2026-12-13 17:41 views=304648
+@BitcoinMagazine 2026-12-13 17:41 views=304747
 JUST IN: A developer inscribed an open-source AI language model directly on the Bitcoin blockchain so it can't be banned 👀  "They want to ban open-source language models. So I inscribed a language model on Bitcoin." 👏
 https://x.com/BitcoinMagazine/status/2132169018555425041
 
@@ -61,21 +61,21 @@ https://x.com/saylor/status/2131387588422291860
 bitcoin was early, pre-emptive on quantum, with an intense 18mo R&D drive. SHRINCS has been live on BTC layer2 for 9m already. bitcoin is ahead, which is how despite being the highest value, most conservative bitcoin lea
 https://x.com/adam3us/status/2130595727034179690
 
-@Strategy 2026-12-14 13:02 views=201874
+@Strategy 2026-12-14 13:02 views=201899
 Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy
 https://x.com/Strategy/status/2132461243634008159
 
-@BitcoinMagazine 2026-12-14 11:51 views=189350
+@BitcoinMagazine 2026-12-14 11:51 views=189390
 JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
+
+@BitcoinMagazine 2026-12-15 12:57 views=185178
+Last week, Microsoft co-founder Bill Gates claimed AI could break Bitcoin's cryptography.  This week, a wave of AI-assisted attacks exploiting a flaw in Microsoft's server software hit ~80 US agencies.  Maybe fix your ow
+https://x.com/BitcoinMagazine/status/2132822273723634134
 
 @100trillionUSD 2026-12-06 15:36 views=184673
 Same shit, different pile:  2026 AI/QC fud + Binance hack 2022 Luna/3AC blowup + FTX default 2018 ICO crackdown + Faketoshi BSV fork 2014 MtGox default + Bitstamp hack  Notice the leading role of government and their med
 https://x.com/100trillionUSD/status/2129600975337930939
-
-@BitcoinMagazine 2026-12-15 12:57 views=184550
-Last week, Microsoft co-founder Bill Gates claimed AI could break Bitcoin's cryptography.  This week, a wave of AI-assisted attacks exploiting a flaw in Microsoft's server software hit ~80 US agencies.  Maybe fix your ow
-https://x.com/BitcoinMagazine/status/2132822273723634134
 
 @jackmallers 2026-12-05 20:12 views=172867
 Emergency Press Conference: Bitcoin isn't broken and is preparing to become quantum-proof money.  Bitcoin Core developers are targeting January 2027 for draft proposals to add post-quantum signatures.  As a community, le
@@ -113,11 +113,11 @@ https://x.com/100trillionUSD/status/2130279097930600608
 AI will take your job long before it takes your Bitcoin.
 https://x.com/saylor/status/2130676081732788502
 
-@DocumentingBTC 2026-12-13 15:51 views=142999
+@DocumentingBTC 2026-12-13 15:51 views=143008
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Developer inscribes an entire AI open-source large language model permanently inside the Bitcoin blockchain that can never be censored.
 https://x.com/DocumentingBTC/status/2132141453208064011
 
-@BitcoinMagazine 2026-12-14 13:42 views=141854
+@BitcoinMagazine 2026-12-14 13:42 views=141872
 JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀  1,192 findings accepted so far 🫡
 https://x.com/BitcoinMagazine/status/2132471276459417695
 
@@ -141,11 +141,11 @@ https://x.com/APompliano/status/2129264502608683213
 Regarding the desires for a “choose your own adventure” approach to Bitcoin cryptography migration:  We want people to migrate to safety. We can’t just look at the “let me make my own decisions” response but also have to
 https://x.com/TheBlueMatt/status/2130673100710924623
 
-@pete_rizzo_ 2026-12-15 11:32 views=122892
+@pete_rizzo_ 2026-12-15 11:32 views=123323
 4 DAYS AGO, BILL GATES SAID AI HAS MADE IT POSSIBLE TO “BREAK #BITCOIN’S CRYPTOGRAPHY”  TODAY FRANCE’S MINISTRY OF FINANCE JUST ANNOUNCED THEY GOT HACKED VIA A MICROSOFT SOFTWARE BUG  ZERO BTC HACKED. MEANWHILE MICROSOFT
 https://x.com/pete_rizzo_/status/2132801077997101463
 
-@APompliano 2026-12-14 18:11 views=122341
+@APompliano 2026-12-14 18:11 views=122725
 In the age of AI, Bitcoin will only be more valuable.  Scarcity becomes more important in a world of abundance.
 https://x.com/APompliano/status/2132538950044508237
 
@@ -161,7 +161,7 @@ https://x.com/saylor/status/2129924626583023969
 #BITCOIN DEVELOPER HUNTER BEAST JUST STAYED UP FOR 24 HOURS STRAIGHT TO DEFEND BTC FROM QUANTUM  HE RELEASED A FULL PLAN TO UPGRADE BTC TO PROTECT AGAINST QUANTUM ATTACKS  HE HAS BEEN WORKING FULL TIME FOR YEARS TO FIND 
 https://x.com/pete_rizzo_/status/2129665932771381464
 
-@BitcoinMagazine 2026-12-15 16:17 views=115929
+@BitcoinMagazine 2026-12-15 16:17 views=116609
 JUST IN: Developer Peter Rizun demos a post-quantum Bitcoin wallet that runs on a $5 chip 👀  It signs in a fraction of a second and recovers from a 12-word seed.
 https://x.com/BitcoinMagazine/status/2132872669242831047
 
@@ -189,7 +189,7 @@ https://x.com/BitcoinMagazine/status/2130294668080685075
 my hunch is that they will reveal that P-256 has only 85-bit security and that it will take >1000 years and >$1T to crack just a single bitcoin address.  I don't want to sound like a degen but I'm convinced this is a gen
 https://x.com/callebtc/status/2129284009805123675
 
-@Strategy 2026-12-13 16:16 views=103684
+@Strategy 2026-12-13 16:16 views=103694
 Deep reserves create durable credit. $STRC stays covered through a 74% $BTC decline from here. $MSTR
 https://x.com/Strategy/status/2132147536034959419
 
@@ -197,13 +197,13 @@ https://x.com/Strategy/status/2132147536034959419
 Bitcoin is down 20% since this tweet  Bitcoiners cannot fathom that they unironically bought numbers on a screen secured by badly understood math. They also did not research that most of their "investment returns" on the
 https://x.com/clavicular/status/2129076785207717905
 
+@APompliano 2026-12-15 13:11 views=102285
+Bitcoin. Gold. Productive land.  The money printer is never, ever going to stop.  Protect yourself.
+https://x.com/APompliano/status/2132825990951043241
+
 @saylor 2026-12-12 16:16 views=102144
 Bitcoin’s elliptic curve cryptography is secure. Continued security is the rational expectation: a break would take an extraordinary leap in capability. The legacy of the Quantum Panic will be new cryptographic options, 
 https://x.com/saylor/status/2131785263076483517
-
-@APompliano 2026-12-15 13:11 views=101970
-Bitcoin. Gold. Productive land.  The money printer is never, ever going to stop.  Protect yourself.
-https://x.com/APompliano/status/2132825990951043241
 
 @callebtc 2026-12-05 16:40 views=101756
 bitcoin is back in hardcore mode.  cryptography, security, decentralization.  a very welcome shift back from the groupthink influencer idiocracy and morlizing purity tests that has plagued this space for so long.  feels 
@@ -249,7 +249,7 @@ https://x.com/APompliano/status/2131453870761017534
 Trump is probably cooking up a bitcoin tweet for the weekend.  I don’t think he can help himself.  Will tell us Satoshi told him to do it.
 https://x.com/APompliano/status/2129037971903148086
 
-@BitcoinMagazine 2026-12-15 15:15 views=93405
+@BitcoinMagazine 2026-12-15 15:15 views=93727
 JUST IN: Lyn Alden says she's against freezing Satoshi's coins in Bitcoin's quantum upgrade 👀  "Bitcoin is a digital commodity, and that starts to look more like a digital equity"
 https://x.com/BitcoinMagazine/status/2132857027630178442
 
@@ -265,7 +265,7 @@ https://x.com/natbrunell/status/2130377113903456304
 AI has made it possible to rebuild and replace Microsoft Office, the cash cow behind a $3 trillion company. That is a far more immediate and existential threat than AI poses to Bitcoin.
 https://x.com/phongle/status/2131465037252379114
 
-@pete_rizzo_ 2026-12-14 08:45 views=91256
+@pete_rizzo_ 2026-12-14 08:45 views=91260
 BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK  HERE'S HOW IT WORKS:  ⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY  ⚡ I
 https://x.com/pete_rizzo_/status/2132396465796337974
 
@@ -277,7 +277,7 @@ https://x.com/adam3us/status/2129230400065008043
 The 4-Year Cycle. #Bitcoin
 https://x.com/therationalroot/status/2129214353056379311
 
-@Strategy 2026-12-14 16:26 views=85820
+@Strategy 2026-12-14 16:26 views=85854
 Our Digital Credit can withstand 0% $BTC ARR for 34 years. Above 3.2% ARR, our dividends are covered in perpetuity. $MSTR $STRC
 https://x.com/Strategy/status/2132512544308806020
 
@@ -293,7 +293,7 @@ https://x.com/Excellion/status/2131102731771527532
 Bitcoin is global Digital Capital. $BTC
 https://x.com/Strategy/status/2130346170765435180
 
-@BitcoinMagazine 2026-12-15 18:38 views=81209
+@BitcoinMagazine 2026-12-15 18:38 views=81505
 JUST IN: Yale professor and Espresso Systems CEO Ben Fisch says anyone can add a quantum-safe "second lock" to their Bitcoin today, with no change to Bitcoin's rules 👀  "It can run in a few seconds on a laptop and anyone
 https://x.com/BitcoinMagazine/status/2132908244947312708
 
@@ -329,7 +329,7 @@ https://x.com/BitcoinMagazine/status/2130034826035990770
 JUST IN: 🇯🇵 Japanese public company Remixpoint says they will redirect surplus cash to buy up to ¥500 million of additional Bitcoin  Asia is buying the dip 👏
 https://x.com/BitcoinMagazine/status/2130996984265990217
 
-@BitcoinMagazine 2026-12-14 10:50 views=75429
+@BitcoinMagazine 2026-12-14 10:50 views=75436
 JUST IN: 🇯🇵 Japanese public company Remixpoint announces they bought ¥30 million worth of the Bitcoin dip 👀  Their limit orders filled as the price dropped 👏
 https://x.com/BitcoinMagazine/status/2132427881791869377
 
@@ -377,11 +377,11 @@ https://x.com/APompliano/status/2129296588614832391
 NEW: Bill Gates says AI has “made it possible” to break into Bitcoin’s algorithm…  Meanwhile, the US government says recent AI advances “do not present an immediate and widespread threat” 🤔
 https://x.com/BitcoinMagazine/status/2131443469398991314
 
-@BitcoinMagazine 2026-12-14 17:05 views=69810
+@BitcoinMagazine 2026-12-14 17:05 views=69821
 JUST IN: 🇺🇸 US spot Bitcoin ETFs took in $571 million last week, ending a 6-week outflow streak 🚀
 https://x.com/BitcoinMagazine/status/2132522454316650637
 
-@Strategy 2026-12-15 14:43 views=68985
+@Strategy 2026-12-15 14:43 views=69135
 The world needs a Digital Capital network. $BTC is the winner.
 https://x.com/Strategy/status/2132849127033581918
 
@@ -401,7 +401,7 @@ https://x.com/BitcoinMagazine/status/2130273324735611068
 JUST IN: AnchorWatch CEO Rob Hamilton says a post-quantum Bitcoin upgrade "could be done well before the end of next year."  "I think there's a world where Bitcoin could even have this upgrade and activation done before 
 https://x.com/BitcoinMagazine/status/2129978309241156047
 
-@BitcoinMagazine 2026-12-14 16:03 views=65632
+@BitcoinMagazine 2026-12-14 16:03 views=65645
 JUST IN: Bitcoin developer Maxim Orlovsky unveils “Golditree,” a soft fork proposal to raise Bitcoin’s classical elliptic curve security from about 128 bits to 224 bits 👀
 https://x.com/BitcoinMagazine/status/2132506665278689722
 
@@ -409,7 +409,7 @@ https://x.com/BitcoinMagazine/status/2132506665278689722
 Bitcoin's long track record is one of resilience and improvement. We remain confident in the community's ability to adapt if and when necessary. $BTC
 https://x.com/Strategy/status/2129980231909822576
 
-@phongle 2026-12-15 19:32 views=64175
+@phongle 2026-12-15 19:32 views=64557
 In the first full week of 23/5 trading, $MSTR ranked #9 in overnight trading volume among US large-cap stocks and #1 relative to market cap.  Among the top 10 relative to size: 6 AI, 3 Digital Assets, 1 Quantum. A good p
 https://x.com/phongle/status/2132921641407557712
 
@@ -421,7 +421,7 @@ https://x.com/BitcoinMagazine/status/2130636965905412555
 Our Reserve is nearly 7x our convertible debt. Our nearest put, $1.0B in September 2027, is covered over 40x. $MSTR
 https://x.com/Strategy/status/2130728468769890726
 
-@callebtc 2026-12-15 08:43 views=62088
+@callebtc 2026-12-15 08:43 views=62231
 France’s Ministry of Finance hacked  KYC = Kill Your Customer https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
 https://x.com/callebtc/status/2132758550287982885
 
@@ -433,7 +433,7 @@ https://x.com/Strategy/status/2130697039063437705
 This must look impressive if you think dancing in front of a central bank matters more than increasing money supply.
 https://x.com/saifedean/status/2131790243174969836
 
-@BitcoinMagazine 2026-12-14 18:09 views=59643
+@BitcoinMagazine 2026-12-14 18:09 views=59659
 NEW: Schnorr signature co-author Tim Ruffing says moving Bitcoin off secp256k1 quickly "has to be Bitcoin's top priority." 👀  "If we wait for a proof, then they decide when Bitcoin migrates, not us."
 https://x.com/BitcoinMagazine/status/2132538438054535665
 
@@ -494,122 +494,122 @@ JUST IN: 🇺🇸 UBS is teaming up with Galaxy to help eligible U.S. wealth cli
 https://x.com/BitcoinMagazine/status/2130351656696951160
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-08 20:01Z views=3947944
+@Tesla 2026-12-08 20:01Z views=3948055
 https://t.co/Fe64GZ6Dv8
 https://x.com/Tesla/status/2130392430231093463
 
-@Tesla 2026-12-09 23:44Z views=892826
+@Tesla 2026-12-09 23:44Z views=892883
 🧘‍♀️
 https://x.com/Tesla/status/2130810759110369508
 
-@Tesla 2026-12-10 22:11Z views=852313
+@Tesla 2026-12-10 22:11Z views=852386
 FSD v15 preventing T-bone accident
 https://x.com/Tesla/status/2131149852444954871
 
-@Tesla 2026-12-07 18:42Z views=811490
+@Tesla 2026-12-07 18:42Z views=811508
 Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
 https://x.com/Tesla/status/2130009964563644433
 
-@Tesla 2026-12-14 22:06Z views=795918
+@Tesla 2026-12-14 22:06Z views=796198
 Running errands with Cybercab
 https://x.com/Tesla/status/2132598218299236812
 
-@Tesla 2026-12-03 21:43Z views=782318
+@Tesla 2026-12-03 21:43Z views=782330
 Thank you to our shareholders for being a part of this mission with us – we’re building a world of amazing abundance & we’re doing it sustainably, responsibly & safely
 https://x.com/Tesla/status/2128606169279397978
 
-@Tesla 2026-12-10 23:24Z views=749929
+@Tesla 2026-12-10 23:24Z views=749987
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@Tesla 2026-12-07 21:59Z views=749519
+@Tesla 2026-12-07 21:59Z views=749536
 FSD Supervised lets you arrive relaxed
 https://x.com/Tesla/status/2130059749333033339
 
-@FredLambert 2026-12-07 19:30Z views=672165
+@FredLambert 2026-12-07 19:30Z views=672168
 I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
 https://x.com/FredLambert/status/2130022081802752472
 
-@SawyerMerritt 2026-12-15 17:22Z views=342113
+@SawyerMerritt 2026-12-15 17:22Z views=342748
 Of all European Union member countries that were present for today's vote, none voted against approving @Tesla’s FSD (Tesla Assisted Driving). • 22 countries voted yes • 1 country abstained • The rest of the countries did not attend the vote
 https://x.com/SawyerMerritt/status/2132889066291294546
 
-@Teslarati 2026-12-16 00:40Z views=209190
+@Teslarati 2026-12-16 00:40Z views=219526
 A Bolivian businessman had an attempt made on his life His Tesla Cybertruck didn’t allow any of the bullets from multiple gunmen to enter the cabin, keeping everyone inside safe Love @cybertruck https://t.co/eNsPmBIDET
 https://x.com/Teslarati/status/2132999157929652354
 
-@SawyerMerritt 2026-12-15 17:11Z views=159311
+@SawyerMerritt 2026-12-15 17:11Z views=159667
 Rivian has just launched their more affordable R2 Premium RWD SUV. • Starting price: $51,990 • Range: 345 miles (up from 330 originally stated) • 0–60 mph: 5.6s • Towing capacity: 3,500 lbs (optional tow package) • Heated and ventilated front seats • Heated rear outboard https://t.co/WWzsnpOTDq
 https://x.com/SawyerMerritt/status/2132886321580417185
 
-@SawyerMerritt 2026-12-16 00:07Z views=105595
+@SawyerMerritt 2026-12-16 00:07Z views=106454
 Elon on if Optimus robots will be cleaning Tesla’s Cybercabs at their private Superchargers by the end of 2027:
 https://x.com/SawyerMerritt/status/2132990871016788391
 
-@SawyerMerritt 2026-12-15 12:05Z views=88402
+@SawyerMerritt 2026-12-15 12:05Z views=88502
 European Commission spokeswoman on today's approval of @Tesla Assisted Driving (FSD Supervised): "The Commission will now adopt a decision authorizing the Netherlands to grant an EU type-approval to the Tesla Assisted Driving system in January, which means that the system can be
 https://x.com/SawyerMerritt/status/2132809190590533650
 
-@SawyerMerritt 2026-12-15 19:32Z views=85330
+@SawyerMerritt 2026-12-15 19:32Z views=85652
 Tesla Semi spotted on the highway today with validation gear. The truck has 10 cameras, and cameras washers. https://t.co/al196DCYtn
 https://x.com/SawyerMerritt/status/2132921798912348608
 
-@SawyerMerritt 2026-12-15 18:46Z views=73472
+@SawyerMerritt 2026-12-15 18:46Z views=73705
 Elon on FSD Supervised being approved in the UK by March:
 https://x.com/SawyerMerritt/status/2132910063132266690
 
-@SawyerMerritt 2026-12-15 18:50Z views=68535
+@SawyerMerritt 2026-12-15 18:50Z views=68738
 SpaceX has just received regulatory approval from the FAA for Starship Flight 16. Launch and both catch attempts are a go!
 https://x.com/SawyerMerritt/status/2132911189160259944
 
-@SawyerMerritt 2026-12-16 02:54Z views=67487
+@SawyerMerritt 2026-12-16 02:54Z views=68389
 Tesla's Cybercabs are operating well in the rain in Miami tonight. I just got some new footage from a Miami local, made an ’80s-style saxophone song for it, and put together a quick edit. This might be the most Miami Cybercab intro ever lol. https://t.co/AjKkaHjWH8
 https://x.com/SawyerMerritt/status/2133033085423833150
 
-@FredLambert 2026-12-15 15:14Z views=44211
+@FredLambert 2026-12-15 15:14Z views=45120
 Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
 https://x.com/FredLambert/status/2132856857022562531
 
-@FredLambert 2026-12-08 16:10Z views=39034
+@FredLambert 2026-12-08 16:10Z views=39036
 Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
 https://x.com/FredLambert/status/2130334146006315019
 
-@FredLambert 2026-12-10 15:14Z views=18519
+@FredLambert 2026-12-10 15:14Z views=18523
 Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
 https://x.com/FredLambert/status/2131045007209455919
 
-@Teslarati 2026-12-15 22:40Z views=13373
+@Teslarati 2026-12-15 22:40Z views=13466
 This is real I’ve been out Christmas shopping for 7 hours. I couldn’t find a complaint and I know the more skeptical folks won’t believe it But 15.1.2 is the best FSD version I’ve had
 https://x.com/Teslarati/status/2132969177120145680
 
-@Teslarati 2026-12-15 21:08Z views=12208
+@Teslarati 2026-12-15 21:08Z views=12329
 Tesla skeptics in a nutshell
 https://x.com/Teslarati/status/2132945947554689153
 
-@Teslarati 2026-12-16 00:33Z views=11831
+@Teslarati 2026-12-16 00:33Z views=11928
 This is Elon’s response to a claim that Optimus will be cleaning Cybercabs at private Robotaxi lots by the end of 2027
 https://x.com/Teslarati/status/2132997582477467923
 
-@Teslarati 2026-12-16 00:12Z views=11692
+@Teslarati 2026-12-16 00:12Z views=11836
 My biggest gauge for backing a v15 point release for wide release was whether I could do an entire drive without needing to press the accelerator Due to the elimination of hesitancy at stop signs and red lights with a legal right turn, I didn’t need to nudge with the accelerator
 https://x.com/Teslarati/status/2132992208210977031
 
-@DriveTeslaca 2026-12-15 18:57Z views=11133
+@DriveTeslaca 2026-12-15 18:57Z views=11158
 I don't think yelling in to the window and tapping the Cybercab's door makes it do what you want 🤣 https://t.co/3tJZtmvpTG
 https://x.com/DriveTeslaca/status/2132912899102498993
 
-@DriveTeslaca 2026-12-15 15:41Z views=10390
+@DriveTeslaca 2026-12-15 15:41Z views=10429
 Tesla’s New Battery Preconditioning Feature Has a Hidden Winter Benefit https://t.co/vKbsFesNa3
 https://x.com/DriveTeslaca/status/2132863512653308004
 
-@Teslarati 2026-12-15 22:59Z views=9866
+@Teslarati 2026-12-15 22:59Z views=9915
 Awesome — Elon says SpaceX shares will officially get to kids this week! The donation helps support the future
 https://x.com/Teslarati/status/2132973977697968443
 
-@Teslarati 2026-12-15 20:43Z views=8721
+@Teslarati 2026-12-15 20:43Z views=8747
 Great to see the FAA has greenlit Starship’s 16th Test Flight! Elon has already stated that a double catch attempt is going to happen! Sunday is the earliest day we could see the launch
 https://x.com/Teslarati/status/2132939708455960578
 
-@Teslarati 2026-12-15 23:16Z views=8351
+@Teslarati 2026-12-15 23:16Z views=8385
 Tesla FSD + Grok Bot is a productivity cheat code
 https://x.com/Teslarati/status/2132978246958625180
