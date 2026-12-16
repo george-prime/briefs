@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-16 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-16T00:15:06.067Z
+Updated: 2026-12-16T00:30:05.702Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -16,6 +16,6 @@ Bitcoin viral originals since 2026-12-16, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-16 00:07Z views=8658
+@SawyerMerritt 2026-12-16 00:07Z views=15807
 Elon on if Optimus robots will be cleaning Tesla’s Cybercabs at their private Superchargers by the end of 2027:
 https://x.com/SawyerMerritt/status/2132990871016788391
