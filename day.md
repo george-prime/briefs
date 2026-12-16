@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-16 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-16T12:15:05.581Z
+Updated: 2026-12-16T12:30:06.781Z
 
 Analysis
 Topic
@@ -44,18 +44,26 @@ Scaramucci says Bitcoin either breaks and goes to zero, or the community sorts o
 https://x.com/natbrunell/status/2133042238225838469
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Teslarati 2026-12-16 00:40Z views=219526
+@Teslarati 2026-12-16 00:40Z views=229670
 A Bolivian businessman had an attempt made on his life His Tesla Cybertruck didn’t allow any of the bullets from multiple gunmen to enter the cabin, keeping everyone inside safe Love @cybertruck https://t.co/eNsPmBIDET
 https://x.com/Teslarati/status/2132999157929652354
 
-@Teslarati 2026-12-16 00:33Z views=11928
+@SawyerMerritt 2026-12-16 00:07Z views=107452
+Elon on if Optimus robots will be cleaning Tesla’s Cybercabs at their private Superchargers by the end of 2027:
+https://x.com/SawyerMerritt/status/2132990871016788391
+
+@SawyerMerritt 2026-12-16 02:54Z views=69328
+Tesla's Cybercabs are operating well in the rain in Miami tonight. I just got some new footage from a Miami local, made an ’80s-style saxophone song for it, and put together a quick edit. This might be the most Miami Cybercab intro ever lol. https://t.co/AjKkaHjWH8
+https://x.com/SawyerMerritt/status/2133033085423833150
+
+@Teslarati 2026-12-16 00:33Z views=12013
 This is Elon’s response to a claim that Optimus will be cleaning Cybercabs at private Robotaxi lots by the end of 2027
 https://x.com/Teslarati/status/2132997582477467923
 
-@Teslarati 2026-12-16 00:12Z views=11836
+@Teslarati 2026-12-16 00:12Z views=12011
 My biggest gauge for backing a v15 point release for wide release was whether I could do an entire drive without needing to press the accelerator Due to the elimination of hesitancy at stop signs and red lights with a legal right turn, I didn’t need to nudge with the accelerator
 https://x.com/Teslarati/status/2132992208210977031
 
-@Teslarati 2026-12-15 23:16Z views=8385
+@Teslarati 2026-12-15 23:16Z views=8407
 Tesla FSD + Grok Bot is a productivity cheat code
 https://x.com/Teslarati/status/2132978246958625180
