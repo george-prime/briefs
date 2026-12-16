@@ -1,15 +1,21 @@
 Day Brief
 Window start: 2026-12-16 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-16T07:15:05.798Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-16T07:15:29.424Z
 
 Analysis
-Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
-Bitcoin: None. No viral originals since 2026-12-14 with views of at least 8000.
-Tesla: Source is @SawyerMerritt on 2026-12-14. Treat every claim as reported, not verified. Top clip is a first 16-minute drive on FSD V15.1.1, 200583 views. He says the build feels polished and confident on that initial drive, and he points to Holiday Update items: Grok Bot, Santa Mode, a new rearview camera feature, and a popup map. Next, 132011 views: he says NBC 6 deleted a post and updated a headline to say a pickup collided with the Cybercab, and that it was not the Cybercab's fault. Also posted: Model 3 and Model Y rearview camera with swipe to split the view and 2x zoom, which he says is similar to Robotaxis, 97117 views. Roadster game using a phone as controller, 73586 views. Santa Mode intro, 69062 views. Last Grok Bot used now shows in the top menu bar, 40246 views.
-What lasts: The NBC item. He reports a deleted post and a headline now saying the pickup collided with the Cybercab. That is the claim most likely to be checked in the next hours. The split view and 2x zoom is a concrete feature claim for Model 3 and Model Y.
-What is noise: Santa Mode, the Roadster game, and Grok Bot menu placement. They drew views. They do not change the next few hours.
-Open questions: Is the NBC headline change also in the article body, or only in the lines he posted? Do other drivers on V15.1.1 report the same polished feel, or is this one 16-minute initial drive?
+Topic
+Next hours: a Bitcoin quantum FUD burst, and a separate Tesla clip cycle. No prices in the supplied posts.
+Bitcoin
+Four originals from 2026-12-16, each above 8,000 views. Pete Rizzo reports Adam Back pushed back on quantum FUD on UK mainstream media and said AI companies spread it for their own financial interests. That post cuts off on solutions already running. Jameson Lopp says a fresh round of FUD claims elliptic curve cryptography is broken, and that panic selling bitcoin tends to age poorly. Rizzo reports Gemini will upgrade for quantum, with the line that nothing is broken today and they are not waiting. That post also cuts off. Natalie Brunell reports Scaramucci: Bitcoin breaks and goes to zero, or the community moves to post-quantum cryptography and it becomes unhackable. He calls zero the least likely outcome. Reported, not verified.
+Tesla
+Kept separate. Sawyer Merritt posts Elon on whether Optimus cleans Cybercabs at private Superchargers by the end of 2027, plus a Miami rain clip of Cybercabs with an added soundtrack. Teslarati posts that Elon responded to a similar Optimus cleaning claim for private Robotaxi lots by the end of 2027. The reply text is not in the supplied post. Teslarati reports a Bolivian businessman survived gunfire because a Cybertruck kept bullets out of the cabin. Another Teslarati post treats a full drive without pressing the accelerator, after less hesitancy at stop signs and legal right turns, as the gauge for a v15 point release.
+What lasts
+The Bitcoin line that repeats: Lopp against selling into ECC-is-broken FUD, and the Gemini line Rizzo reports that nothing is broken today while an upgrade is prepared. That is what can still matter if the clips keep circulating.
+What is noise
+Destroyed framing, cut-off posts, a zero-versus-unhackable binary, a soundtrack edit, and one ballistic story. Elon's Optimus words are not in this set, so the 2027 cleaning claim cannot be scored from it.
+Open questions
+Is there a full Back or Gemini statement beyond these clips? What did Elon actually say on Optimus cleaning Cybercabs? Who is behind the v15 accelerator note?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-16, views at least 8000:
