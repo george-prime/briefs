@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-16 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-16T20:00:06.117Z
+Updated: 2026-12-16T20:15:06.064Z
 
 Analysis
 Topic
@@ -19,39 +19,39 @@ Is there a full Back or Gemini statement beyond these clips? What did Elon actua
 
 Viral posts:
 Bitcoin viral originals since 2026-12-16, views at least 8000:
-@BitcoinMagazine 2026-12-16 11:54 views=63474
+@BitcoinMagazine 2026-12-16 11:54 views=64525
 JUST IN: 🇬🇧 UK Prime Minister Andy Burnham warns AI cyberattacks could leave people unable to withdraw money from their bank accounts 👀  This is why self-custody matters. 🟧
 https://x.com/BitcoinMagazine/status/2133168780142690658
 
-@BitcoinMagazine 2026-12-16 13:58 views=48582
+@BitcoinMagazine 2026-12-16 13:58 views=49711
 FUN FACT: If you'd put $100 into bitcoin every time the media declared it 'dead', you'd have $36,296,592 today 👀  546 obituaries and counting 🚀
 https://x.com/BitcoinMagazine/status/2133200070216437962
+
+@BitcoinMagazine 2026-12-16 16:04 views=46218
+JUST IN: 🇳🇱 Dutch Senate passes a tax on unrealized gains for Bitcoin held in personal wallets, starting in 2029 👀  Stocks, bonds, and real estate will only be taxed when gains are realized.  Bitcoin is being singled out
+https://x.com/BitcoinMagazine/status/2133231895198765444
 
 @Strategy 2026-12-16 16:38 views=45441
 Our $4.5B in USD Assets covers over 41 months of preferred dividends and debt interest. $MSTR $STRC
 https://x.com/Strategy/status/2133240464698445831
 
-@BitcoinMagazine 2026-12-16 16:04 views=44759
-JUST IN: 🇳🇱 Dutch Senate passes a tax on unrealized gains for Bitcoin held in personal wallets, starting in 2029 👀  Stocks, bonds, and real estate will only be taxed when gains are realized.  Bitcoin is being singled out
-https://x.com/BitcoinMagazine/status/2133231895198765444
-
-@BitcoinMagazine 2026-12-16 14:38 views=30402
-LIVE: Bitcoin Under Pressure | BMTV Dec. 16, 2026 https://x.com/i/broadcasts/2zkJZmLggpkrVj
-https://x.com/BitcoinMagazine/status/2133210100449820987
-
-@BitcoinMagazine 2026-12-16 18:20 views=30075
+@BitcoinMagazine 2026-12-16 18:20 views=30872
 BREAKING: We’re launching the Bitcoin Quantum & AI Survey to map where the community actually stands 👀  Should we move faster? Freeze vulnerable coins? Which is the bigger threat, AI or quantum?  Consensus starts with kn
 https://x.com/BitcoinMagazine/status/2133265927667859757
 
-@blocktrainer 2026-12-16 11:10 views=27353
+@BitcoinMagazine 2026-12-16 14:38 views=30637
+LIVE: Bitcoin Under Pressure | BMTV Dec. 16, 2026 https://x.com/i/broadcasts/2zkJZmLggpkrVj
+https://x.com/BitcoinMagazine/status/2133210100449820987
+
+@blocktrainer 2026-12-16 11:10 views=27580
 Gestern Abend veröffentlichte Kaiyi Zhang von der chinesischen Tsinghua-Universität ein neues Paper zur elliptischen Kurvenkryptografie.  Demnach soll sich das diskrete Logarithmusproblem auf beliebigen elliptischen Kurv
 https://x.com/blocktrainer/status/2133157788830339261
 
-@BitcoinMagazine 2026-12-16 17:18 views=24981
+@BitcoinMagazine 2026-12-16 17:18 views=25747
 JUST IN: 🇺🇸 Coinbase has launched tokens tracking eleven BlackRock iShares ETFs, including its IBIT Bitcoin fund. 👀  This comes as they move Bitcoin into cold storage addresses that have single-use keys, reducing exposur
 https://x.com/BitcoinMagazine/status/2133250406129995981
 
-@TheBlueMatt 2026-12-16 13:50 views=20347
+@TheBlueMatt 2026-12-16 13:50 views=21255
 This.  There isn’t any immediate cause for bitcoiners to panic.  There’s reason for the people working in Bitcoin (consensus, wallets, etc) to be concerned and urgently write software to fix the issue.  But those people 
 https://x.com/TheBlueMatt/status/2133198184637927683
 
@@ -59,23 +59,23 @@ https://x.com/TheBlueMatt/status/2133198184637927683
 JUST IN: 🇬🇧 ADAM BACK JUST ABSOLUTELY DESTROYED THE #BITCOIN QUANTUM FUD ON UK MAINSTREAM MEDIA  AI COMPANIES ARE SPREADING FUD "FOR THEIR OWN FINANCIAL INTERESTS"  SOLUTIONS FOR BOTH QUANTUM AND AI “HAVE BEEN RUNNING ON
 https://x.com/pete_rizzo_/status/2132992854511521838
 
-@pete_rizzo_ 2026-12-16 11:43 views=17480
+@pete_rizzo_ 2026-12-16 11:43 views=17991
 JUST IN: EXCHANGE GIANT COINBASE JUST ANNOUNCED THEY HAVE NOW STARTED TO MOVE ALL THEIR #BITCOIN COLD STORAGE TO QUANTUM RESISTANT ADDRESSES  “THIS IS PART OF OUR QUANTUM READINESS PREPARATION”  THEY EXPECT LARGE ON-CHAI
 https://x.com/pete_rizzo_/status/2133166120198664288
+
+@DocumentingBTC 2026-12-16 16:19 views=17686
+What price will Bitcoin miners all shut off?
+https://x.com/DocumentingBTC/status/2133235650988007590
 
 @pete_rizzo_ 2026-12-16 06:25 views=17376
 JUST IN: 🇺🇸 ODDS THE US CREATES A NATIONAL STRATEGIC #BITCOIN RESERVE JUST NEARLY DOUBLED ON KALSHI  UP FROM 7% TO 12% IN DAYS  A NEW CONGRESS IS TAKING OFFICE  SBR IS BACK ON THE TABLE 🚀
 https://x.com/pete_rizzo_/status/2133085967938449819
 
-@DocumentingBTC 2026-12-16 16:19 views=16939
-What price will Bitcoin miners all shut off?
-https://x.com/DocumentingBTC/status/2133235650988007590
-
-@SimplyBitcoin 2026-12-16 15:26 views=14962
+@SimplyBitcoin 2026-12-16 15:26 views=15442
 The man who invented blind signatures went quiet on X for two years, then came back within days of a streamer promising to unmask Satoshi.  Bitcoin Twitter is not calling that a coincidence.  Dante digs into David Chaum 
 https://x.com/SimplyBitcoin/status/2133222270810071387
 
-@blocktrainer 2026-12-16 11:35 views=14875
+@blocktrainer 2026-12-16 11:35 views=15081
 Jetzt ist es bestätigt:   Auch bei der letzten Kabinettsitzung des Jahres kam es – anders als vorgesehen – zu keinem Beschluss der neuen Krypto-Steuer. 🇩🇪  Das ist ein gutes Zeichen für die Bitcoin-Haltefrist, aber noch 
 https://x.com/blocktrainer/status/2133164164281684254
 
@@ -99,35 +99,43 @@ https://x.com/pete_rizzo_/status/2133027331648491536
 Scaramucci says Bitcoin either breaks and goes to zero, or the community sorts out the upgrade, moves to post-quantum cryptography, and it becomes unhackable.   He believes going to zero is the least likely outcome.  Ful
 https://x.com/natbrunell/status/2133042238225838469
 
+@blocktrainer 2026-12-16 19:04 views=8669
+Jetzt also doch! 🇳🇱🙈  Die Niederlande besteuern ab 2029 auch unrealisierte Gewinne von Bitcoin und anderen Kryptowährungen!  Das entsprechende Gesetz wurde gestern verabschiedet.  ⬇️⬇️⬇️ https://www.blocktrainer.de/blog/
+https://x.com/blocktrainer/status/2133276990736109764
+
+@SimplyBitcoin 2026-12-16 08:02 views=8049
+Another episode of Bitcoin being blamed for something Bitcoin didn't do
+https://x.com/SimplyBitcoin/status/2133110506265154044
+
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-16 00:07Z views=126794
+@SawyerMerritt 2026-12-16 00:07Z views=127165
 Elon on if Optimus robots will be cleaning Tesla’s Cybercabs at their private Superchargers by the end of 2027:
 https://x.com/SawyerMerritt/status/2132990871016788391
 
-@SawyerMerritt 2026-12-16 02:54Z views=88627
+@SawyerMerritt 2026-12-16 02:54Z views=88856
 Tesla's Cybercabs are operating well in the rain in Miami tonight. I just got some new footage from a Miami local, made an ’80s-style saxophone song for it, and put together a quick edit. This might be the most Miami Cybercab intro ever lol. https://t.co/AjKkaHjWH8
 https://x.com/SawyerMerritt/status/2133033085423833150
 
-@SawyerMerritt 2026-12-16 16:24Z views=72119
+@SawyerMerritt 2026-12-16 16:24Z views=74138
 I can confirm that Tesla has submitted a driverless testing permit application with the California DMV. Here's what the agency told me: "The California DMV has received an application from Tesla for a driverless testing permit and is currently reviewing the application. For https://t.co/IxxJWCNKR9
 https://x.com/SawyerMerritt/status/2133236719264624823
 
-@SawyerMerritt 2026-12-16 15:33Z views=42273
+@SawyerMerritt 2026-12-16 15:33Z views=42919
 Tesla's Robotaxi fleet has now driven over 15 million miles. The fleet is now driving 380,000 miles per day on average, up from 230,000 miles per day 2 weeks ago. https://t.co/TPWhSGis8j
 https://x.com/SawyerMerritt/status/2133223988725719483
 
-@SawyerMerritt 2026-12-16 18:28Z views=35300
+@SawyerMerritt 2026-12-16 18:28Z views=38737
 I don't know how anyone can claim @Tesla's Robotaxi service has no demand. • Wait times for Cybercabs in Miami last night were upwards of over an hour. • Tesla's Robotaxi app remains the #1 ranked app in the Travel category on Apple’s App Store in the U.S. nearly a week after https://t.co/JdJKiSxFiz
 https://x.com/SawyerMerritt/status/2133268136442970544
 
-@SawyerMerritt 2026-12-16 15:36Z views=31710
+@SawyerMerritt 2026-12-16 15:36Z views=32112
 South Korea will put Tesla‘s FSD (Supervised) system through its own safety review, including tests on a track and on public roads, before letting it run on China-made Teslas in the country, the Ministry of Land, Infrastructure and Transport said today. Tesla Korea applied on
 https://x.com/SawyerMerritt/status/2133224793931460749
 
-@SawyerMerritt 2026-12-16 17:24Z views=26985
+@SawyerMerritt 2026-12-16 17:24Z views=27754
 Tesla has just announced that it has now delivered 250,000 vehicles in France. Tesla Assisted Driving (FSD Supervised) is expected to be released in the country in January. Will be interesting to see what happens to demand after that. https://t.co/YIX26lbPuU
 https://x.com/SawyerMerritt/status/2133251821405626867
 
-@alex_avoigt 2026-12-16 10:14Z views=8157
+@alex_avoigt 2026-12-16 10:14Z views=8259
 Cybercab Ad:
 https://x.com/alex_avoigt/status/2133143779817463976
