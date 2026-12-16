@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-16 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-16T06:00:05.880Z
+Updated: 2026-12-16T06:15:06.161Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -13,25 +13,39 @@ Open questions: Is the NBC headline change also in the article body, or only in 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-16, views at least 8000:
-None.
+@pete_rizzo_ 2026-12-16 00:15 views=19095
+JUST IN: 🇬🇧 ADAM BACK JUST ABSOLUTELY DESTROYED THE #BITCOIN QUANTUM FUD ON UK MAINSTREAM MEDIA  AI COMPANIES ARE SPREADING FUD "FOR THEIR OWN FINANCIAL INTERESTS"  SOLUTIONS FOR BOTH QUANTUM AND AI “HAVE BEEN RUNNING ON
+https://x.com/pete_rizzo_/status/2132992854511521838
+
+@lopp 2026-12-16 00:56 views=13152
+There's a fresh round of FUD that elliptic curve cryptography is broken.  Reminder that panic selling your bitcoin tends to age quite poorly!
+https://x.com/lopp/status/2133003217114173462
+
+@pete_rizzo_ 2026-12-16 02:32 views=10119
+BREAKING: BILLIONAIRES CAMERON AND TYLER WINKLEVOSS’ #BITCOIN EXCHANGE GEMINI JUST ANNOUNCED IT WILL UPGRADE FOR QUANTUM  “NOTHING IN CRYPTO IS BROKEN TODAY. BUT WE ARE NOT WAITING”  THEY ARE USING ALL THEIR RESOURCES TO
+https://x.com/pete_rizzo_/status/2133027331648491536
+
+@natbrunell 2026-12-16 03:31 views=9307
+Scaramucci says Bitcoin either breaks and goes to zero, or the community sorts out the upgrade, moves to post-quantum cryptography, and it becomes unhackable.   He believes going to zero is the least likely outcome.  Ful
+https://x.com/natbrunell/status/2133042238225838469
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-16 00:07Z views=84905
+@SawyerMerritt 2026-12-16 00:07Z views=86362
 Elon on if Optimus robots will be cleaning Tesla’s Cybercabs at their private Superchargers by the end of 2027:
 https://x.com/SawyerMerritt/status/2132990871016788391
 
-@SawyerMerritt 2026-12-16 02:54Z views=46168
+@SawyerMerritt 2026-12-16 02:54Z views=47530
 Tesla's Cybercabs are operating well in the rain in Miami tonight. I just got some new footage from a Miami local, made an ’80s-style saxophone song for it, and put together a quick edit. This might be the most Miami Cybercab intro ever lol. https://t.co/AjKkaHjWH8
 https://x.com/SawyerMerritt/status/2133033085423833150
 
-@Teslarati 2026-12-16 00:40Z views=20990
+@Teslarati 2026-12-16 00:40Z views=21587
 A Bolivian businessman had an attempt made on his life His Tesla Cybertruck didn’t allow any of the bullets from multiple gunmen to enter the cabin, keeping everyone inside safe Love @cybertruck https://t.co/eNsPmBIDET
 https://x.com/Teslarati/status/2132999157929652354
 
-@Teslarati 2026-12-16 00:33Z views=9224
+@Teslarati 2026-12-16 00:33Z views=9390
 This is Elon’s response to a claim that Optimus will be cleaning Cybercabs at private Robotaxi lots by the end of 2027
 https://x.com/Teslarati/status/2132997582477467923
 
-@Teslarati 2026-12-16 00:12Z views=9144
+@Teslarati 2026-12-16 00:12Z views=9318
 My biggest gauge for backing a v15 point release for wide release was whether I could do an entire drive without needing to press the accelerator Due to the elimination of hesitancy at stop signs and red lights with a legal right turn, I didn’t need to nudge with the accelerator
 https://x.com/Teslarati/status/2132992208210977031
