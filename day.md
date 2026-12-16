@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-16 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-16T06:45:05.583Z
+Updated: 2026-12-16T07:00:06.336Z
 
 Analysis
 Topic: Next few hours are Tesla only. No Bitcoin posts cleared the bar.
@@ -30,22 +30,22 @@ Scaramucci says Bitcoin either breaks and goes to zero, or the community sorts o
 https://x.com/natbrunell/status/2133042238225838469
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-16 00:07Z views=89060
+@SawyerMerritt 2026-12-16 00:07Z views=90293
 Elon on if Optimus robots will be cleaning Tesla’s Cybercabs at their private Superchargers by the end of 2027:
 https://x.com/SawyerMerritt/status/2132990871016788391
 
-@SawyerMerritt 2026-12-16 02:54Z views=50199
+@SawyerMerritt 2026-12-16 02:54Z views=51433
 Tesla's Cybercabs are operating well in the rain in Miami tonight. I just got some new footage from a Miami local, made an ’80s-style saxophone song for it, and put together a quick edit. This might be the most Miami Cybercab intro ever lol. https://t.co/AjKkaHjWH8
 https://x.com/SawyerMerritt/status/2133033085423833150
 
-@Teslarati 2026-12-16 00:40Z views=22630
+@Teslarati 2026-12-16 00:40Z views=23023
 A Bolivian businessman had an attempt made on his life His Tesla Cybertruck didn’t allow any of the bullets from multiple gunmen to enter the cabin, keeping everyone inside safe Love @cybertruck https://t.co/eNsPmBIDET
 https://x.com/Teslarati/status/2132999157929652354
 
-@Teslarati 2026-12-16 00:33Z views=9722
+@Teslarati 2026-12-16 00:33Z views=9888
 This is Elon’s response to a claim that Optimus will be cleaning Cybercabs at private Robotaxi lots by the end of 2027
 https://x.com/Teslarati/status/2132997582477467923
 
-@Teslarati 2026-12-16 00:12Z views=9630
+@Teslarati 2026-12-16 00:12Z views=9764
 My biggest gauge for backing a v15 point release for wide release was whether I could do an entire drive without needing to press the accelerator Due to the elimination of hesitancy at stop signs and red lights with a legal right turn, I didn’t need to nudge with the accelerator
 https://x.com/Teslarati/status/2132992208210977031
