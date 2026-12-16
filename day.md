@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-16 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-16T14:15:05.877Z
+Updated: 2026-12-16T14:30:06.622Z
 
 Analysis
 Topic
@@ -19,9 +19,13 @@ Is there a full Back or Gemini statement beyond these clips? What did Elon actua
 
 Viral posts:
 Bitcoin viral originals since 2026-12-16, views at least 8000:
-@BitcoinMagazine 2026-12-16 11:54 views=33700
+@BitcoinMagazine 2026-12-16 11:54 views=35367
 JUST IN: 🇬🇧 UK Prime Minister Andy Burnham warns AI cyberattacks could leave people unable to withdraw money from their bank accounts 👀  This is why self-custody matters. 🟧
 https://x.com/BitcoinMagazine/status/2133168780142690658
+
+@BitcoinMagazine 2026-12-16 13:58 views=19644
+FUN FACT: If you'd put $100 into bitcoin every time the media declared it 'dead', you'd have $36,296,592 today 👀  546 obituaries and counting 🚀
+https://x.com/BitcoinMagazine/status/2133200070216437962
 
 @pete_rizzo_ 2026-12-16 00:15 views=19095
 JUST IN: 🇬🇧 ADAM BACK JUST ABSOLUTELY DESTROYED THE #BITCOIN QUANTUM FUD ON UK MAINSTREAM MEDIA  AI COMPANIES ARE SPREADING FUD "FOR THEIR OWN FINANCIAL INTERESTS"  SOLUTIONS FOR BOTH QUANTUM AND AI “HAVE BEEN RUNNING ON
@@ -31,11 +35,7 @@ https://x.com/pete_rizzo_/status/2132992854511521838
 JUST IN: 🇺🇸 ODDS THE US CREATES A NATIONAL STRATEGIC #BITCOIN RESERVE JUST NEARLY DOUBLED ON KALSHI  UP FROM 7% TO 12% IN DAYS  A NEW CONGRESS IS TAKING OFFICE  SBR IS BACK ON THE TABLE 🚀
 https://x.com/pete_rizzo_/status/2133085967938449819
 
-@BitcoinMagazine 2026-12-16 13:58 views=15787
-FUN FACT: If you'd put $100 into bitcoin every time the media declared it 'dead', you'd have $36,296,592 today 👀  546 obituaries and counting 🚀
-https://x.com/BitcoinMagazine/status/2133200070216437962
-
-@blocktrainer 2026-12-16 11:10 views=13906
+@blocktrainer 2026-12-16 11:10 views=14901
 Gestern Abend veröffentlichte Kaiyi Zhang von der chinesischen Tsinghua-Universität ein neues Paper zur elliptischen Kurvenkryptografie.  Demnach soll sich das diskrete Logarithmusproblem auf beliebigen elliptischen Kurv
 https://x.com/blocktrainer/status/2133157788830339261
 
@@ -51,35 +51,39 @@ https://x.com/DocumentingBTC/status/2133040101835919447
 BREAKING: BILLIONAIRES CAMERON AND TYLER WINKLEVOSS’ #BITCOIN EXCHANGE GEMINI JUST ANNOUNCED IT WILL UPGRADE FOR QUANTUM  “NOTHING IN CRYPTO IS BROKEN TODAY. BUT WE ARE NOT WAITING”  THEY ARE USING ALL THEIR RESOURCES TO
 https://x.com/pete_rizzo_/status/2133027331648491536
 
+@pete_rizzo_ 2026-12-16 11:43 views=9342
+JUST IN: EXCHANGE GIANT COINBASE JUST ANNOUNCED THEY HAVE NOW STARTED TO MOVE ALL THEIR #BITCOIN COLD STORAGE TO QUANTUM RESISTANT ADDRESSES  “THIS IS PART OF OUR QUANTUM READINESS PREPARATION”  THEY EXPECT LARGE ON-CHAI
+https://x.com/pete_rizzo_/status/2133166120198664288
+
 @natbrunell 2026-12-16 03:31 views=9307
 Scaramucci says Bitcoin either breaks and goes to zero, or the community sorts out the upgrade, moves to post-quantum cryptography, and it becomes unhackable.   He believes going to zero is the least likely outcome.  Ful
 https://x.com/natbrunell/status/2133042238225838469
 
-@pete_rizzo_ 2026-12-16 11:43 views=8826
-JUST IN: EXCHANGE GIANT COINBASE JUST ANNOUNCED THEY HAVE NOW STARTED TO MOVE ALL THEIR #BITCOIN COLD STORAGE TO QUANTUM RESISTANT ADDRESSES  “THIS IS PART OF OUR QUANTUM READINESS PREPARATION”  THEY EXPECT LARGE ON-CHAI
-https://x.com/pete_rizzo_/status/2133166120198664288
+@blocktrainer 2026-12-16 11:35 views=8062
+Jetzt ist es bestätigt:   Auch bei der letzten Kabinettsitzung des Jahres kam es – anders als vorgesehen – zu keinem Beschluss der neuen Krypto-Steuer. 🇩🇪  Das ist ein gutes Zeichen für die Bitcoin-Haltefrist, aber noch 
+https://x.com/blocktrainer/status/2133164164281684254
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Teslarati 2026-12-16 00:40Z views=290054
+@Teslarati 2026-12-16 00:40Z views=297743
 A Bolivian businessman had an attempt made on his life His Tesla Cybertruck didn’t allow any of the bullets from multiple gunmen to enter the cabin, keeping everyone inside safe Love @cybertruck https://t.co/eNsPmBIDET
 https://x.com/Teslarati/status/2132999157929652354
 
-@SawyerMerritt 2026-12-16 00:07Z views=113521
+@SawyerMerritt 2026-12-16 00:07Z views=114394
 Elon on if Optimus robots will be cleaning Tesla’s Cybercabs at their private Superchargers by the end of 2027:
 https://x.com/SawyerMerritt/status/2132990871016788391
 
-@SawyerMerritt 2026-12-16 02:54Z views=76186
+@SawyerMerritt 2026-12-16 02:54Z views=77007
 Tesla's Cybercabs are operating well in the rain in Miami tonight. I just got some new footage from a Miami local, made an ’80s-style saxophone song for it, and put together a quick edit. This might be the most Miami Cybercab intro ever lol. https://t.co/AjKkaHjWH8
 https://x.com/SawyerMerritt/status/2133033085423833150
 
-@Teslarati 2026-12-16 00:12Z views=13211
+@Teslarati 2026-12-16 00:12Z views=13382
 My biggest gauge for backing a v15 point release for wide release was whether I could do an entire drive without needing to press the accelerator Due to the elimination of hesitancy at stop signs and red lights with a legal right turn, I didn’t need to nudge with the accelerator
 https://x.com/Teslarati/status/2132992208210977031
 
-@Teslarati 2026-12-16 00:33Z views=12804
+@Teslarati 2026-12-16 00:33Z views=12977
 This is Elon’s response to a claim that Optimus will be cleaning Cybercabs at private Robotaxi lots by the end of 2027
 https://x.com/Teslarati/status/2132997582477467923
 
-@Teslarati 2026-12-15 23:16Z views=8720
+@Teslarati 2026-12-15 23:16Z views=8775
 Tesla FSD + Grok Bot is a productivity cheat code
 https://x.com/Teslarati/status/2132978246958625180
