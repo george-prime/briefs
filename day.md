@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T06:15:05.299Z
+Updated: 2026-12-17T06:30:05.504Z
 
 Analysis
 Topic
@@ -32,6 +32,18 @@ JUST IN: GOOGLE IS OFFICIALLY SPONSORING MICHAEL SAYLOR’S #BITCOIN CONFERENCE 
 https://x.com/pete_rizzo_/status/2133421931567202535
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@DriveTeslaca 2026-12-16 23:50Z views=8781
+@SawyerMerritt 2026-12-17 02:53Z views=42589
+Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
+https://x.com/SawyerMerritt/status/2133395082774815166
+
+@SawyerMerritt 2026-12-17 00:39Z views=33270
+Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
+https://x.com/SawyerMerritt/status/2133361399678251377
+
+@SawyerMerritt 2026-12-17 05:01Z views=32175
+For the first time, Tesla is producing Model Ys at its Giga Berlin plant at maximum capacity at a rate of 7,500 vehicles per week. Plant manager André Thierig: "We have reached the maximum capacity of the factory in its current expansion stage." Installed capacity for the
+https://x.com/SawyerMerritt/status/2133427421948887508
+
+@DriveTeslaca 2026-12-16 23:50Z views=8859
 Good to know before using FSD v15.1.2 in snow ❄️
 https://x.com/DriveTeslaca/status/2133349167351382448
