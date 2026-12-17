@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T08:15:05.650Z
+Updated: 2026-12-17T08:30:05.984Z
 
 Analysis
 Topic
@@ -50,26 +50,26 @@ JUST IN: GOOGLE IS OFFICIALLY SPONSORING MICHAEL SAYLOR’S #BITCOIN CONFERENCE 
 https://x.com/pete_rizzo_/status/2133421931567202535
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-17 05:01Z views=54441
+@SawyerMerritt 2026-12-17 05:01Z views=56417
 For the first time, Tesla is producing Model Ys at its Giga Berlin plant at maximum capacity at a rate of 7,500 vehicles per week. Plant manager André Thierig: "We have reached the maximum capacity of the factory in its current expansion stage." Installed capacity for the
 https://x.com/SawyerMerritt/status/2133427421948887508
 
-@SawyerMerritt 2026-12-17 02:53Z views=47152
+@SawyerMerritt 2026-12-17 02:53Z views=47518
 Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
 https://x.com/SawyerMerritt/status/2133395082774815166
 
-@SawyerMerritt 2026-12-17 00:39Z views=35439
-Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
-https://x.com/SawyerMerritt/status/2133361399678251377
-
-@Tesla 2026-12-17 08:00Z views=34107
+@Tesla 2026-12-17 08:00Z views=47017
 FSD Supervised looks out for you from every angle
 https://x.com/Tesla/status/2133472396749513157
 
-@DriveTeslaca 2026-12-16 23:50Z views=9328
+@SawyerMerritt 2026-12-17 00:39Z views=35650
+Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
+https://x.com/SawyerMerritt/status/2133361399678251377
+
+@DriveTeslaca 2026-12-16 23:50Z views=9383
 Good to know before using FSD v15.1.2 in snow ❄️
 https://x.com/DriveTeslaca/status/2133349167351382448
 
-@Teslarati 2026-12-17 02:38Z views=8749
+@Teslarati 2026-12-17 02:38Z views=8868
 Elon has confirmed that the Reuters exclusive about building a chip with Broadcom is not true. The report stated that the partnership would help SpaceX be less reliant on NVIDIA.
 https://x.com/Teslarati/status/2133391282739556717
