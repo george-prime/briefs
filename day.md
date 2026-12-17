@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T04:45:06.138Z
+Updated: 2026-12-17T05:00:06.155Z
 
 Analysis
 Topic
@@ -22,10 +22,14 @@ Bitcoin viral originals since 2026-12-17, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-17 02:53Z views=34275
+@SawyerMerritt 2026-12-17 02:53Z views=35825
 Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
 https://x.com/SawyerMerritt/status/2133395082774815166
 
-@SawyerMerritt 2026-12-17 00:39Z views=30235
+@SawyerMerritt 2026-12-17 00:39Z views=30723
 Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
 https://x.com/SawyerMerritt/status/2133361399678251377
+
+@DriveTeslaca 2026-12-16 23:50Z views=8072
+Good to know before using FSD v15.1.2 in snow ❄️
+https://x.com/DriveTeslaca/status/2133349167351382448
