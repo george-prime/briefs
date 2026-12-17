@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T01:30:06.475Z
+Updated: 2026-12-17T01:45:05.717Z
 
 Analysis
 Topic
@@ -22,6 +22,6 @@ Bitcoin viral originals since 2026-12-17, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-17 00:39Z views=16253
+@SawyerMerritt 2026-12-17 00:39Z views=18217
 Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
 https://x.com/SawyerMerritt/status/2133361399678251377
