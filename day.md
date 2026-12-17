@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T14:15:04.536Z
+Updated: 2026-12-17T14:30:06.991Z
 
 Analysis
 Topic
@@ -37,6 +37,10 @@ Bitcoin viral originals since 2026-12-17, views at least 8000:
 I spoke with @PeterSchiff about why stocks, gold, and bitcoin are all falling, whether the Fed is pushing us toward a financial crisis, and why government spending never gets cut.   We also discuss bitcoin vs gold, the f
 https://x.com/APompliano/status/2133370121334751368
 
+@BitcoinMagazine 2026-12-17 13:20 views=24131
+JUST IN: 🇺🇸 401(k) giant Principal Financial confirms "a cyberattack" locked 11.3 million workers out of their retirement plans for 12 days  The CEO says "there are signs that AI was involved."  Bitcoin fixes this.
+https://x.com/BitcoinMagazine/status/2133552838395777119
+
 @TheBlueMatt 2026-12-17 02:33 views=15436
 As big as the public ECDLP breakthroughs over the past few days have been, there's one really great property in them - the cost of the attack has been per-key, not batchable!  Assuming what Anthropic/OpenAI claim to have
 https://x.com/TheBlueMatt/status/2133390175120355773
@@ -45,7 +49,7 @@ https://x.com/TheBlueMatt/status/2133390175120355773
 JUST IN: OVER 1 MILLION #BITCOIN HAVE NOW MOVED OUT OF QUANTUM-VULNERABLE ADDRESSES   EXPOSED SUPPLY IS DOWN TO JUST 33%  THE ENTIRE DECENTRALIZED GLOBAL NETWORK IS MOVING TO UPGRADE IN REAL TIME   IT'S HAPPENING 🔥
 https://x.com/pete_rizzo_/status/2133359018491928891
 
-@pete_rizzo_ 2026-12-17 11:43 views=10357
+@pete_rizzo_ 2026-12-17 11:43 views=10780
 🇰🇿 KAZAKHSTAN BOUGHT $100,000,000 WORTH OF #BITCOIN FOR ITS NATIONAL RESERVE  THIS DIP DIDN’T STOP THEM  NATIONS ARE RACING TO ADOPT THE BTC STANDARD  THIS IS THE WAY 🔥
 https://x.com/pete_rizzo_/status/2133528449084018980
 
@@ -53,27 +57,35 @@ https://x.com/pete_rizzo_/status/2133528449084018980
 JUST IN: GOOGLE IS OFFICIALLY SPONSORING MICHAEL SAYLOR’S #BITCOIN CONFERENCE STRATEGY WORLD 2027  THE WORLD’S LARGEST TECH COMPANIES ARE NOW PUBLICLY SUPPORTING BTC  NEW PARADIGM IS HERE 🚀
 https://x.com/pete_rizzo_/status/2133421931567202535
 
-@Blockstream 2026-12-17 05:27 views=9251
+@Blockstream 2026-12-17 05:27 views=9325
 Privacy on @Liquid_BTC was never meant to come with an expiry date.  CALLA is @blksresearch's design for confidential assets that stay resilient against quantum threats, explained for Liquid users below.
 https://x.com/Blockstream/status/2133433986039112101
 
-@pete_rizzo_ 2026-12-17 06:45 views=9083
+@pete_rizzo_ 2026-12-17 06:45 views=9186
 JUST IN: ODDS NOW OVER 50% MORGAN STANLEY WILL TALK #BITCOIN AND CRYPTO IN ITS NEXT EARNINGS CALL ON KALSHI  EVEN WITH PRICES DOWN, WALL STREET'S BIGGEST BANKS ARE ADOPTING BTC  THEY KNOW WHAT'S COMING  FUTURE OF MONEY I
 https://x.com/pete_rizzo_/status/2133453389136789587
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-17 05:01Z views=106090
+@Tesla 2026-12-17 08:00Z views=362978
+FSD Supervised looks out for you from every angle
+https://x.com/Tesla/status/2133472396749513157
+
+@SawyerMerritt 2026-12-17 05:01Z views=108599
 For the first time, Tesla is producing Model Ys at its Giga Berlin plant at maximum capacity at a rate of 7,500 vehicles per week. Plant manager André Thierig: "We have reached the maximum capacity of the factory in its current expansion stage." Installed capacity for the
 https://x.com/SawyerMerritt/status/2133427421948887508
 
-@SawyerMerritt 2026-12-17 02:53Z views=57821
+@SawyerMerritt 2026-12-17 02:53Z views=58327
 Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
 https://x.com/SawyerMerritt/status/2133395082774815166
 
-@SawyerMerritt 2026-12-17 00:39Z views=40423
+@SawyerMerritt 2026-12-17 00:39Z views=40648
 Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
 https://x.com/SawyerMerritt/status/2133361399678251377
 
-@DriveTeslaca 2026-12-16 23:50Z views=11549
+@Teslarati 2026-12-17 02:38Z views=12526
+Elon has confirmed that the Reuters exclusive about building a chip with Broadcom is not true. The report stated that the partnership would help SpaceX be less reliant on NVIDIA.
+https://x.com/Teslarati/status/2133391282739556717
+
+@DriveTeslaca 2026-12-16 23:50Z views=11693
 Good to know before using FSD v15.1.2 in snow ❄️
 https://x.com/DriveTeslaca/status/2133349167351382448
