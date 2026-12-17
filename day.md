@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T06:45:04.625Z
+Updated: 2026-12-17T07:00:05.891Z
 
 Analysis
 Topic
@@ -23,7 +23,7 @@ Bitcoin viral originals since 2026-12-17, views at least 8000:
 I spoke with @PeterSchiff about why stocks, gold, and bitcoin are all falling, whether the Fed is pushing us toward a financial crisis, and why government spending never gets cut.   We also discuss bitcoin vs gold, the f
 https://x.com/APompliano/status/2133370121334751368
 
-@TheBlueMatt 2026-12-17 02:33 views=15030
+@TheBlueMatt 2026-12-17 02:33 views=15436
 As big as the public ECDLP breakthroughs over the past few days have been, there's one really great property in them - the cost of the attack has been per-key, not batchable!  Assuming what Anthropic/OpenAI claim to have
 https://x.com/TheBlueMatt/status/2133390175120355773
 
@@ -36,6 +36,18 @@ JUST IN: GOOGLE IS OFFICIALLY SPONSORING MICHAEL SAYLOR’S #BITCOIN CONFERENCE 
 https://x.com/pete_rizzo_/status/2133421931567202535
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@DriveTeslaca 2026-12-16 23:50Z views=8942
+@SawyerMerritt 2026-12-17 02:53Z views=44218
+Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
+https://x.com/SawyerMerritt/status/2133395082774815166
+
+@SawyerMerritt 2026-12-17 05:01Z views=40117
+For the first time, Tesla is producing Model Ys at its Giga Berlin plant at maximum capacity at a rate of 7,500 vehicles per week. Plant manager André Thierig: "We have reached the maximum capacity of the factory in its current expansion stage." Installed capacity for the
+https://x.com/SawyerMerritt/status/2133427421948887508
+
+@SawyerMerritt 2026-12-17 00:39Z views=33971
+Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
+https://x.com/SawyerMerritt/status/2133361399678251377
+
+@DriveTeslaca 2026-12-16 23:50Z views=9020
 Good to know before using FSD v15.1.2 in snow ❄️
 https://x.com/DriveTeslaca/status/2133349167351382448
