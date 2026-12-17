@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-14 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-17T07:15:11.445Z
+Horizon: Medium term. What has stayed loud this week. One day is not a trend.
+Updated: 2026-12-17T07:19:08.735Z
 
 Analysis
 Topic
@@ -20,7 +20,7 @@ Do Q-Proof, SHRINCS, and Golditree conflict or stack? Is a no fork backup widely
 
 Viral posts:
 Bitcoin viral originals since 2026-12-14, views at least 8000:
-@BitcoinMagazine 2026-12-15 12:57 views=208670
+@BitcoinMagazine 2026-12-15 12:57 views=208785
 Last week, Microsoft co-founder Bill Gates claimed AI could break Bitcoin's cryptography.  This week, a wave of AI-assisted attacks exploiting a flaw in Microsoft's server software hit ~80 US agencies.  Maybe fix your ow
 https://x.com/BitcoinMagazine/status/2132822273723634134
 
@@ -272,6 +272,10 @@ https://x.com/APompliano/status/2133264600254890409
 Jetzt ist es bestätigt:   Auch bei der letzten Kabinettsitzung des Jahres kam es – anders als vorgesehen – zu keinem Beschluss der neuen Krypto-Steuer. 🇩🇪  Das ist ein gutes Zeichen für die Bitcoin-Haltefrist, aber noch 
 https://x.com/blocktrainer/status/2133164164281684254
 
+@natbrunell 2026-12-16 18:29 views=19276
+Is Wall Street pulling back from Bitcoin? What about the broader mainstream public?  Will the Quantum Panic set Bitcoin’s adoption back?  Listen to this clip and don’t miss my full conversation with @Scaramucci streaming
+https://x.com/natbrunell/status/2133268248619528594
+
 @pete_rizzo_ 2026-12-16 00:15 views=19095
 JUST IN: 🇬🇧 ADAM BACK JUST ABSOLUTELY DESTROYED THE #BITCOIN QUANTUM FUD ON UK MAINSTREAM MEDIA  AI COMPANIES ARE SPREADING FUD "FOR THEIR OWN FINANCIAL INTERESTS"  SOLUTIONS FOR BOTH QUANTUM AND AI “HAVE BEEN RUNNING ON
 https://x.com/pete_rizzo_/status/2132992854511521838
@@ -279,10 +283,6 @@ https://x.com/pete_rizzo_/status/2132992854511521838
 @BitcoinMagazine 2026-12-14 19:12 views=19076
 JUST IN: 🇺🇸 Kraken Pro now offers Bitcon-backed USDC loans for users, with a current borrowing rate of 6.5% 👀  "You can borrow up to 84% of your BTC value in USDC and repay anytime." 🚀
 https://x.com/BitcoinMagazine/status/2132554292695552348
-
-@natbrunell 2026-12-16 18:29 views=19070
-Is Wall Street pulling back from Bitcoin? What about the broader mainstream public?  Will the Quantum Panic set Bitcoin’s adoption back?  Listen to this clip and don’t miss my full conversation with @Scaramucci streaming
-https://x.com/natbrunell/status/2133268248619528594
 
 @blocktrainer 2026-12-15 20:16 views=18640
 Bitcoin erlebt einen Bärenmarkt der besonderen Art. 👀  Neben der restriktiven Geldpolitik der @FederalReserve sorgen auch die Zweifel an der Sicherheit der Kryptografie für Gegenwind. 📉  Kann BTC auch aus dieser Krise ge
@@ -501,19 +501,19 @@ https://x.com/Liquid_BTC/status/2132476573735362599
 https://x.com/TheBitcoinConf/status/2133278344687108231
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-14 22:06Z views=811053
+@Tesla 2026-12-14 22:06Z views=811061
 Running errands with Cybercab
 https://x.com/Tesla/status/2132598218299236812
 
-@SawyerMerritt 2026-12-16 21:40Z views=125918
+@SawyerMerritt 2026-12-16 21:40Z views=126068
 I recently spoke with multiple Uber drivers in Austin, TX, who say they've seen a huge shift in rider preferences in recent months. They now often wait 2–3x longer to get matched with a rider vs earlier this year, and said more and more people are choosing autonomous vehicles. https://t.co/kBD45PIy2g
 https://x.com/SawyerMerritt/status/2133316355478970401
 
-@SawyerMerritt 2026-12-16 18:28Z views=96109
+@SawyerMerritt 2026-12-16 18:28Z views=96162
 I don't know how anyone can claim @Tesla's Robotaxi service has no demand. • Wait times for Cybercabs in Miami last night were upwards of over an hour. • Tesla's Robotaxi app remains the #1 ranked app in the Travel category on Apple’s App Store in the U.S. nearly a week after https://t.co/JdJKiSxFiz
 https://x.com/SawyerMerritt/status/2133268136442970544
 
-@SawyerMerritt 2026-12-16 22:02Z views=58096
+@SawyerMerritt 2026-12-16 22:02Z views=58137
 Tesla's global fleet has just crossed 19 billion miles driven on FSD (Supervised). The fleet drives on FSD (Supervised): • 1,000 miles every 1.8 seconds • 48 million miles per day • 17.5 billion miles per year https://t.co/wmmhLrETUl
 https://x.com/SawyerMerritt/status/2133321776952173051
 
@@ -521,62 +521,22 @@ https://x.com/SawyerMerritt/status/2133321776952173051
 Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
 https://x.com/FredLambert/status/2132856857022562531
 
-@SawyerMerritt 2026-12-17 02:53Z views=44910
+@SawyerMerritt 2026-12-17 02:53Z views=45006
 Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
 https://x.com/SawyerMerritt/status/2133395082774815166
 
-@SawyerMerritt 2026-12-17 05:01Z views=43749
+@SawyerMerritt 2026-12-17 05:01Z views=44241
 For the first time, Tesla is producing Model Ys at its Giga Berlin plant at maximum capacity at a rate of 7,500 vehicles per week. Plant manager André Thierig: "We have reached the maximum capacity of the factory in its current expansion stage." Installed capacity for the
 https://x.com/SawyerMerritt/status/2133427421948887508
 
-@SawyerMerritt 2026-12-16 21:46Z views=43555
+@SawyerMerritt 2026-12-16 21:46Z views=43602
 Soon you'll be able to tip people directly from the 𝕏 timeline by tapping the heart button. For example, if you saw a post that you thought was valuable or insightful, you'll be able to tip that account directly via 𝕏 Money. Here's what it looks like: https://t.co/M9bDr0CtBt
 https://x.com/SawyerMerritt/status/2133317980633412024
 
-@SawyerMerritt 2026-12-16 17:24Z views=41275
+@SawyerMerritt 2026-12-16 17:24Z views=41284
 Tesla has just announced that it has now delivered 250,000 vehicles in France. Tesla Assisted Driving (FSD Supervised) is expected to be released in the country in January. Will be interesting to see what happens to demand after that. https://t.co/YIX26lbPuU
 https://x.com/SawyerMerritt/status/2133251821405626867
 
-@SawyerMerritt 2026-12-17 00:39Z views=34269
+@SawyerMerritt 2026-12-17 00:39Z views=34314
 Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
 https://x.com/SawyerMerritt/status/2133361399678251377
-
-@Teslarati 2026-12-16 19:45Z views=18196
-https://t.co/CcNwPGUYcZ
-https://x.com/Teslarati/status/2133287317452321168
-
-@Teslarati 2026-12-16 17:57Z views=14576
-Another view of the Bolivian businessman's Cybertruck being ambushed The Cybertruck withstood all the damage from the numerous gunmen and protected everyone inside https://t.co/JO5j9A4418
-https://x.com/Teslarati/status/2133260260789895531
-
-@Teslarati 2026-12-16 19:34Z views=14344
-When Tesla rolls out parking spot selection while FSD is engaged, I'm not sure I'll ever touch my steering wheel again
-https://x.com/Teslarati/status/2133284717415829535
-
-@Teslarati 2026-12-16 18:53Z views=11746
-Tesla FSD v15.1.2 is the first version that I feel totally comfortable having it navigate through parking lots and shopping centers It’s great around pedestrians and other traffic — assertive, but cautious and safe, but confident The best version that Tesla has ever released https://t.co/6ViIKGe4v0
-https://x.com/Teslarati/status/2133274361331421471
-
-@alex_avoigt 2026-12-16 10:14Z views=10389
-Cybercab Ad:
-https://x.com/alex_avoigt/status/2133143779817463976
-
-@DriveTeslaca 2026-12-16 23:50Z views=9084
-Good to know before using FSD v15.1.2 in snow ❄️
-https://x.com/DriveTeslaca/status/2133349167351382448
-
-@Teslarati 2026-12-16 19:56Z views=8556
-Watch Jess Rodriguez, who is totally blind, use a Tesla Cybercab for the first time ❤️ https://t.co/1QcwvrCxrh
-https://x.com/Teslarati/status/2133290310432084389
-
-@Teslarati 2026-12-16 21:36Z views=8550
-Reminder: This is a DMV driverless testing permit, not a paid ride permit. Tesla can test with a safety driver today; six companies, incl. Waymo and Zoox, can test without one. Applying takes 50,000+ miles with a driver.
-https://x.com/Teslarati/status/2133315401295532287
-
-@TeslaNerdDE 2026-12-16 10:04Z views=8430
-🇪🇺 Der nächste Schritt für TAD ist gemacht ✅ Im offiziellen Register der EU Kommission steht jetzt schon die zweite Version des Beschlusses für die EU weite Zulassung von Tesla Assisted Driving 🔥 Das ist zwar noch nicht der finale Rechtsakt, aber die Kommission will den https://t.co/bYSk6CJq8C
-https://x.com/TeslaNerdDE/status/2133141162986795168
-
-@Teslarati 2026-12-17 02:38Z views=8103
-Elon has confirmed that the Reuters exclusive about building a chip with Broadcom is not true. The report stated that the partnership would help SpaceX be less reliant on NVIDIA.
-https://x.com/Teslarati/status/2133391282739556717

@@ -1,21 +1,35 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T07:15:06.147Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-17T07:17:06.045Z
 
 Analysis
 Topic
-Next hours: a Bitcoin quantum FUD burst, and a separate Tesla clip cycle. No prices in the supplied posts.
+Next hours. Bitcoin: Schiff talk, quantum address claims. Tesla list: Berlin rate, Semi chargers, SpaceX chip posts. Reported, not verified.
+
 Bitcoin
-Four originals from 2026-12-16, each above 8,000 views. Pete Rizzo reports Adam Back pushed back on quantum FUD on UK mainstream media and said AI companies spread it for their own financial interests. That post cuts off on solutions already running. Jameson Lopp says a fresh round of FUD claims elliptic curve cryptography is broken, and that panic selling bitcoin tends to age poorly. Rizzo reports Gemini will upgrade for quantum, with the line that nothing is broken today and they are not waiting. That post also cuts off. Natalie Brunell reports Scaramucci: Bitcoin breaks and goes to zero, or the community moves to post-quantum cryptography and it becomes unhackable. He calls zero the least likely outcome. Reported, not verified.
+Pompliano reports a Schiff talk framed as why stocks, gold, and bitcoin are falling, whether the Fed is pushing a crisis, why spending is not cut, and bitcoin vs gold. Post cut off. No price in the text.
+TheBlueMatt reports recent public ECDLP breakthroughs and says attack cost is per key, not batchable, if Anthropic and OpenAI claims hold. Post cut off.
+Rizzo reports over 1 million bitcoin moved off quantum vulnerable addresses, exposed supply at 33 percent, network upgrading now. Second post: Google sponsoring Saylor Strategy World 2027.
+
 Tesla
-Kept separate. Sawyer Merritt posts Elon on whether Optimus cleans Cybercabs at private Superchargers by the end of 2027, plus a Miami rain clip of Cybercabs with an added soundtrack. Teslarati posts that Elon responded to a similar Optimus cleaning claim for private Robotaxi lots by the end of 2027. The reply text is not in the supplied post. Teslarati reports a Bolivian businessman survived gunfire because a Cybertruck kept bullets out of the cabin. Another Teslarati post treats a full drive without pressing the accelerator, after less hesitancy at stop signs and legal right turns, as the gauge for a v15 point release.
+Sawyer Merritt reports Giga Berlin Model Y at 7,500 a week for the first time, and quotes André Thierig that current stage capacity is maxed. Post cuts off at installed capacity.
+Same account reports Tesla opened its biggest Semi charger site in Bloomington, California: 18 stalls, peak 1.2 MW.
+He posts Elon on a Reuters report of a SpaceX in house AI chip with Broadcom. Teslarati reports Elon said that report is not true. Sawyer text does not say which. SpaceX is not Tesla.
+DriveTeslaca flags FSD v15.1.2 in snow. No tip in the text.
+
 What lasts
-The Bitcoin line that repeats: Lopp against selling into ECC-is-broken FUD, and the Gemini line Rizzo reports that nothing is broken today while an upgrade is prepared. That is what can still matter if the clips keep circulating.
+Per key cost if true. Address migration if the count is real. Berlin at a stated cap. Charger specs.
+
 What is noise
-Destroyed framing, cut-off posts, a zero-versus-unhackable binary, a soundtrack edit, and one ballistic story. Elon's Optimus words are not in this set, so the 2027 cleaning claim cannot be scored from it.
+Rizzo all caps lines. The 2027 sponsorship. Snow post with no detail.
+
 Open questions
-Is there a full Back or Gemini statement beyond these clips? What did Elon actually say on Optimus cleaning Cybercabs? Who is behind the v15 accelerator note?
+What did the Schiff talk conclude?
+What did Anthropic and OpenAI claim?
+Who counted 1 million bitcoin and 33 percent?
+Does Sawyer's Elon post match the Teslarati denial?
+What did Berlin say after installed capacity?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-17, views at least 8000:
