@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T16:45:06.202Z
+Updated: 2026-12-17T17:00:06.679Z
 
 Analysis
 Topic
@@ -33,11 +33,11 @@ What did Berlin say after installed capacity?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-17, views at least 8000:
-@BitcoinMagazine 2026-12-17 14:23 views=50053
+@BitcoinMagazine 2026-12-17 14:23 views=54061
 JUST IN: Binance founder CZ sold $2 billion in USD1 stablecoin "to make investments in Bitcoin and other assets," Bloomberg reports 👀
 https://x.com/BitcoinMagazine/status/2133568858136940893
 
-@BitcoinMagazine 2026-12-17 13:20 views=34410
+@BitcoinMagazine 2026-12-17 13:20 views=35980
 JUST IN: 🇺🇸 401(k) giant Principal Financial confirms "a cyberattack" locked 11.3 million workers out of their retirement plans for 12 days  The CEO says "there are signs that AI was involved."  Bitcoin fixes this.
 https://x.com/BitcoinMagazine/status/2133552838395777119
 
@@ -49,15 +49,15 @@ https://x.com/APompliano/status/2133370121334751368
 As big as the public ECDLP breakthroughs over the past few days have been, there's one really great property in them - the cost of the attack has been per-key, not batchable!  Assuming what Anthropic/OpenAI claim to have
 https://x.com/TheBlueMatt/status/2133390175120355773
 
-@pete_rizzo_ 2026-12-17 11:43 views=14643
-🇰🇿 KAZAKHSTAN BOUGHT $100,000,000 WORTH OF #BITCOIN FOR ITS NATIONAL RESERVE  THIS DIP DIDN’T STOP THEM  NATIONS ARE RACING TO ADOPT THE BTC STANDARD  THIS IS THE WAY 🔥
-https://x.com/pete_rizzo_/status/2133528449084018980
-
-@pete_rizzo_ 2026-12-17 13:29 views=14144
+@pete_rizzo_ 2026-12-17 13:29 views=15061
 BILLIONAIRE JACK DORSEY’S BLOCK BUILT AN OPEN-SOURCE VERISON OF SLACK THAT LETS AI AGENTS PAY EACH OTHER IN #BITCOIN  AGENTS NEGOTIATE JOBS AND SETTLE USING THE BTC LIGHTNING NETWORK  BTC IS THE MONEY OF THE FUTURE 🚀
 https://x.com/pete_rizzo_/status/2133555203202846771
 
-@lopp 2026-12-17 14:08 views=13556
+@pete_rizzo_ 2026-12-17 11:43 views=14935
+🇰🇿 KAZAKHSTAN BOUGHT $100,000,000 WORTH OF #BITCOIN FOR ITS NATIONAL RESERVE  THIS DIP DIDN’T STOP THEM  NATIONS ARE RACING TO ADOPT THE BTC STANDARD  THIS IS THE WAY 🔥
+https://x.com/pete_rizzo_/status/2133528449084018980
+
+@lopp 2026-12-17 14:08 views=14238
 The overwhelming majority of my net worth continues to be secured by elliptic curve cryptography.  That's how scared I am that ECC is broken.
 https://x.com/lopp/status/2133565124078350635
 
@@ -69,59 +69,59 @@ https://x.com/callebtc/status/2133545425609084987
 JUST IN: OVER 1 MILLION #BITCOIN HAVE NOW MOVED OUT OF QUANTUM-VULNERABLE ADDRESSES   EXPOSED SUPPLY IS DOWN TO JUST 33%  THE ENTIRE DECENTRALIZED GLOBAL NETWORK IS MOVING TO UPGRADE IN REAL TIME   IT'S HAPPENING 🔥
 https://x.com/pete_rizzo_/status/2133359018491928891
 
+@DocumentingBTC 2026-12-17 15:23 views=10548
+Thousands of AI bots are ATTACKING Bitcoin
+https://x.com/DocumentingBTC/status/2133583956113080416
+
 @pete_rizzo_ 2026-12-17 04:40 views=10044
 JUST IN: GOOGLE IS OFFICIALLY SPONSORING MICHAEL SAYLOR’S #BITCOIN CONFERENCE STRATEGY WORLD 2027  THE WORLD’S LARGEST TECH COMPANIES ARE NOW PUBLICLY SUPPORTING BTC  NEW PARADIGM IS HERE 🚀
 https://x.com/pete_rizzo_/status/2133421931567202535
 
-@pete_rizzo_ 2026-12-17 06:45 views=9895
+@pete_rizzo_ 2026-12-17 06:45 views=9948
 JUST IN: ODDS NOW OVER 50% MORGAN STANLEY WILL TALK #BITCOIN AND CRYPTO IN ITS NEXT EARNINGS CALL ON KALSHI  EVEN WITH PRICES DOWN, WALL STREET'S BIGGEST BANKS ARE ADOPTING BTC  THEY KNOW WHAT'S COMING  FUTURE OF MONEY I
 https://x.com/pete_rizzo_/status/2133453389136789587
 
-@Blockstream 2026-12-17 05:27 views=9723
+@Blockstream 2026-12-17 05:27 views=9753
 Privacy on @Liquid_BTC was never meant to come with an expiry date.  CALLA is @blksresearch's design for confidential assets that stay resilient against quantum threats, explained for Liquid users below.
 https://x.com/Blockstream/status/2133433986039112101
 
-@DocumentingBTC 2026-12-17 15:23 views=9669
-Thousands of AI bots are ATTACKING Bitcoin
-https://x.com/DocumentingBTC/status/2133583956113080416
-
-@blocktrainer 2026-12-17 10:02 views=8974
+@blocktrainer 2026-12-17 10:02 views=9114
 Bitcoin-Zahlungen an und von Personen bzw. Unternehmen, die ausschließlich Euro nutzen?  @bringinxyz erweitert sein Angebot und ermöglicht genau DAS! 👏  Egal ob Gehalt, Miete oder lästige Rechnungen.  ⬇️Mehr Infos zum ne
 https://x.com/blocktrainer/status/2133503179811627171
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-17 08:00Z views=456400
+@Tesla 2026-12-17 08:00Z views=469701
 FSD Supervised looks out for you from every angle
 https://x.com/Tesla/status/2133472396749513157
 
-@SawyerMerritt 2026-12-17 05:01Z views=126537
+@SawyerMerritt 2026-12-17 05:01Z views=127870
 For the first time, Tesla is producing Model Ys at its Giga Berlin plant at maximum capacity at a rate of 7,500 vehicles per week. Plant manager André Thierig: "We have reached the maximum capacity of the factory in its current expansion stage." Installed capacity for the
 https://x.com/SawyerMerritt/status/2133427421948887508
 
-@SawyerMerritt 2026-12-17 02:53Z views=61624
+@SawyerMerritt 2026-12-17 02:53Z views=61836
 Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
 https://x.com/SawyerMerritt/status/2133395082774815166
 
-@SawyerMerritt 2026-12-17 15:41Z views=42351
+@SawyerMerritt 2026-12-17 15:41Z views=48712
 Tesla is doing Optimus training like this in many showrooms/service centers around the U.S.
 https://x.com/SawyerMerritt/status/2133588431238480247
 
-@SawyerMerritt 2026-12-17 00:39Z views=42205
+@SawyerMerritt 2026-12-17 00:39Z views=42318
 Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
 https://x.com/SawyerMerritt/status/2133361399678251377
 
-@SawyerMerritt 2026-12-17 16:04Z views=18294
+@SawyerMerritt 2026-12-17 16:04Z views=22065
 For the first time, SpaceX is lifting and testing its new Starship orbital launch mount at Launch Complex 39A in Florida with Super Heavy booster. The first Starship launch from Florida is expected in January! https://t.co/RVDWobeUg0
 https://x.com/SawyerMerritt/status/2133594066654728430
 
-@SawyerMerritt 2026-12-17 16:19Z views=15353
+@SawyerMerritt 2026-12-17 16:19Z views=19282
 Congress today passed a bill banning Chinese vehicles from the United States for at least the next 15 years, sending the legislation to President Trump to be signed into law. The bipartisan bill bars vehicles from China, Russia, Iran and North Korea until at least 2042. The
 https://x.com/SawyerMerritt/status/2133597992154177823
 
-@Teslarati 2026-12-17 02:38Z views=13727
+@Teslarati 2026-12-17 02:38Z views=13838
 Elon has confirmed that the Reuters exclusive about building a chip with Broadcom is not true. The report stated that the partnership would help SpaceX be less reliant on NVIDIA.
 https://x.com/Teslarati/status/2133391282739556717
 
-@SawyerMerritt 2026-12-17 16:30Z views=9445
+@SawyerMerritt 2026-12-17 16:30Z views=13552
 SpaceX’s 50% off @Starlink Residential plans for 6 months in select areas ends in 10 days. You can also still get a Starlink Mini kit for $0 with the newly increased $150 referral reward. Below is my referral link. You'll get $150 directly in your bank account or you can apply
 https://x.com/SawyerMerritt/status/2133600736478974055
