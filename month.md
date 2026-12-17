@@ -1,15 +1,15 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about.
-Updated: 2026-12-17T15:15:14.194Z
+Horizon: Long term. What this month is about. Ignore one-day noise.
+Updated: 2026-12-17T15:19:21.271Z
 
 Analysis
-Topic: Quantum fear versus reported work on a quantum-safe Bitcoin path. That is the month. One-day headlines are not.
-Bitcoin: Posts treat quantum risk as the fight. Pompliano calls quantum computing the new FUD and says the fear is overblown. DocumentingBTC claims Bill Gates said AI can break Bitcoin's cryptographic algorithms, then claims the first quantum-proof Bitcoin transactions were sent. Pete Rizzo claims Yale and NYU cryptographers sent a quantum-safe mainnet transaction, no soft fork, signing in under 20 seconds on a laptop, locking real BTC with hash-based signatures. He also claims Olaoluwa Osuntokun published quantum-safe code. Adam Back says Bitcoin is on an AI/PQ upgrade, proposals targeted for end of January, with a 10-person Blockstream research team on PQ for 18 months. He later says the work was early and that SHRINCS has been live on a Bitcoin layer 2 for 9 months. TheBlueMatt argues against waiting for proof of a 256k1 break before protective action, because revealing that algorithm is part of the risk. The post is cut off. Saylor says Bitcoin is secure and to worry about everything else. Strategy says it bought 500 BTC and, as of 12/6/26, holds 853,000 BTC and $4.5B in USD assets. One post still backs the 4-year cycle and claims Bitcoin at $44k, below the 200-week moving average and realized price. Bitcoin Magazine claims a developer inscribed an open-source AI language model on Bitcoin so it cannot be banned. These are claims in posts, not verified facts.
-Tesla: No Tesla posts supplied.
-What lasts: Whether Bitcoin needs a post-quantum upgrade, and how slow and conservative that stays. The items with a longer life in these posts are the reported 18-month research push, a stated end-of-January proposal target, and claimed layer-2 quantum-safe code already running. A stated 853,000 BTC corporate balance outlasts a headline if the figure stands.
-What is noise: Breaking tags, same-day fear and rebuttal, the AI inscription stunt, and a single price level used to sell a cycle story.
-Open questions: Did the claimed mainnet quantum-safe transactions and new code ship, and on what terms? What is actually in the end-of-January proposal set? TheBlueMatt's post is incomplete, so the case for acting before a public break is not fully stated here. No Tesla signal in this window.
+Topic: Quantum fear versus reported work to harden Bitcoin.
+Bitcoin: The month's viral posts are about quantum risk. Pompliano called quantum computing the new FUD and said the fear is overblown. DocumentingBTC reported Bill Gates saying AI has made it possible to break Bitcoin's cryptographic algorithms. Pete Rizzo reported that Yale and NYU cryptographers sent a quantum-safe mainnet transaction with hash-based signatures, no soft fork, signing in under 20 seconds on a laptop, and that Olaoluwa Osuntokun published quantum-safe code. DocumentingBTC also reported the first quantum-proof Bitcoin transactions. Adam Back said Bitcoin is working on an AI/PQ upgrade, with proposals targeted for end of January, and that a 10-person Blockstream team has worked on PQ for 18 months. TheBlueMatt addressed demands for proof of a 256k1 break before protective action and noted that proving such an algorithm exists can mean revealing it. Saylor posted that Bitcoin is secure. Strategy reported acquiring 500 BTC and holding 853,000 BTC and $4.5B of USD assets as of 12/6/26. 100trillionUSD still cited the 4-year cycle and compared 2026 AI/QC fear with earlier cycle scares.
+Tesla: No posts supplied.
+What lasts: Reported post-quantum code, a reported mainnet transaction, an end of January proposal target, and Strategy adding BTC. Not verified here.
+What is noise: Breaking headlines, the Gates line treated as fact, a Microsoft attack comparison, an AI language model inscribed on Bitcoin, and cycle price levels.
+Open questions: Was the reported mainnet transaction a demo or a path others can use? Is a soft fork required? Posts disagree. What is in the January proposal set? What proof of a break would justify action without revealing an attack?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-01, views at least 8000:
@@ -125,11 +125,11 @@ https://x.com/DocumentingBTC/status/2132141453208064011
 JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀  1,192 findings accepted so far 🫡
 https://x.com/BitcoinMagazine/status/2132471276459417695
 
-@pete_rizzo_ 2026-12-15 11:32 views=141269
+@pete_rizzo_ 2026-12-15 11:32 views=141285
 4 DAYS AGO, BILL GATES SAID AI HAS MADE IT POSSIBLE TO “BREAK #BITCOIN’S CRYPTOGRAPHY”  TODAY FRANCE’S MINISTRY OF FINANCE JUST ANNOUNCED THEY GOT HACKED VIA A MICROSOFT SOFTWARE BUG  ZERO BTC HACKED. MEANWHILE MICROSOFT
 https://x.com/pete_rizzo_/status/2132801077997101463
 
-@BitcoinMagazine 2026-12-15 16:17 views=132639
+@BitcoinMagazine 2026-12-15 16:17 views=132658
 JUST IN: Developer Peter Rizun demos a post-quantum Bitcoin wallet that runs on a $5 chip 👀  It signs in a fraction of a second and recovers from a 12-word seed.
 https://x.com/BitcoinMagazine/status/2132872669242831047
 
@@ -494,102 +494,4 @@ LEGENDARY STANFORD CRYPTOGRAPHER DAN BONEH JUST SAID THERE IS ABSOLUTELY NO REAS
 https://x.com/pete_rizzo_/status/2129255729622344019
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-08 20:01Z views=3959415
-https://t.co/Fe64GZ6Dv8
-https://x.com/Tesla/status/2130392430231093463
-
-@Tesla 2026-12-09 23:44Z views=897814
-🧘‍♀️
-https://x.com/Tesla/status/2130810759110369508
-
-@Tesla 2026-12-10 22:11Z views=859187
-FSD v15 preventing T-bone accident
-https://x.com/Tesla/status/2131149852444954871
-
-@Tesla 2026-12-14 22:06Z views=813460
-Running errands with Cybercab
-https://x.com/Tesla/status/2132598218299236812
-
-@Tesla 2026-12-07 18:42Z views=813101
-Light at the end of the tunnel 📸 @Tescammobility https://t.co/s04xb3K0Au
-https://x.com/Tesla/status/2130009964563644433
-
-@Tesla 2026-12-10 23:24Z views=757600
-See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
-https://x.com/Tesla/status/2131168125748216296
-
-@Tesla 2026-12-07 21:59Z views=751314
-FSD Supervised lets you arrive relaxed
-https://x.com/Tesla/status/2130059749333033339
-
-@FredLambert 2026-12-07 19:30Z views=672272
-I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
-https://x.com/FredLambert/status/2130022081802752472
-
-@Tesla 2026-12-17 08:00Z views=400843
-FSD Supervised looks out for you from every angle
-https://x.com/Tesla/status/2133472396749513157
-
-@SawyerMerritt 2026-12-16 21:40Z views=158077
-I recently spoke with multiple Uber drivers in Austin, TX, who say they've seen a huge shift in rider preferences in recent months. They now often wait 2–3x longer to get matched with a rider vs earlier this year, and said more and more people are choosing autonomous vehicles. https://t.co/kBD45PIy2g
-https://x.com/SawyerMerritt/status/2133316355478970401
-
-@SawyerMerritt 2026-12-17 05:01Z views=115110
-For the first time, Tesla is producing Model Ys at its Giga Berlin plant at maximum capacity at a rate of 7,500 vehicles per week. Plant manager André Thierig: "We have reached the maximum capacity of the factory in its current expansion stage." Installed capacity for the
-https://x.com/SawyerMerritt/status/2133427421948887508
-
-@SawyerMerritt 2026-12-16 18:28Z views=110065
-I don't know how anyone can claim @Tesla's Robotaxi service has no demand. • Wait times for Cybercabs in Miami last night were upwards of over an hour. • Tesla's Robotaxi app remains the #1 ranked app in the Travel category on Apple’s App Store in the U.S. nearly a week after https://t.co/JdJKiSxFiz
-https://x.com/SawyerMerritt/status/2133268136442970544
-
-@SawyerMerritt 2026-12-16 22:02Z views=70237
-Tesla's global fleet has just crossed 19 billion miles driven on FSD (Supervised). The fleet drives on FSD (Supervised): • 1,000 miles every 1.8 seconds • 48 million miles per day • 17.5 billion miles per year https://t.co/wmmhLrETUl
-https://x.com/SawyerMerritt/status/2133321776952173051
-
-@SawyerMerritt 2026-12-17 02:53Z views=59607
-Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
-https://x.com/SawyerMerritt/status/2133395082774815166
-
-@FredLambert 2026-12-15 15:14Z views=57430
-Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
-https://x.com/FredLambert/status/2132856857022562531
-
-@SawyerMerritt 2026-12-16 21:46Z views=50018
-Soon you'll be able to tip people directly from the 𝕏 timeline by tapping the heart button. For example, if you saw a post that you thought was valuable or insightful, you'll be able to tip that account directly via 𝕏 Money. Here's what it looks like: https://t.co/M9bDr0CtBt
-https://x.com/SawyerMerritt/status/2133317980633412024
-
-@SawyerMerritt 2026-12-16 17:24Z views=43511
-Tesla has just announced that it has now delivered 250,000 vehicles in France. Tesla Assisted Driving (FSD Supervised) is expected to be released in the country in January. Will be interesting to see what happens to demand after that. https://t.co/YIX26lbPuU
-https://x.com/SawyerMerritt/status/2133251821405626867
-
-@SawyerMerritt 2026-12-17 00:39Z views=41210
-Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
-https://x.com/SawyerMerritt/status/2133361399678251377
-
-@FredLambert 2026-12-08 16:10Z views=39050
-Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
-https://x.com/FredLambert/status/2130334146006315019
-
-@FredLambert 2026-12-10 15:14Z views=18600
-Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
-https://x.com/FredLambert/status/2131045007209455919
-
-@Teslarati 2026-12-17 02:38Z views=12924
-Elon has confirmed that the Reuters exclusive about building a chip with Broadcom is not true. The report stated that the partnership would help SpaceX be less reliant on NVIDIA.
-https://x.com/Teslarati/status/2133391282739556717
-
-@DriveTeslaca 2026-12-16 23:50Z views=12156
-Good to know before using FSD v15.1.2 in snow ❄️
-https://x.com/DriveTeslaca/status/2133349167351382448
-
-@TeslaNerdDE 2026-12-16 10:04Z views=10433
-🇪🇺 Der nächste Schritt für TAD ist gemacht ✅ Im offiziellen Register der EU Kommission steht jetzt schon die zweite Version des Beschlusses für die EU weite Zulassung von Tesla Assisted Driving 🔥 Das ist zwar noch nicht der finale Rechtsakt, aber die Kommission will den https://t.co/bYSk6CJq8C
-https://x.com/TeslaNerdDE/status/2133141162986795168
-
-@Teslarati 2026-12-16 21:36Z views=10299
-Reminder: This is a DMV driverless testing permit, not a paid ride permit. Tesla can test with a safety driver today; six companies, incl. Waymo and Zoox, can test without one. Applying takes 50,000+ miles with a driver.
-https://x.com/Teslarati/status/2133315401295532287
-
-@Teslarati 2026-12-16 19:56Z views=9918
-Watch Jess Rodriguez, who is totally blind, use a Tesla Cybercab for the first time ❤️ https://t.co/1QcwvrCxrh
-https://x.com/Teslarati/status/2133290310432084389
+None.
