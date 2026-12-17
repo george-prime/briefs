@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-17 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-17T12:15:06.708Z
+Updated: 2026-12-17T12:30:06.188Z
 
 Analysis
 Topic
@@ -49,27 +49,31 @@ https://x.com/pete_rizzo_/status/2133359018491928891
 JUST IN: GOOGLE IS OFFICIALLY SPONSORING MICHAEL SAYLOR’S #BITCOIN CONFERENCE STRATEGY WORLD 2027  THE WORLD’S LARGEST TECH COMPANIES ARE NOW PUBLICLY SUPPORTING BTC  NEW PARADIGM IS HERE 🚀
 https://x.com/pete_rizzo_/status/2133421931567202535
 
-@Blockstream 2026-12-17 05:27 views=8561
+@Blockstream 2026-12-17 05:27 views=8664
 Privacy on @Liquid_BTC was never meant to come with an expiry date.  CALLA is @blksresearch's design for confidential assets that stay resilient against quantum threats, explained for Liquid users below.
 https://x.com/Blockstream/status/2133433986039112101
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-17 05:01Z views=85045
+@Tesla 2026-12-17 08:00Z views=269618
+FSD Supervised looks out for you from every angle
+https://x.com/Tesla/status/2133472396749513157
+
+@SawyerMerritt 2026-12-17 05:01Z views=87290
 For the first time, Tesla is producing Model Ys at its Giga Berlin plant at maximum capacity at a rate of 7,500 vehicles per week. Plant manager André Thierig: "We have reached the maximum capacity of the factory in its current expansion stage." Installed capacity for the
 https://x.com/SawyerMerritt/status/2133427421948887508
 
-@SawyerMerritt 2026-12-17 02:53Z views=53698
+@SawyerMerritt 2026-12-17 02:53Z views=54211
 Elon on the Reuters report that SpaceX is developing an in-house AI chip with Broadcom:
 https://x.com/SawyerMerritt/status/2133395082774815166
 
-@SawyerMerritt 2026-12-17 00:39Z views=38667
+@SawyerMerritt 2026-12-17 00:39Z views=38869
 Tesla has opened their biggest Tesla Semi charger station ever: • 18 Megachargers stalls • Peak charging speed: 1.2 MW (1,200 kW) In Bloomington, California https://t.co/G2xssWaYMM
 https://x.com/SawyerMerritt/status/2133361399678251377
 
-@Teslarati 2026-12-17 02:38Z views=10848
+@Teslarati 2026-12-17 02:38Z views=11014
 Elon has confirmed that the Reuters exclusive about building a chip with Broadcom is not true. The report stated that the partnership would help SpaceX be less reliant on NVIDIA.
 https://x.com/Teslarati/status/2133391282739556717
 
-@DriveTeslaca 2026-12-16 23:50Z views=10356
+@DriveTeslaca 2026-12-16 23:50Z views=10505
 Good to know before using FSD v15.1.2 in snow ❄️
 https://x.com/DriveTeslaca/status/2133349167351382448
