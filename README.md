@@ -11,36 +11,16 @@ Same text as the JSON files. No login required.
 
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T07:15:06.405Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-18T07:16:02.267Z
 
 Analysis
-Topic
-Next hours. Bitcoin: Schiff talk, quantum address claims. Tesla list: Berlin rate, Semi chargers, SpaceX chip posts. Reported, not verified.
-
-Bitcoin
-Pompliano reports a Schiff talk framed as why stocks, gold, and bitcoin are falling, whether the Fed is pushing a crisis, why spending is not cut, and bitcoin vs gold. Post cut off. No price in the text.
-TheBlueMatt reports recent public ECDLP breakthroughs and says attack cost is per key, not batchable, if Anthropic and OpenAI claims hold. Post cut off.
-Rizzo reports over 1 million bitcoin moved off quantum vulnerable addresses, exposed supply at 33 percent, network upgrading now. Second post: Google sponsoring Saylor Strategy World 2027.
-
-Tesla
-Sawyer Merritt reports Giga Berlin Model Y at 7,500 a week for the first time, and quotes André Thierig that current stage capacity is maxed. Post cuts off at installed capacity.
-Same account reports Tesla opened its biggest Semi charger site in Bloomington, California: 18 stalls, peak 1.2 MW.
-He posts Elon on a Reuters report of a SpaceX in house AI chip with Broadcom. Teslarati reports Elon said that report is not true. Sawyer text does not say which. SpaceX is not Tesla.
-DriveTeslaca flags FSD v15.1.2 in snow. No tip in the text.
-
-What lasts
-Per key cost if true. Address migration if the count is real. Berlin at a stated cap. Charger specs.
-
-What is noise
-Rizzo all caps lines. The 2027 sponsorship. Snow post with no detail.
-
-Open questions
-What did the Schiff talk conclude?
-What did Anthropic and OpenAI claim?
-Who counted 1 million bitcoin and 33 percent?
-Does Sawyer's Elon post match the Teslarati denial?
-What did Berlin say after installed capacity?
+Topic: Next hours. Unverified posts only. Bitcoin and Tesla stay separate.
+Bitcoin: Bitcoin Magazine posted that U.S. banks protecting trillions of dollars are facing waves of AI-fueled cyberattacks, per WSJ, and that several megabanks assess China and other state actors are likely behind a significant share. The Bitcoin sentence is cut off. Do not complete it. SimplyBitcoin posted that Jack Dorsey's Block was hit with charges over Bank Secrecy Act violations. No filer, count, or outcome is given. Excellion cited CobraBitcoin that a wallet doing standalone secp256k1 inside P2MR would be irresponsible. Claims only, not checked.
+Tesla: Sawyer Merritt posted that FSD V15.1.3 is starting to roll out, that Reality View has snow and Santa Mode, and that Mad Max speed looks raised to 90 mph from 85 mph, still Supervised. He also posted Grok 4.8 next week and a Starship Super Heavy booster photo in Florida. Not Bitcoin.
+What lasts: No supplied post reports a Bitcoin network failure. The bank claim and the Block charges claim matter in hours only if a primary source appears. The P2MR warning is a design argument, slower than this window.
+What is noise: Sleigh, Optimus, rocket thrusters, arrow colors, the Florida photo, and a Grok date past this horizon. Alert words add no facts.
+Open questions: Who charged Block, and on what Bank Secrecy Act claims? Which WSJ piece, and what did the cut Bitcoin line say? Did Tesla confirm 90 mph? What Waystone limit is Excellion defending?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-18, views at least 8000:
@@ -81,8 +61,8 @@ https://x.com/SawyerMerritt/status/2133800842365206560
 
 Week Brief
 Window start: 2026-12-14 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-18T07:15:10.340Z
+Horizon: Medium term. What has stayed loud this week. One day is not a trend.
+Updated: 2026-12-18T07:18:06.812Z
 
 Analysis
 Topic
@@ -235,7 +215,7 @@ https://x.com/BitcoinMagazine/status/2132924227322044606
 JUST IN: #BITCOIN CORE DEVELOPER MATT CORALLO JUST SAID HE IS “VERY CONFIDENT” THE QUANTUM UPGRADE WILL ACTIVATE WITH “NO PROBLEM”  “I’M NOT WORRIED ABOUT ACTIVATION AT ALL”  “I’M REALLY FOCUSED RIGHT NOW ON JUST GETTING
 https://x.com/pete_rizzo_/status/2132830885049147661
 
-@BitcoinMagazine 2026-12-16 18:20 views=56196
+@BitcoinMagazine 2026-12-16 18:20 views=56210
 BREAKING: We’re launching the Bitcoin Quantum & AI Survey to map where the community actually stands 👀  Should we move faster? Freeze vulnerable coins? Which is the bigger threat, AI or quantum?  Consensus starts with kn
 https://x.com/BitcoinMagazine/status/2133265927667859757
 
@@ -247,27 +227,27 @@ https://x.com/Strategy/status/2133623611151794367
 JUST IN: 🇺🇸 U.S. banks protecting trillions of dollars are facing waves of AI-fueled cyberattacks, per WSJ 👀  Several megabanks assess China and other state actors are likely behind a significant share.  Bitcoin has no c
 https://x.com/BitcoinMagazine/status/2133737544173175193
 
-@DocumentingBTC 2026-12-16 16:19 views=53975
+@DocumentingBTC 2026-12-16 16:19 views=53991
 What price will Bitcoin miners all shut off?
 https://x.com/DocumentingBTC/status/2133235650988007590
 
-@pete_rizzo_ 2026-12-15 09:41 views=51457
+@pete_rizzo_ 2026-12-15 09:41 views=51460
 JUST IN: #BITCOIN DEVELOPER PETER RIZUN JUST BUILT A QUANTUM-RESISTANT HARDWARE WALLET ON A CHIP THAT COSTS ONLY $5  IT SIGNS TRANSACTIONS IN A FRACTION OF A SECOND WITH ZERO ADDRESS REUSE  AND RECOVERS FROM A NORMAL 12-
 https://x.com/pete_rizzo_/status/2132772921273692523
 
-@getAlby 2026-12-15 14:01 views=50773
+@getAlby 2026-12-15 14:01 views=50778
 Less to trust. 🐟  Goldfish is an open-source bitcoin signer from Alby, built from about $20 of off-the-shelf parts.  It reads your backup with its camera, signs through QR codes, and forgets everything when you unplug it
 https://x.com/getAlby/status/2132838342198710744
 
-@pete_rizzo_ 2026-12-16 11:43 views=50440
+@pete_rizzo_ 2026-12-16 11:43 views=50468
 JUST IN: EXCHANGE GIANT COINBASE JUST ANNOUNCED THEY HAVE NOW STARTED TO MOVE ALL THEIR #BITCOIN COLD STORAGE TO QUANTUM RESISTANT ADDRESSES  “THIS IS PART OF OUR QUANTUM READINESS PREPARATION”  THEY EXPECT LARGE ON-CHAI
 https://x.com/pete_rizzo_/status/2133166120198664288
 
-@BitcoinMagazine 2026-12-16 17:18 views=49130
+@BitcoinMagazine 2026-12-16 17:18 views=49141
 JUST IN: 🇺🇸 Coinbase has launched tokens tracking eleven BlackRock iShares ETFs, including its IBIT Bitcoin fund. 👀  This comes as they move Bitcoin into cold storage addresses that have single-use keys, reducing exposur
 https://x.com/BitcoinMagazine/status/2133250406129995981
 
-@jackmallers 2026-12-15 18:14 views=48833
+@jackmallers 2026-12-15 18:14 views=48839
 Strike has become much more than a buy button.  Buy, hold, borrow, get paid, pay bills, run your business, and more. Bitcoin only, built for those whose future has Bitcoin in it.  This Thursday I'm doing a webinar on how
 https://x.com/jackmallers/status/2132902175126790653
 
@@ -275,19 +255,19 @@ https://x.com/jackmallers/status/2132902175126790653
 Our $4.5B in USD Assets covers over 41 months of preferred dividends and debt interest. $MSTR $STRC
 https://x.com/Strategy/status/2133240464698445831
 
-@blocktrainer 2026-12-16 19:04 views=44327
+@blocktrainer 2026-12-16 19:04 views=44841
 Jetzt also doch! 🇳🇱🙈  Die Niederlande besteuern ab 2029 auch unrealisierte Gewinne von Bitcoin und anderen Kryptowährungen!  Das entsprechende Gesetz wurde gestern verabschiedet.  ⬇️⬇️⬇️ https://www.blocktrainer.de/blog/
 https://x.com/blocktrainer/status/2133276990736109764
 
-@BitcoinMagazine 2026-12-17 21:33 views=43778
+@BitcoinMagazine 2026-12-17 21:33 views=44070
 JUST IN: 🇧🇷 Brazil's largest crypto exchange Mercado Bitcoin reopens withdrawals after experiencing a ~$40 million hack six weeks ago. 👏
 https://x.com/BitcoinMagazine/status/2133677094198505576
 
-@adam3us 2026-12-15 08:08 views=43731
+@adam3us 2026-12-15 08:08 views=43735
 in context of PQ/AI bitcoin planning, a design rationale self-question "what would simplicity do?" not much because you can "microcode" anything... implication wallet security best-practices can be covered in a separate 
 https://x.com/adam3us/status/2132749539803103509
 
-@BitcoinMagazine 2026-12-15 14:37 views=42110
+@BitcoinMagazine 2026-12-15 14:37 views=42121
 LIVE: Can Bitcoin Upgrade in Time? | BMTV Dec. 14, 2026 https://x.com/i/broadcasts/2gqYPEjozPRNKy
 https://x.com/BitcoinMagazine/status/2132847591247303084
 
@@ -299,7 +279,7 @@ https://x.com/natbrunell/status/2132488339601215793
 LIVE: Bitcoin Under Pressure | BMTV Dec. 16, 2026 https://x.com/i/broadcasts/2zkJZmLggpkrVj
 https://x.com/BitcoinMagazine/status/2133210100449820987
 
-@TheBlueMatt 2026-12-16 13:50 views=38581
+@TheBlueMatt 2026-12-16 13:50 views=38607
 This.  There isn’t any immediate cause for bitcoiners to panic.  There’s reason for the people working in Bitcoin (consensus, wallets, etc) to be concerned and urgently write software to fix the issue.  But those people 
 https://x.com/TheBlueMatt/status/2133198184637927683
 
@@ -311,7 +291,7 @@ https://x.com/pete_rizzo_/status/2132487011227385980
 Could AI break Bitcoin before quantum computers even arrive?  I asked @adam3us how close that is to happening, whether we'll need to move our Bitcoin, and why he's still buying while others panic.  CHAPTERS: 00:00 Traile
 https://x.com/natbrunell/status/2133593230180483442
 
-@blocktrainer 2026-12-16 11:10 views=35162
+@blocktrainer 2026-12-16 11:10 views=35180
 Gestern Abend veröffentlichte Kaiyi Zhang von der chinesischen Tsinghua-Universität ein neues Paper zur elliptischen Kurvenkryptografie.  Demnach soll sich das diskrete Logarithmusproblem auf beliebigen elliptischen Kurv
 https://x.com/blocktrainer/status/2133157788830339261
 
@@ -319,7 +299,7 @@ https://x.com/blocktrainer/status/2133157788830339261
 🚨 FORBES SAYS '2027 WILL BE UNLIKE ANYTHING WE'VE EVER SEEN' WITH #BITCOIN HEADING TOWARDS THE $10.8 TRILLION SITTING IN U.S. 401(K)S ⚡️   THIS IS HUGE FOR MASS ADOPTION! 👏
 https://x.com/TheBitcoinConf/status/2132481180683419813
 
-@Blockstream 2026-12-16 17:16 views=34664
+@Blockstream 2026-12-16 17:16 views=34672
 New from @blksresearch: CALLA, post-quantum confidential assets for @Liquid_BTC.  Liquid already keeps amounts and assets private. CALLA is research into keeping that safe from quantum computers.  Pay 30 people in under 
 https://x.com/Blockstream/status/2133249963555508522
 
@@ -327,11 +307,11 @@ https://x.com/Blockstream/status/2133249963555508522
 JUST IN: #BITCOIN DEVELOPER DARIO NAKAMOTO JUST GOT DEBANKED BY REVOLUT  THEY SHUT DOWN HIS BUSINESS ACCOUNT DAYS AFTER HE CRITICIZED THE FINANCIAL SYSTEM  THE REASON: “WE DON’T SUPPORT BUSINESSES IN YOUR INDUSTRY AT THE
 https://x.com/pete_rizzo_/status/2132509367022887214
 
-@DocumentingBTC 2026-12-15 19:56 views=33210
+@DocumentingBTC 2026-12-15 19:56 views=33212
 ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Historic first quantum-proof Bitcoin signature method ‘SHRINCS’ has officially been assigned Bitcoin Improvement Proposal 363
 https://x.com/DocumentingBTC/status/2132927782522966413
 
-@SimplyBitcoin 2026-12-16 15:26 views=31600
+@SimplyBitcoin 2026-12-16 15:26 views=31609
 The man who invented blind signatures went quiet on X for two years, then came back within days of a streamer promising to unmask Satoshi.  Bitcoin Twitter is not calling that a coincidence.  Dante digs into David Chaum 
 https://x.com/SimplyBitcoin/status/2133222270810071387
 
@@ -339,7 +319,7 @@ https://x.com/SimplyBitcoin/status/2133222270810071387
 Is Wall Street pulling back from Bitcoin? What about the broader mainstream public?  Will the Quantum Panic set Bitcoin’s adoption back?  Listen to this clip and don’t miss my full conversation with @Scaramucci streaming
 https://x.com/natbrunell/status/2133268248619528594
 
-@DocumentingBTC 2026-12-15 12:41 views=30768
+@DocumentingBTC 2026-12-15 12:41 views=30772
 No one is talking about this tradeoff. Quantum proof transactions take up much more space.
 https://x.com/DocumentingBTC/status/2132818241932120298
 
@@ -347,7 +327,7 @@ https://x.com/DocumentingBTC/status/2132818241932120298
 This vulnerability reveals something really important about Ledger: they did _not_ have end-to-end testing of their devices.  _Any_ end-to-end test would have caught this flaw immediately, as it would have found that the
 https://x.com/peterktodd/status/2132832642538049957
 
-@lopp 2026-12-17 14:08 views=29380
+@lopp 2026-12-17 14:08 views=29458
 The overwhelming majority of my net worth continues to be secured by elliptic curve cryptography.  That's how scared I am that ECC is broken.
 https://x.com/lopp/status/2133565124078350635
 
@@ -592,23 +572,23 @@ JUST IN: 🇨🇿 Bitcoin hardware wallet maker Trezor says 114,133 customers we
 https://x.com/BitcoinMagazine/status/2132491382845780474
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-14 22:06Z views=817846
+@Tesla 2026-12-14 22:06Z views=817847
 Running errands with Cybercab
 https://x.com/Tesla/status/2132598218299236812
 
-@Tesla 2026-12-17 08:00Z views=754449
+@Tesla 2026-12-17 08:00Z views=754539
 FSD Supervised looks out for you from every angle
 https://x.com/Tesla/status/2133472396749513157
 
-@SawyerMerritt 2026-12-18 05:21Z views=171554
+@SawyerMerritt 2026-12-18 05:21Z views=171904
 Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
 https://x.com/SawyerMerritt/status/2133794716106002525
 
-@SawyerMerritt 2026-12-18 01:04Z views=81980
+@SawyerMerritt 2026-12-18 01:04Z views=82027
 Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
 https://x.com/SawyerMerritt/status/2133730153268461937
 
-@SawyerMerritt 2026-12-17 20:47Z views=64503
+@SawyerMerritt 2026-12-17 20:47Z views=64525
 Tesla has released a Roadster Launch Hoodie for $95. Features a Roadster wordmark on the front and a graphic of Roadster launching upward along the sleeve. Shop: https://t.co/fJnRoQicWp https://t.co/StAF0LHtbr
 https://x.com/SawyerMerritt/status/2133665352370540997
 
@@ -616,56 +596,36 @@ https://x.com/SawyerMerritt/status/2133665352370540997
 Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
 https://x.com/FredLambert/status/2132856857022562531
 
-@SawyerMerritt 2026-12-17 20:31Z views=57210
+@SawyerMerritt 2026-12-17 20:31Z views=57222
 Tesla has just announced that FSD V14 Light is now rolling out for HW3 Model 3/Y Tesla owners in Australia and New Zealand. https://t.co/O3vV7m4TSz
 https://x.com/SawyerMerritt/status/2133661331056107562
 
-@SawyerMerritt 2026-12-18 02:00Z views=56153
+@SawyerMerritt 2026-12-18 02:00Z views=56181
 Grok 4.8 is coming out next week. Other roadmap updates:
 https://x.com/SawyerMerritt/status/2133744224780890496
 
-@TeslaNerdDE 2026-12-17 17:08Z views=48937
-🇩🇪🇪🇺 TAD Basic heute Vormittag in Deutschland Zum ersten Mal habe ich erlebt, dass TAD Basic links an einem rechts geparkten Auto vorbeifährt, obwohl vorher die Mittellinie aufhört. Da ich dem Basic Autopiloten an dieser Stelle allerdings nicht vertraue, habe ich https://t.co/3ON2dMLfw6
-https://x.com/TeslaNerdDE/status/2133610208714739996
-
-@SawyerMerritt 2026-12-17 16:30Z views=41825
+@SawyerMerritt 2026-12-17 16:30Z views=41833
 SpaceX’s 50% off @Starlink Residential plans for 6 months in select areas ends in 10 days. You can also still get a Starlink Mini kit for $0 with the newly increased $150 referral reward. Below is my referral link. You'll get $150 directly in your bank account or you can apply
 https://x.com/SawyerMerritt/status/2133600736478974055
 
-@SawyerMerritt 2026-12-18 01:22Z views=37054
+@SawyerMerritt 2026-12-18 01:22Z views=37064
 What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
 https://x.com/SawyerMerritt/status/2133734566644850842
 
-@SawyerMerritt 2026-12-18 05:45Z views=24973
+@SawyerMerritt 2026-12-18 05:45Z views=25092
 Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
 https://x.com/SawyerMerritt/status/2133800842365206560
 
-@Teslarati 2026-12-17 15:11Z views=23482
-🚨 Joe Rogan defended Elon Musk’s purchase of Twitter because it saved free speech Here Joe is defending the purchase against William Shatner, who claims Elon bought it “so he could get publicity out there for himself.” https://t.co/FdpnLsyEP8
-https://x.com/Teslarati/status/2133580865066123269
-
-@Teslarati 2026-12-17 13:52Z views=17993
-Finally got a nag on FSD v15.1.2 this morning because I was adjusting my GoPro for about 25 seconds as FSD was leaving my neighborhood Nag has been terrific, very occasional and only if absolutely needed it seems
-https://x.com/Teslarati/status/2133561093536596387
-
-@FredLambert 2026-12-17 19:14Z views=12331
+@FredLambert 2026-12-17 19:14Z views=12333
 Oh lord!
 https://x.com/FredLambert/status/2133642047403815119
-
-@Teslarati 2026-12-17 17:01Z views=10390
-Officers and City Council Members test-drove UP. FIT-outfitted Model Ys last week, as the Hutto, Texas, Police Department plans to add 12 vehicles to its fleet A report is due in 4-6 weeks on what vehicle the Department will choose. Model Ys run about $125k apiece when fully https://t.co/s4E7BLEwWG
-https://x.com/Teslarati/status/2133608411044721134
-
-@Teslarati 2026-12-17 14:26Z views=8251
-Joe Rogan pushed back on William Shatner's claim that Elon bought Twitter for publicity: "He said that he felt like we were going to lose freedom of speech if there was not a single social media platform that was run by someone who was truly free… And he believed that you https://t.co/h77plPpYFm
-https://x.com/Teslarati/status/2133569439295516764
 
 ## month
 
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about.
-Updated: 2026-12-18T07:15:14.447Z
+Horizon: Long term. What this month is about. Ignore one-day noise.
+Updated: 2026-12-18T07:20:08.616Z
 
 Analysis
 Topic: Quantum fear versus reported work to harden Bitcoin.
@@ -1158,95 +1118,5 @@ JUST IN: 🇺🇸 Public company Superplanet secures a $210 million committed eq
 https://x.com/BitcoinMagazine/status/2132924227322044606
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-09 23:44Z views=899301
-🧘‍♀️
-https://x.com/Tesla/status/2130810759110369508
-
-@Tesla 2026-12-10 22:11Z views=862070
-FSD v15 preventing T-bone accident
-https://x.com/Tesla/status/2131149852444954871
-
-@Tesla 2026-12-14 22:06Z views=817846
-Running errands with Cybercab
-https://x.com/Tesla/status/2132598218299236812
-
-@Tesla 2026-12-10 23:24Z views=761205
-See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
-https://x.com/Tesla/status/2131168125748216296
-
-@Tesla 2026-12-17 08:00Z views=754449
-FSD Supervised looks out for you from every angle
-https://x.com/Tesla/status/2133472396749513157
-
-@FredLambert 2026-12-07 19:30Z views=672356
-I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
-https://x.com/FredLambert/status/2130022081802752472
-
-@SawyerMerritt 2026-12-18 05:21Z views=171554
-Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
-https://x.com/SawyerMerritt/status/2133794716106002525
-
-@SawyerMerritt 2026-12-18 01:04Z views=82000
-Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
-https://x.com/SawyerMerritt/status/2133730153268461937
-
-@SawyerMerritt 2026-12-17 20:47Z views=64503
-Tesla has released a Roadster Launch Hoodie for $95. Features a Roadster wordmark on the front and a graphic of Roadster launching upward along the sleeve. Shop: https://t.co/fJnRoQicWp https://t.co/StAF0LHtbr
-https://x.com/SawyerMerritt/status/2133665352370540997
-
-@FredLambert 2026-12-15 15:14Z views=57707
-Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
-https://x.com/FredLambert/status/2132856857022562531
-
-@SawyerMerritt 2026-12-17 20:31Z views=57210
-Tesla has just announced that FSD V14 Light is now rolling out for HW3 Model 3/Y Tesla owners in Australia and New Zealand. https://t.co/O3vV7m4TSz
-https://x.com/SawyerMerritt/status/2133661331056107562
-
-@SawyerMerritt 2026-12-18 02:00Z views=56153
-Grok 4.8 is coming out next week. Other roadmap updates:
-https://x.com/SawyerMerritt/status/2133744224780890496
-
-@TeslaNerdDE 2026-12-17 17:08Z views=48937
-🇩🇪🇪🇺 TAD Basic heute Vormittag in Deutschland Zum ersten Mal habe ich erlebt, dass TAD Basic links an einem rechts geparkten Auto vorbeifährt, obwohl vorher die Mittellinie aufhört. Da ich dem Basic Autopiloten an dieser Stelle allerdings nicht vertraue, habe ich https://t.co/3ON2dMLfw6
-https://x.com/TeslaNerdDE/status/2133610208714739996
-
-@SawyerMerritt 2026-12-17 16:30Z views=41825
-SpaceX’s 50% off @Starlink Residential plans for 6 months in select areas ends in 10 days. You can also still get a Starlink Mini kit for $0 with the newly increased $150 referral reward. Below is my referral link. You'll get $150 directly in your bank account or you can apply
-https://x.com/SawyerMerritt/status/2133600736478974055
-
-@FredLambert 2026-12-08 16:10Z views=39061
-Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
-https://x.com/FredLambert/status/2130334146006315019
-
-@SawyerMerritt 2026-12-18 01:22Z views=37054
-What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
-https://x.com/SawyerMerritt/status/2133734566644850842
-
-@SawyerMerritt 2026-12-18 05:45Z views=24973
-Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
-https://x.com/SawyerMerritt/status/2133800842365206560
-
-@Teslarati 2026-12-17 15:11Z views=23482
-🚨 Joe Rogan defended Elon Musk’s purchase of Twitter because it saved free speech Here Joe is defending the purchase against William Shatner, who claims Elon bought it “so he could get publicity out there for himself.” https://t.co/FdpnLsyEP8
-https://x.com/Teslarati/status/2133580865066123269
-
-@FredLambert 2026-12-10 15:14Z views=18627
-Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
-https://x.com/FredLambert/status/2131045007209455919
-
-@Teslarati 2026-12-17 13:52Z views=17993
-Finally got a nag on FSD v15.1.2 this morning because I was adjusting my GoPro for about 25 seconds as FSD was leaving my neighborhood Nag has been terrific, very occasional and only if absolutely needed it seems
-https://x.com/Teslarati/status/2133561093536596387
-
-@FredLambert 2026-12-17 19:14Z views=12331
-Oh lord!
-https://x.com/FredLambert/status/2133642047403815119
-
-@Teslarati 2026-12-17 17:01Z views=10391
-Officers and City Council Members test-drove UP. FIT-outfitted Model Ys last week, as the Hutto, Texas, Police Department plans to add 12 vehicles to its fleet A report is due in 4-6 weeks on what vehicle the Department will choose. Model Ys run about $125k apiece when fully https://t.co/s4E7BLEwWG
-https://x.com/Teslarati/status/2133608411044721134
-
-@Teslarati 2026-12-17 14:26Z views=8251
-Joe Rogan pushed back on William Shatner's claim that Elon bought Twitter for publicity: "He said that he felt like we were going to lose freedom of speech if there was not a single social media platform that was run by someone who was truly free… And he believed that you https://t.co/h77plPpYFm
-https://x.com/Teslarati/status/2133569439295516764
+None.
 

@@ -1,7 +1,7 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about.
-Updated: 2026-12-18T07:15:14.447Z
+Horizon: Long term. What this month is about. Ignore one-day noise.
+Updated: 2026-12-18T07:20:08.616Z
 
 Analysis
 Topic: Quantum fear versus reported work to harden Bitcoin.
@@ -494,94 +494,4 @@ JUST IN: 🇺🇸 Public company Superplanet secures a $210 million committed eq
 https://x.com/BitcoinMagazine/status/2132924227322044606
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-09 23:44Z views=899301
-🧘‍♀️
-https://x.com/Tesla/status/2130810759110369508
-
-@Tesla 2026-12-10 22:11Z views=862070
-FSD v15 preventing T-bone accident
-https://x.com/Tesla/status/2131149852444954871
-
-@Tesla 2026-12-14 22:06Z views=817846
-Running errands with Cybercab
-https://x.com/Tesla/status/2132598218299236812
-
-@Tesla 2026-12-10 23:24Z views=761205
-See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
-https://x.com/Tesla/status/2131168125748216296
-
-@Tesla 2026-12-17 08:00Z views=754449
-FSD Supervised looks out for you from every angle
-https://x.com/Tesla/status/2133472396749513157
-
-@FredLambert 2026-12-07 19:30Z views=672356
-I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
-https://x.com/FredLambert/status/2130022081802752472
-
-@SawyerMerritt 2026-12-18 05:21Z views=171554
-Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
-https://x.com/SawyerMerritt/status/2133794716106002525
-
-@SawyerMerritt 2026-12-18 01:04Z views=82000
-Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
-https://x.com/SawyerMerritt/status/2133730153268461937
-
-@SawyerMerritt 2026-12-17 20:47Z views=64503
-Tesla has released a Roadster Launch Hoodie for $95. Features a Roadster wordmark on the front and a graphic of Roadster launching upward along the sleeve. Shop: https://t.co/fJnRoQicWp https://t.co/StAF0LHtbr
-https://x.com/SawyerMerritt/status/2133665352370540997
-
-@FredLambert 2026-12-15 15:14Z views=57707
-Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
-https://x.com/FredLambert/status/2132856857022562531
-
-@SawyerMerritt 2026-12-17 20:31Z views=57210
-Tesla has just announced that FSD V14 Light is now rolling out for HW3 Model 3/Y Tesla owners in Australia and New Zealand. https://t.co/O3vV7m4TSz
-https://x.com/SawyerMerritt/status/2133661331056107562
-
-@SawyerMerritt 2026-12-18 02:00Z views=56153
-Grok 4.8 is coming out next week. Other roadmap updates:
-https://x.com/SawyerMerritt/status/2133744224780890496
-
-@TeslaNerdDE 2026-12-17 17:08Z views=48937
-🇩🇪🇪🇺 TAD Basic heute Vormittag in Deutschland Zum ersten Mal habe ich erlebt, dass TAD Basic links an einem rechts geparkten Auto vorbeifährt, obwohl vorher die Mittellinie aufhört. Da ich dem Basic Autopiloten an dieser Stelle allerdings nicht vertraue, habe ich https://t.co/3ON2dMLfw6
-https://x.com/TeslaNerdDE/status/2133610208714739996
-
-@SawyerMerritt 2026-12-17 16:30Z views=41825
-SpaceX’s 50% off @Starlink Residential plans for 6 months in select areas ends in 10 days. You can also still get a Starlink Mini kit for $0 with the newly increased $150 referral reward. Below is my referral link. You'll get $150 directly in your bank account or you can apply
-https://x.com/SawyerMerritt/status/2133600736478974055
-
-@FredLambert 2026-12-08 16:10Z views=39061
-Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
-https://x.com/FredLambert/status/2130334146006315019
-
-@SawyerMerritt 2026-12-18 01:22Z views=37054
-What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
-https://x.com/SawyerMerritt/status/2133734566644850842
-
-@SawyerMerritt 2026-12-18 05:45Z views=24973
-Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
-https://x.com/SawyerMerritt/status/2133800842365206560
-
-@Teslarati 2026-12-17 15:11Z views=23482
-🚨 Joe Rogan defended Elon Musk’s purchase of Twitter because it saved free speech Here Joe is defending the purchase against William Shatner, who claims Elon bought it “so he could get publicity out there for himself.” https://t.co/FdpnLsyEP8
-https://x.com/Teslarati/status/2133580865066123269
-
-@FredLambert 2026-12-10 15:14Z views=18627
-Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
-https://x.com/FredLambert/status/2131045007209455919
-
-@Teslarati 2026-12-17 13:52Z views=17993
-Finally got a nag on FSD v15.1.2 this morning because I was adjusting my GoPro for about 25 seconds as FSD was leaving my neighborhood Nag has been terrific, very occasional and only if absolutely needed it seems
-https://x.com/Teslarati/status/2133561093536596387
-
-@FredLambert 2026-12-17 19:14Z views=12331
-Oh lord!
-https://x.com/FredLambert/status/2133642047403815119
-
-@Teslarati 2026-12-17 17:01Z views=10391
-Officers and City Council Members test-drove UP. FIT-outfitted Model Ys last week, as the Hutto, Texas, Police Department plans to add 12 vehicles to its fleet A report is due in 4-6 weeks on what vehicle the Department will choose. Model Ys run about $125k apiece when fully https://t.co/s4E7BLEwWG
-https://x.com/Teslarati/status/2133608411044721134
-
-@Teslarati 2026-12-17 14:26Z views=8251
-Joe Rogan pushed back on William Shatner's claim that Elon bought Twitter for publicity: "He said that he felt like we were going to lose freedom of speech if there was not a single social media platform that was run by someone who was truly free… And he believed that you https://t.co/h77plPpYFm
-https://x.com/Teslarati/status/2133569439295516764
+None.
