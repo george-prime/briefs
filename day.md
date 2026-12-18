@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T07:30:04.661Z
+Updated: 2026-12-18T07:45:05.782Z
 
 Analysis
 Topic: Next hours. Unverified posts only. Bitcoin and Tesla stay separate.
@@ -26,4 +26,22 @@ BREAKING: 🚨 JACK DORSEY'S BLOCK HIT WITH CHARGES OVER BANK SECRECY ACT VIOLAT
 https://x.com/SimplyBitcoin/status/2133730644761170221
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-18 05:21Z views=189242
+Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
+https://x.com/SawyerMerritt/status/2133794716106002525
+
+@SawyerMerritt 2026-12-18 01:04Z views=83307
+Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
+https://x.com/SawyerMerritt/status/2133730153268461937
+
+@SawyerMerritt 2026-12-18 02:00Z views=57477
+Grok 4.8 is coming out next week. Other roadmap updates:
+https://x.com/SawyerMerritt/status/2133744224780890496
+
+@SawyerMerritt 2026-12-18 01:22Z views=37611
+What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
+https://x.com/SawyerMerritt/status/2133734566644850842
+
+@SawyerMerritt 2026-12-18 05:45Z views=28250
+Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
+https://x.com/SawyerMerritt/status/2133800842365206560
