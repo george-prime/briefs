@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T13:00:06.257Z
+Updated: 2026-12-18T13:15:05.473Z
 
 Analysis
 Topic: Next hours. Unverified posts only. Bitcoin and Tesla stay separate.
@@ -25,7 +25,7 @@ https://x.com/DocumentingBTC/status/2133757027545473076
 BREAKING: 🇺🇸 THE GENIUS ACT IS OFFICIALLY LAW IN AMERICA IN JUST 1 MONTH  THE 1st CRYPTO LAW IN AMERICA  TRILLIONS IN NEW LIQUIDITY FOR #BITCOIN INCOMING  MAJOR BANKS ARE ALREADY PREPARING  WE’RE WATCHING HISTORY UNFOLD 
 https://x.com/pete_rizzo_/status/2133796905352053048
 
-@DocumentingBTC 2026-12-18 11:28 views=9160
+@DocumentingBTC 2026-12-18 11:28 views=9861
 On this day in history, 13 years ago, the ‘HODLING’ meme was born. An internet forum user posted during a Bitcoin crash and misspelled the word.
 https://x.com/DocumentingBTC/status/2133887115742327120
 
