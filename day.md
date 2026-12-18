@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T04:45:05.528Z
+Updated: 2026-12-18T05:00:05.990Z
 
 Analysis
 Topic
@@ -36,14 +36,14 @@ Bitcoin viral originals since 2026-12-18, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-18 01:04Z views=69623
+@SawyerMerritt 2026-12-18 01:04Z views=71640
 Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
 https://x.com/SawyerMerritt/status/2133730153268461937
 
-@SawyerMerritt 2026-12-18 02:00Z views=45009
+@SawyerMerritt 2026-12-18 02:00Z views=46443
 Grok 4.8 is coming out next week. Other roadmap updates:
 https://x.com/SawyerMerritt/status/2133744224780890496
 
-@SawyerMerritt 2026-12-18 01:22Z views=32210
+@SawyerMerritt 2026-12-18 01:22Z views=32846
 What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
 https://x.com/SawyerMerritt/status/2133734566644850842
