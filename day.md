@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T06:15:05.425Z
+Updated: 2026-12-18T06:30:05.248Z
 
 Analysis
 Topic
@@ -33,25 +33,31 @@ What did Berlin say after installed capacity?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-18, views at least 8000:
-None.
+@Excellion 2026-12-18 01:46 views=8764
+I still see people complaining about Waystone and how you can’t do standalone 256k1, but why would you want to?   As @CobraBitcoin said, “any wallet doing standalone secp256k1 inside P2MR would be irresponsible and negli
+https://x.com/Excellion/status/2133740629913932181
+
+@SimplyBitcoin 2026-12-18 01:06 views=8295
+BREAKING: 🚨 JACK DORSEY'S BLOCK HIT WITH CHARGES OVER BANK SECRECY ACT VIOLATIONS 👀
+https://x.com/SimplyBitcoin/status/2133730644761170221
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-18 05:21Z views=118005
+@SawyerMerritt 2026-12-18 05:21Z views=134611
 Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
 https://x.com/SawyerMerritt/status/2133794716106002525
 
-@SawyerMerritt 2026-12-18 01:04Z views=78612
+@SawyerMerritt 2026-12-18 01:04Z views=79651
 Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
 https://x.com/SawyerMerritt/status/2133730153268461937
 
-@SawyerMerritt 2026-12-18 02:00Z views=52553
+@SawyerMerritt 2026-12-18 02:00Z views=53654
 Grok 4.8 is coming out next week. Other roadmap updates:
 https://x.com/SawyerMerritt/status/2133744224780890496
 
-@SawyerMerritt 2026-12-18 01:22Z views=35503
+@SawyerMerritt 2026-12-18 01:22Z views=35940
 What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
 https://x.com/SawyerMerritt/status/2133734566644850842
 
-@SawyerMerritt 2026-12-18 05:45Z views=13900
+@SawyerMerritt 2026-12-18 05:45Z views=17997
 Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
 https://x.com/SawyerMerritt/status/2133800842365206560
