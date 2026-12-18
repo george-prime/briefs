@@ -1,15 +1,27 @@
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T15:15:04.563Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-18T15:16:54.384Z
 
 Analysis
-Topic: Next hours. Unverified posts only. Bitcoin and Tesla stay separate.
-Bitcoin: Bitcoin Magazine posted that U.S. banks protecting trillions of dollars are facing waves of AI-fueled cyberattacks, per WSJ, and that several megabanks assess China and other state actors are likely behind a significant share. The Bitcoin sentence is cut off. Do not complete it. SimplyBitcoin posted that Jack Dorsey's Block was hit with charges over Bank Secrecy Act violations. No filer, count, or outcome is given. Excellion cited CobraBitcoin that a wallet doing standalone secp256k1 inside P2MR would be irresponsible. Claims only, not checked.
-Tesla: Sawyer Merritt posted that FSD V15.1.3 is starting to roll out, that Reality View has snow and Santa Mode, and that Mad Max speed looks raised to 90 mph from 85 mph, still Supervised. He also posted Grok 4.8 next week and a Starship Super Heavy booster photo in Florida. Not Bitcoin.
-What lasts: No supplied post reports a Bitcoin network failure. The bank claim and the Block charges claim matter in hours only if a primary source appears. The P2MR warning is a design argument, slower than this window.
-What is noise: Sleigh, Optimus, rocket thrusters, arrow colors, the Florida photo, and a Grok date past this horizon. Alert words add no facts.
-Open questions: Who charged Block, and on what Bank Secrecy Act claims? Which WSJ piece, and what did the cut Bitcoin line say? Did Tesla confirm 90 mph? What Waystone limit is Excellion defending?
+
+Topic
+Next hours. Bitcoin: Waystone fight. Tesla: FSD roll out. Separate. Claims reported, not verified.
+
+Bitcoin
+jamesob says proposed Waystone blocks a dual P2MR use he wants if ECC breaks, and that moving off secp256k1 lacks concrete evidence. Excellion says standalone secp256k1 in P2MR would be irresponsible, citing CobraBitcoin. BitcoinMagazine reports Dimon: JPMorgan targets July 1, 2027 for post-quantum encryption, and Bitcoin drafts by end of January. pete_rizzo_ reports Wood: Bitcoin "even stronger" after a quantum upgrade, 5-year horizon, and claims JPMorgan sees a "good chance" after January. Side claims, unchecked: WSJ on AI-fueled bank cyberattacks and state actors; 0.00000138 bitcoin per donated SpaceX share for children's Trump Accounts; CryptoCon_ buy at $43,751 on Dec 16 as a cycle bottom; GENIUS Act law in one month, banks preparing.
+
+Tesla
+SawyerMerritt: FSD V15.1.3 rolling out now. Santa Mode snow in Reality View. Optimus on the sleigh points with the turn signal. Mad Max supervised top speed 90 mph, from 85. Also reported: new Model 3 and Model Y pages. Grok 4.8 next week.
+
+What lasts
+Waystone, secp256k1, and P2MR. Nearest cited date is Bitcoin drafts by end of January. Other cited timelines are July 1, 2027 and a 5-year horizon. No protocol change in the next hours is in these posts.
+
+What is noise
+HODLING anniversary, 4 digits vs 256 bits, one bottom call, statute slogans, unsourced bitcoin-per-share line. Tesla snow, sleigh, and page redesign. Grok 4.8 is next week.
+
+Open questions
+Full Waystone rules for secp256k1 and two P2MR leaves are not in these posts. What JPMorgan line is "good chance," versus the Dimon 2027 date? Is the GENIUS Act one-month claim true? Is 0.00000138 bitcoin per share sourced beyond the post?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-18, views at least 8000:

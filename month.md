@@ -1,15 +1,15 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about.
-Updated: 2026-12-18T15:15:13.009Z
+Horizon: Long term. What this month is about. Ignore one-day noise.
+Updated: 2026-12-18T15:19:37.994Z
 
 Analysis
-Topic: Quantum fear versus reported work to harden Bitcoin.
-Bitcoin: The month's viral posts are about quantum risk. Pompliano called quantum computing the new FUD and said the fear is overblown. DocumentingBTC reported Bill Gates saying AI has made it possible to break Bitcoin's cryptographic algorithms. Pete Rizzo reported that Yale and NYU cryptographers sent a quantum-safe mainnet transaction with hash-based signatures, no soft fork, signing in under 20 seconds on a laptop, and that Olaoluwa Osuntokun published quantum-safe code. DocumentingBTC also reported the first quantum-proof Bitcoin transactions. Adam Back said Bitcoin is working on an AI/PQ upgrade, with proposals targeted for end of January, and that a 10-person Blockstream team has worked on PQ for 18 months. TheBlueMatt addressed demands for proof of a 256k1 break before protective action and noted that proving such an algorithm exists can mean revealing it. Saylor posted that Bitcoin is secure. Strategy reported acquiring 500 BTC and holding 853,000 BTC and $4.5B of USD assets as of 12/6/26. 100trillionUSD still cited the 4-year cycle and compared 2026 AI/QC fear with earlier cycle scares.
-Tesla: No posts supplied.
-What lasts: Reported post-quantum code, a reported mainnet transaction, an end of January proposal target, and Strategy adding BTC. Not verified here.
-What is noise: Breaking headlines, the Gates line treated as fact, a Microsoft attack comparison, an AI language model inscribed on Bitcoin, and cycle price levels.
-Open questions: Was the reported mainnet transaction a demo or a path others can use? Is a soft fork required? Posts disagree. What is in the January proposal set? What proof of a break would justify action without revealing an attack?
+Topic: Post-quantum risk, and whether Bitcoin changes its cryptography. Not a price week.
+Bitcoin: The viral posts are quantum fear or a reply to it. Pompliano calls quantum computing the new FUD and says the fear is overblown. DocumentingBTC reports Bill Gates saying AI has made it possible to break into Bitcoin's cryptographic algorithms. Bitcoin Magazine sets that claim next to a report of AI-assisted attacks on Microsoft server software hitting about 80 US agencies. Pete Rizzo reports Yale and NYU cryptographers sent a quantum-safe mainnet transaction, no soft fork, signing in under 20 seconds on a laptop, with real BTC locked by hash-based signatures. He also reports Olaoluwa Osuntokun published quantum-safe code. DocumentingBTC reports the first quantum-proof Bitcoin transactions on chain. Adam Back says Bitcoin is working on an AI/PQ upgrade, with proposals targeted for end of January, and that a 10-person Blockstream research team has worked on PQ for 18 months. TheBlueMatt questions demands for proof of a 256k1 break before any protective action, noting that proving such an algorithm exists means revealing it. Saylor says Bitcoin is secure and to worry about everything else. 100trillionUSD still cites the 4-year cycle and says Bitcoin is $44k below the 200w MA and Realized Price, grouping 2026 AI/QC fear with earlier cycle scares. Strategy reports buying 500 BTC, holding 853,000 BTC and $4.5B of USD assets as of 12/6/26, and repurchasing $293M of STRC. Bitcoin Magazine reports a developer inscribed an open-source AI language model on Bitcoin so it cannot be banned. All of this is reported, not verified.
+Tesla: No qualifying Tesla posts.
+What lasts: The upgrade question. Claimed hash-based signatures on mainnet, published quantum-safe code, a stated proposal target, and whether Bitcoin should act before a break is shown in public.
+What is noise: Breaking headlines, a Gates quote cycle, a Microsoft jab, an on-chain language-model inscription, and one cycle price line.
+Open questions: Did the claimed quantum-safe spend confirm, and under what scheme? What is in the Osuntokun code and the end-of-January proposal set? What evidence would justify a consensus change?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-01, views at least 8000:
@@ -494,102 +494,4 @@ https://x.com/APompliano/status/2131782278023917857
 https://x.com/DocumentingBTC/status/2131032284023152870
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-09 23:44Z views=899818
-🧘‍♀️
-https://x.com/Tesla/status/2130810759110369508
-
-@Tesla 2026-12-10 22:11Z views=862769
-FSD v15 preventing T-bone accident
-https://x.com/Tesla/status/2131149852444954871
-
-@Tesla 2026-12-14 22:06Z views=819285
-Running errands with Cybercab
-https://x.com/Tesla/status/2132598218299236812
-
-@Tesla 2026-12-17 08:00Z views=776666
-FSD Supervised looks out for you from every angle
-https://x.com/Tesla/status/2133472396749513157
-
-@Tesla 2026-12-10 23:24Z views=762538
-See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
-https://x.com/Tesla/status/2131168125748216296
-
-@FredLambert 2026-12-07 19:30Z views=672391
-I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
-https://x.com/FredLambert/status/2130022081802752472
-
-@SawyerMerritt 2026-12-18 05:21Z views=348966
-Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
-https://x.com/SawyerMerritt/status/2133794716106002525
-
-@SawyerMerritt 2026-12-18 01:04Z views=104296
-Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
-https://x.com/SawyerMerritt/status/2133730153268461937
-
-@TeslaNerdDE 2026-12-17 17:08Z views=80496
-🇩🇪🇪🇺 TAD Basic heute Vormittag in Deutschland Zum ersten Mal habe ich erlebt, dass TAD Basic links an einem rechts geparkten Auto vorbeifährt, obwohl vorher die Mittellinie aufhört. Da ich dem Basic Autopiloten an dieser Stelle allerdings nicht vertraue, habe ich https://t.co/3ON2dMLfw6
-https://x.com/TeslaNerdDE/status/2133610208714739996
-
-@SawyerMerritt 2026-12-18 07:33Z views=78010
-Tesla has just launched new product page designs for the Model 3 and Model Y. There is now a single main landing page that tells you what each Model 3 or Model Y comes with, and then each trim gets its own page with a deeper dive. https://t.co/92gF7kcgPz
-https://x.com/SawyerMerritt/status/2133828089914257702
-
-@SawyerMerritt 2026-12-18 02:00Z views=69376
-Grok 4.8 is coming out next week. Other roadmap updates:
-https://x.com/SawyerMerritt/status/2133744224780890496
-
-@SawyerMerritt 2026-12-18 05:45Z views=59030
-Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
-https://x.com/SawyerMerritt/status/2133800842365206560
-
-@SawyerMerritt 2026-12-18 07:53Z views=58812
-Here’s what the new snow effects look like in @Tesla’s updated Santa Mode in FSD V15.1.3 It's awesome ❄️ https://t.co/xLWAoJq02B
-https://x.com/SawyerMerritt/status/2133833086345359448
-
-@FredLambert 2026-12-15 15:14Z views=57761
-Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
-https://x.com/FredLambert/status/2132856857022562531
-
-@SawyerMerritt 2026-12-18 01:22Z views=45591
-What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
-https://x.com/SawyerMerritt/status/2133734566644850842
-
-@SawyerMerritt 2026-12-18 07:36Z views=45512
-Here's what the side airbags look like for the third-row seats in the Tesla Model Y L: https://t.co/6bnxRTJmcq
-https://x.com/SawyerMerritt/status/2133828814086017129
-
-@FredLambert 2026-12-08 16:10Z views=39063
-Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
-https://x.com/FredLambert/status/2130334146006315019
-
-@FredLambert 2026-12-10 15:14Z views=18636
-Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
-https://x.com/FredLambert/status/2131045007209455919
-
-@FredLambert 2026-12-17 19:14Z views=13670
-Oh lord!
-https://x.com/FredLambert/status/2133642047403815119
-
-@TeslaNerdDE 2026-12-18 11:57Z views=11978
-🚨🔥 Wahnsinn, wie groß die Nachfrage beim Model Y gerade ist Wer heute in Deutschland das Model Y Premium mit Maximaler Reichweite und Allradantrieb konfiguriert, bekommt auf der Tesla Website eine voraussichtliche Auslieferung erst im Juni bis Juli 2027 angezeigt. Alle https://t.co/aD5A4dDw2X
-https://x.com/TeslaNerdDE/status/2133894318997799024
-
-@Teslarati 2026-12-17 17:01Z views=11062
-Officers and City Council Members test-drove UP. FIT-outfitted Model Ys last week, as the Hutto, Texas, Police Department plans to add 12 vehicles to its fleet A report is due in 4-6 weeks on what vehicle the Department will choose. Model Ys run about $125k apiece when fully https://t.co/s4E7BLEwWG
-https://x.com/Teslarati/status/2133608411044721134
-
-@alex_avoigt 2026-12-17 11:55Z views=8616
-André Thierig, Head of 🇩🇪 Giga Berlin “We have reached the maximum capacity of the factory in its current stage of expansion” Tesla‘s factory near Berlin is now building Model Y vehicles at the full capacity of its current setup, about 7,500 a week, Plant Manager André Thierig
-https://x.com/alex_avoigt/status/2133531597894750613
-
-@Teslarati 2026-12-18 04:40Z views=8554
-Full screen maps are getting some upgrades so we can see charging and radar on the whole screen Right now it always splitscreens with Reality View
-https://x.com/Teslarati/status/2133784334888841260
-
-@Teslarati 2026-12-18 11:57Z views=8549
-Tesla FSD v15.1.3 incoming! https://t.co/YJa7bsIw79
-https://x.com/Teslarati/status/2133894538574074027
-
-@Teslarati 2026-12-17 20:32Z views=8026
-UPDATE: The FCC adopted its "light licensing" framework today, letting Starlink and other satellite operators get one nationwide license and register new ground sites through third-party coordinators instead of site by site. https://t.co/9EYlMh4ZhR
-https://x.com/Teslarati/status/2133661641124225131
+None.
