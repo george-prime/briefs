@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T12:45:06.264Z
+Updated: 2026-12-18T13:00:06.257Z
 
 Analysis
 Topic: Next hours. Unverified posts only. Bitcoin and Tesla stay separate.
@@ -25,47 +25,17 @@ https://x.com/DocumentingBTC/status/2133757027545473076
 BREAKING: 🇺🇸 THE GENIUS ACT IS OFFICIALLY LAW IN AMERICA IN JUST 1 MONTH  THE 1st CRYPTO LAW IN AMERICA  TRILLIONS IN NEW LIQUIDITY FOR #BITCOIN INCOMING  MAJOR BANKS ARE ALREADY PREPARING  WE’RE WATCHING HISTORY UNFOLD 
 https://x.com/pete_rizzo_/status/2133796905352053048
 
+@DocumentingBTC 2026-12-18 11:28 views=9160
+On this day in history, 13 years ago, the ‘HODLING’ meme was born. An internet forum user posted during a Bitcoin crash and misspelled the word.
+https://x.com/DocumentingBTC/status/2133887115742327120
+
 @Excellion 2026-12-18 01:46 views=8764
 I still see people complaining about Waystone and how you can’t do standalone 256k1, but why would you want to?   As @CobraBitcoin said, “any wallet doing standalone secp256k1 inside P2MR would be irresponsible and negli
 https://x.com/Excellion/status/2133740629913932181
-
-@DocumentingBTC 2026-12-18 11:28 views=8537
-On this day in history, 13 years ago, the ‘HODLING’ meme was born. An internet forum user posted during a Bitcoin crash and misspelled the word.
-https://x.com/DocumentingBTC/status/2133887115742327120
 
 @SimplyBitcoin 2026-12-18 01:06 views=8295
 BREAKING: 🚨 JACK DORSEY'S BLOCK HIT WITH CHARGES OVER BANK SECRECY ACT VIOLATIONS 👀
 https://x.com/SimplyBitcoin/status/2133730644761170221
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-18 05:21Z views=299147
-Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
-https://x.com/SawyerMerritt/status/2133794716106002525
-
-@SawyerMerritt 2026-12-18 01:04Z views=95593
-Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
-https://x.com/SawyerMerritt/status/2133730153268461937
-
-@SawyerMerritt 2026-12-18 02:00Z views=65826
-Grok 4.8 is coming out next week. Other roadmap updates:
-https://x.com/SawyerMerritt/status/2133744224780890496
-
-@SawyerMerritt 2026-12-18 07:33Z views=53208
-Tesla has just launched new product page designs for the Model 3 and Model Y. There is now a single main landing page that tells you what each Model 3 or Model Y comes with, and then each trim gets its own page with a deeper dive. https://t.co/92gF7kcgPz
-https://x.com/SawyerMerritt/status/2133828089914257702
-
-@SawyerMerritt 2026-12-18 05:45Z views=48177
-Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
-https://x.com/SawyerMerritt/status/2133800842365206560
-
-@SawyerMerritt 2026-12-18 07:53Z views=42400
-Here’s what the new snow effects look like in @Tesla’s updated Santa Mode in FSD V15.1.3 It's awesome ❄️ https://t.co/xLWAoJq02B
-https://x.com/SawyerMerritt/status/2133833086345359448
-
-@SawyerMerritt 2026-12-18 01:22Z views=41938
-What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
-https://x.com/SawyerMerritt/status/2133734566644850842
-
-@SawyerMerritt 2026-12-18 07:36Z views=31977
-Here's what the side airbags look like for the third-row seats in the Tesla Model Y L: https://t.co/6bnxRTJmcq
-https://x.com/SawyerMerritt/status/2133828814086017129
+None.
