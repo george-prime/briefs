@@ -1,7 +1,7 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
 Horizon: Long term. What this month is about.
-Updated: 2026-12-18T16:45:13.619Z
+Updated: 2026-12-18T17:00:15.002Z
 
 Analysis
 Topic: Post-quantum risk, and whether Bitcoin changes its cryptography. Not a price week.
@@ -129,7 +129,7 @@ https://x.com/BitcoinMagazine/status/2132471276459417695
 4 DAYS AGO, BILL GATES SAID AI HAS MADE IT POSSIBLE TO “BREAK #BITCOIN’S CRYPTOGRAPHY”  TODAY FRANCE’S MINISTRY OF FINANCE JUST ANNOUNCED THEY GOT HACKED VIA A MICROSOFT SOFTWARE BUG  ZERO BTC HACKED. MEANWHILE MICROSOFT
 https://x.com/pete_rizzo_/status/2132801077997101463
 
-@BitcoinMagazine 2026-12-15 16:17 views=133653
+@BitcoinMagazine 2026-12-15 16:17 views=133660
 JUST IN: Developer Peter Rizun demos a post-quantum Bitcoin wallet that runs on a $5 chip 👀  It signs in a fraction of a second and recovers from a 12-word seed.
 https://x.com/BitcoinMagazine/status/2132872669242831047
 
@@ -189,7 +189,7 @@ https://x.com/saylor/status/2132461467370676389
 Tim Ruffing, who has spent much of the past decade developing and securing Bitcoin's secp256k1-based cryptography and is a maintainer of libsecp256k1, just posted "Why Bitcoin needs to move off secp256k1 quickly".  Cross
 https://x.com/darosior/status/2131796184519917977
 
-@pete_rizzo_ 2026-12-16 19:57 views=112783
+@pete_rizzo_ 2026-12-16 19:57 views=112816
 BREAKING: 🇺🇸 ANTI-#BITCOIN DEMOCRAT SENATOR SHERROD BROWN WAS JUST NAMED SENATE AGRICULTURE CHAIR  HE WILL NOW OVERSEE THE CFTC AND ANY CRYPTO MARKET STRUCTURE BILL  HE OPENLY REFERS TO BTC AS “SHADY ONLINE MONEY”  HE SA
 https://x.com/pete_rizzo_/status/2133290356120642027
 
@@ -237,11 +237,11 @@ https://x.com/DocumentingBTC/status/2129582781718245693
 NEW: Elon Musk agrees that Bitcoin is "EXTREMELY safe." 👏
 https://x.com/BitcoinMagazine/status/2129589668802916492
 
-@BitcoinMagazine 2026-12-16 16:04 views=99293
+@BitcoinMagazine 2026-12-16 16:04 views=99337
 JUST IN: 🇳🇱 Dutch Senate passes a tax on unrealized gains for Bitcoin held in personal wallets, starting in 2029 👀  Stocks, bonds, and real estate will only be taxed when gains are realized.  Bitcoin is being singled out
 https://x.com/BitcoinMagazine/status/2133231895198765444
 
-@BitcoinMagazine 2026-12-15 18:38 views=97532
+@BitcoinMagazine 2026-12-15 18:38 views=97537
 JUST IN: Yale professor and Espresso Systems CEO Ben Fisch says anyone can add a quantum-safe "second lock" to their Bitcoin today, with no change to Bitcoin's rules 👀  "It can run in a few seconds on a laptop and anyone
 https://x.com/BitcoinMagazine/status/2132908244947312708
 
@@ -273,7 +273,7 @@ https://x.com/APompliano/status/2131453870761017534
 Trump is probably cooking up a bitcoin tweet for the weekend.  I don’t think he can help himself.  Will tell us Satoshi told him to do it.
 https://x.com/APompliano/status/2129037971903148086
 
-@BitcoinMagazine 2026-12-16 11:54 views=93497
+@BitcoinMagazine 2026-12-16 11:54 views=93506
 JUST IN: 🇬🇧 UK Prime Minister Andy Burnham warns AI cyberattacks could leave people unable to withdraw money from their bank accounts 👀  This is why self-custody matters. 🟧
 https://x.com/BitcoinMagazine/status/2133168780142690658
 
@@ -293,7 +293,11 @@ https://x.com/phongle/status/2131465037252379114
 BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK  HERE'S HOW IT WORKS:  ⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY  ⚡ I
 https://x.com/pete_rizzo_/status/2132396465796337974
 
-@BitcoinMagazine 2026-12-16 13:58 views=88583
+@jack 2026-12-18 15:23 views=88803
+Yes
+https://x.com/jack/status/2133946137488892208
+
+@BitcoinMagazine 2026-12-16 13:58 views=88600
 FUN FACT: If you'd put $100 into bitcoin every time the media declared it 'dead', you'd have $36,296,592 today 👀  546 obituaries and counting 🚀
 https://x.com/BitcoinMagazine/status/2133200070216437962
 
@@ -317,21 +321,17 @@ https://x.com/pete_rizzo_/status/2129397413110849666
 If Blue Matt continues to be the main communicator for the Bitcoin quantum workgroup, nothing’s happening in 2027.
 https://x.com/Excellion/status/2131102731771527532
 
-@BitcoinMagazine 2026-12-17 19:10 views=83572
+@BitcoinMagazine 2026-12-17 19:10 views=83907
 JUST IN: Senator Cynthia Lummis says Americans have been sending Bitcoin “directly to everyday Ukrainians” for food and medicine throughout the war 🇺🇦🇺🇸  “Everyday Americans were able to send it directly to an everyday U
 https://x.com/BitcoinMagazine/status/2133640997020049746
 
-@phongle 2026-12-15 19:32 views=82760
+@phongle 2026-12-15 19:32 views=82769
 In the first full week of 23/5 trading, $MSTR ranked #9 in overnight trading volume among US large-cap stocks and #1 relative to market cap.  Among the top 10 relative to size: 6 AI, 3 Digital Assets, 1 Quantum. A good p
 https://x.com/phongle/status/2132921641407557712
 
 @Strategy 2026-12-08 16:58 views=82413
 Bitcoin is global Digital Capital. $BTC
 https://x.com/Strategy/status/2130346170765435180
-
-@jack 2026-12-18 15:23 views=81717
-Yes
-https://x.com/jack/status/2133946137488892208
 
 @phongle 2026-12-07 15:26 views=81140
 $MSTR ranks in the top 5 most traded stocks in the inaugural overnight session.
@@ -373,7 +373,7 @@ https://x.com/BitcoinMagazine/status/2132427881791869377
 JUST IN: 🇯🇵 Japanese public company Remixpoint says they will redirect surplus cash to buy up to ¥500 million of additional Bitcoin  Asia is buying the dip 👏
 https://x.com/BitcoinMagazine/status/2130996984265990217
 
-@pete_rizzo_ 2026-12-17 13:29 views=74628
+@pete_rizzo_ 2026-12-17 13:29 views=75033
 BILLIONAIRE JACK DORSEY’S BLOCK BUILT AN OPEN-SOURCE VERISON OF SLACK THAT LETS AI AGENTS PAY EACH OTHER IN #BITCOIN  AGENTS NEGOTIATE JOBS AND SETTLE USING THE BTC LIGHTNING NETWORK  BTC IS THE MONEY OF THE FUTURE 🚀
 https://x.com/pete_rizzo_/status/2133555203202846771
 
@@ -461,21 +461,21 @@ https://x.com/BitcoinMagazine/status/2130636965905412555
 Our Reserve is nearly 7x our convertible debt. Our nearest put, $1.0B in September 2027, is covered over 40x. $MSTR
 https://x.com/Strategy/status/2130728468769890726
 
-@BitcoinMagazine 2026-12-17 13:20 views=63288
+@BitcoinMagazine 2026-12-17 13:20 views=63316
 JUST IN: 🇺🇸 401(k) giant Principal Financial confirms "a cyberattack" locked 11.3 million workers out of their retirement plans for 12 days  The CEO says "there are signs that AI was involved."  Bitcoin fixes this.
 https://x.com/BitcoinMagazine/status/2133552838395777119
 
-@Strategy 2026-12-17 18:01 views=62996
+@Strategy 2026-12-17 18:01 views=63148
 Deep liquidity, built on Bitcoin. $MSTR $STRC
 https://x.com/Strategy/status/2133623611151794367
+
+@BitcoinMagazine 2026-12-18 12:07 views=62282
+JUST IN: Jamie Dimon says JPMorgan is targeting July 1, 2027 to begin rolling out post-quantum encryption.  Meanwhile, Bitcoin developers are targeting draft proposals by the end of JANUARY.  Bitcoin is leading the quant
+https://x.com/BitcoinMagazine/status/2133896825757483393
 
 @Strategy 2026-12-09 16:12 views=61266
 In an age of abundance, the hardest asset prevails. $BTC
 https://x.com/Strategy/status/2130697039063437705
-
-@BitcoinMagazine 2026-12-18 12:07 views=60949
-JUST IN: Jamie Dimon says JPMorgan is targeting July 1, 2027 to begin rolling out post-quantum encryption.  Meanwhile, Bitcoin developers are targeting draft proposals by the end of JANUARY.  Bitcoin is leading the quant
-https://x.com/BitcoinMagazine/status/2133896825757483393
 
 @BitcoinMagazine 2026-12-14 18:09 views=60644
 NEW: Schnorr signature co-author Tim Ruffing says moving Bitcoin off secp256k1 quickly "has to be Bitcoin's top priority." 👀  "If we wait for a proof, then they decide when Bitcoin migrates, not us."
@@ -494,63 +494,63 @@ JUST IN: 🇺🇸 U.S. Spot Bitcoin ETFs took in $418.2 million in net inflows y
 https://x.com/BitcoinMagazine/status/2130670799656772093
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-09 23:44Z views=899938
+@Tesla 2026-12-09 23:44Z views=899948
 🧘‍♀️
 https://x.com/Tesla/status/2130810759110369508
 
-@Tesla 2026-12-10 22:11Z views=862933
+@Tesla 2026-12-10 22:11Z views=862957
 FSD v15 preventing T-bone accident
 https://x.com/Tesla/status/2131149852444954871
 
-@Tesla 2026-12-14 22:06Z views=819630
+@Tesla 2026-12-14 22:06Z views=819688
 Running errands with Cybercab
 https://x.com/Tesla/status/2132598218299236812
 
-@Tesla 2026-12-17 08:00Z views=779858
+@Tesla 2026-12-17 08:00Z views=780383
 FSD Supervised looks out for you from every angle
 https://x.com/Tesla/status/2133472396749513157
 
-@Tesla 2026-12-10 23:24Z views=762794
+@Tesla 2026-12-10 23:24Z views=762827
 See your contribution to a world of amazing abundance this year Passport for your vehicle & Recharged for your home now rolling out in the Tesla app https://t.co/hjkKP8sEVb
 https://x.com/Tesla/status/2131168125748216296
 
-@FredLambert 2026-12-07 19:30Z views=672394
+@FredLambert 2026-12-07 19:30Z views=672396
 I suspect Elon Musk has developed a fetish for humiliation. https://t.co/7QVjJygvOO
 https://x.com/FredLambert/status/2130022081802752472
 
-@SawyerMerritt 2026-12-18 05:21Z views=369027
+@SawyerMerritt 2026-12-18 05:21Z views=371403
 Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
 https://x.com/SawyerMerritt/status/2133794716106002525
 
-@SawyerMerritt 2026-12-18 07:53Z views=168061
+@SawyerMerritt 2026-12-18 07:53Z views=186550
 Here’s what the new snow effects look like in @Tesla’s updated Santa Mode in FSD V15.1.3 It's awesome ❄️ https://t.co/xLWAoJq02B
 https://x.com/SawyerMerritt/status/2133833086345359448
 
-@SawyerMerritt 2026-12-18 07:33Z views=91936
+@SawyerMerritt 2026-12-18 07:33Z views=93816
 Tesla has just launched new product page designs for the Model 3 and Model Y. There is now a single main landing page that tells you what each Model 3 or Model Y comes with, and then each trim gets its own page with a deeper dive. https://t.co/92gF7kcgPz
 https://x.com/SawyerMerritt/status/2133828089914257702
 
-@TeslaNerdDE 2026-12-17 17:08Z views=86304
+@TeslaNerdDE 2026-12-17 17:08Z views=87265
 🇩🇪🇪🇺 TAD Basic heute Vormittag in Deutschland Zum ersten Mal habe ich erlebt, dass TAD Basic links an einem rechts geparkten Auto vorbeifährt, obwohl vorher die Mittellinie aufhört. Da ich dem Basic Autopiloten an dieser Stelle allerdings nicht vertraue, habe ich https://t.co/3ON2dMLfw6
 https://x.com/TeslaNerdDE/status/2133610208714739996
 
-@SawyerMerritt 2026-12-18 02:00Z views=70887
+@SawyerMerritt 2026-12-18 02:00Z views=71084
 Grok 4.8 is coming out next week. Other roadmap updates:
 https://x.com/SawyerMerritt/status/2133744224780890496
 
-@SawyerMerritt 2026-12-18 05:45Z views=63359
+@SawyerMerritt 2026-12-18 05:45Z views=63947
 Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
 https://x.com/SawyerMerritt/status/2133800842365206560
 
-@FredLambert 2026-12-15 15:14Z views=57768
+@FredLambert 2026-12-15 15:14Z views=57771
 Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
 https://x.com/FredLambert/status/2132856857022562531
 
-@SawyerMerritt 2026-12-18 07:36Z views=52447
+@SawyerMerritt 2026-12-18 07:36Z views=53162
 Here's what the side airbags look like for the third-row seats in the Tesla Model Y L: https://t.co/6bnxRTJmcq
 https://x.com/SawyerMerritt/status/2133828814086017129
 
-@SawyerMerritt 2026-12-18 01:22Z views=47246
+@SawyerMerritt 2026-12-18 01:22Z views=47503
 What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
 https://x.com/SawyerMerritt/status/2133734566644850842
 
@@ -558,38 +558,38 @@ https://x.com/SawyerMerritt/status/2133734566644850842
 Again. I'm telling you. He can't stop himself. Here's another self-own. https://t.co/y4FUfKxnfv
 https://x.com/FredLambert/status/2130334146006315019
 
-@SawyerMerritt 2026-12-18 15:20Z views=34237
+@SawyerMerritt 2026-12-18 15:20Z views=36708
 Tesla has secured permits for a nearly 88,000 sqft Robotaxi hub in Orlando. According to City of Orlando permit records, Tesla plans to convert an existing warehouse at 7312 Kingspointe Parkway, with the building permit covering 87,978 square feet and construction and electrical
 https://x.com/SawyerMerritt/status/2133945520406106448
 
-@TeslaNerdDE 2026-12-18 11:57Z views=24008
+@TeslaNerdDE 2026-12-18 11:57Z views=26433
 🚨🔥 Wahnsinn, wie groß die Nachfrage beim Model Y gerade ist Wer heute in Deutschland das Model Y Premium mit Maximaler Reichweite und Allradantrieb konfiguriert, bekommt auf der Tesla Website eine voraussichtliche Auslieferung erst im Juni bis Juli 2027 angezeigt. Alle https://t.co/aD5A4dDw2X
 https://x.com/TeslaNerdDE/status/2133894318997799024
 
-@FredLambert 2026-12-10 15:14Z views=18636
+@FredLambert 2026-12-10 15:14Z views=18637
 Elon Musk is SpaceX and SpaceX didn’t want to pay a premium for $TSLA stock. Tesla shareholders have already missed on about 50% gains compared to the market in the past 5 years because it’s super overvalued based on promises that keep slipping. Elon Musk didn’t want to pay
 https://x.com/FredLambert/status/2131045007209455919
 
-@FredLambert 2026-12-17 19:14Z views=13913
+@FredLambert 2026-12-17 19:14Z views=13948
 Oh lord!
 https://x.com/FredLambert/status/2133642047403815119
 
-@Teslarati 2026-12-17 17:01Z views=11225
-Officers and City Council Members test-drove UP. FIT-outfitted Model Ys last week, as the Hutto, Texas, Police Department plans to add 12 vehicles to its fleet A report is due in 4-6 weeks on what vehicle the Department will choose. Model Ys run about $125k apiece when fully https://t.co/s4E7BLEwWG
-https://x.com/Teslarati/status/2133608411044721134
-
-@Teslarati 2026-12-18 11:57Z views=10905
+@Teslarati 2026-12-18 11:57Z views=11366
 Tesla FSD v15.1.3 incoming! https://t.co/YJa7bsIw79
 https://x.com/Teslarati/status/2133894538574074027
 
-@Teslarati 2026-12-18 04:40Z views=9366
+@Teslarati 2026-12-17 17:01Z views=11262
+Officers and City Council Members test-drove UP. FIT-outfitted Model Ys last week, as the Hutto, Texas, Police Department plans to add 12 vehicles to its fleet A report is due in 4-6 weeks on what vehicle the Department will choose. Model Ys run about $125k apiece when fully https://t.co/s4E7BLEwWG
+https://x.com/Teslarati/status/2133608411044721134
+
+@Teslarati 2026-12-18 04:40Z views=9477
 Full screen maps are getting some upgrades so we can see charging and radar on the whole screen Right now it always splitscreens with Reality View
 https://x.com/Teslarati/status/2133784334888841260
 
-@alex_avoigt 2026-12-17 11:55Z views=8667
+@alex_avoigt 2026-12-17 11:55Z views=8671
 André Thierig, Head of 🇩🇪 Giga Berlin “We have reached the maximum capacity of the factory in its current stage of expansion” Tesla‘s factory near Berlin is now building Model Y vehicles at the full capacity of its current setup, about 7,500 a week, Plant Manager André Thierig
 https://x.com/alex_avoigt/status/2133531597894750613
 
-@Teslarati 2026-12-17 20:32Z views=8167
+@Teslarati 2026-12-17 20:32Z views=8195
 UPDATE: The FCC adopted its "light licensing" framework today, letting Starlink and other satellite operators get one nationwide license and register new ground sites through third-party coordinators instead of site by site. https://t.co/9EYlMh4ZhR
 https://x.com/Teslarati/status/2133661641124225131
