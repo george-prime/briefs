@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T01:00:06.379Z
+Updated: 2026-12-18T01:15:06.317Z
 
 Analysis
 Topic
@@ -36,4 +36,6 @@ Bitcoin viral originals since 2026-12-18, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-18 01:04Z views=9154
+Looks like Tesla has increased the top speed that FSD (Supervised) can operate at to 90 mph (from 85 mph) on Mad Max mode.
+https://x.com/SawyerMerritt/status/2133730153268461937
