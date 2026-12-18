@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-18 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-18T16:30:06.073Z
+Updated: 2026-12-18T16:45:05.535Z
 
 Analysis
 
@@ -25,11 +25,11 @@ Full Waystone rules for secp256k1 and two P2MR leaves are not in these posts. Wh
 
 Viral posts:
 Bitcoin viral originals since 2026-12-18, views at least 8000:
-@jack 2026-12-18 15:23 views=74728
+@jack 2026-12-18 15:23 views=81079
 Yes
 https://x.com/jack/status/2133946137488892208
 
-@BitcoinMagazine 2026-12-18 12:07 views=59590
+@BitcoinMagazine 2026-12-18 12:07 views=60949
 JUST IN: Jamie Dimon says JPMorgan is targeting July 1, 2027 to begin rolling out post-quantum encryption.  Meanwhile, Bitcoin developers are targeting draft proposals by the end of JANUARY.  Bitcoin is leading the quant
 https://x.com/BitcoinMagazine/status/2133896825757483393
 
@@ -37,11 +37,11 @@ https://x.com/BitcoinMagazine/status/2133896825757483393
 JUST IN: 🇺🇸 U.S. banks protecting trillions of dollars are facing waves of AI-fueled cyberattacks, per WSJ 👀  Several megabanks assess China and other state actors are likely behind a significant share.  Bitcoin has no c
 https://x.com/BitcoinMagazine/status/2133737544173175193
 
-@BitcoinMagazine 2026-12-18 14:06 views=33881
+@BitcoinMagazine 2026-12-18 14:06 views=34579
 Banks give you 4 digits. Bitcoin gives you 256 bits.
 https://x.com/BitcoinMagazine/status/2133926821234188752
 
-@BitcoinMagazine 2026-12-18 14:37 views=25511
+@BitcoinMagazine 2026-12-18 14:37 views=26142
 Bitcoin Developers Release “Waystone” Post-Quantum Proposal | BMTV Dec. 18, 2026 https://x.com/i/broadcasts/2KoJrYzyakkMrX
 https://x.com/BitcoinMagazine/status/2133934714998104572
 
@@ -49,7 +49,7 @@ https://x.com/BitcoinMagazine/status/2133934714998104572
 JUST IN: 92% of Bitcoin’s supply could move to post-quantum addresses in just 1 day of full blocks, according to Galaxy Research 👀  Five days of full blocks could cover 97.7%, assuming the largest Bitcoin outputs move fi
 https://x.com/BitcoinMagazine/status/2133943137613517264
 
-@CryptoCon_ 2026-12-18 13:26 views=17255
+@CryptoCon_ 2026-12-18 13:26 views=17733
 On December 16, I bought Bitcoin at $43,751. I am satisfied with price, data positioning, and psychology for the cycle bottom.  You can read about my decision in this newsletter: https://www.bitcoindatanewsletter.com/p/b
 https://x.com/CryptoCon_/status/2133916736428662961
 
@@ -57,15 +57,15 @@ https://x.com/CryptoCon_/status/2133916736428662961
 Elon Musk is giving every kid in America 0.00000138 bitcoin of investment per SpaceX share being donated to their Trump Accounts.  Each share represents a small percentage of SpaceX, giving its owner an indirect financia
 https://x.com/DocumentingBTC/status/2133757027545473076
 
-@DocumentingBTC 2026-12-18 11:28 views=14314
+@DocumentingBTC 2026-12-18 11:28 views=14564
 On this day in history, 13 years ago, the ‘HODLING’ meme was born. An internet forum user posted during a Bitcoin crash and misspelled the word.
 https://x.com/DocumentingBTC/status/2133887115742327120
 
-@lopp 2026-12-18 14:11 views=13171
+@lopp 2026-12-18 14:11 views=14018
 After a recent rash of 20+ wrench attacks, Swedish citizens who are in the Ledger leaks just received this message:
 https://x.com/lopp/status/2133928016694648881
 
-@jamesob 2026-12-18 06:40 views=12045
+@jamesob 2026-12-18 06:40 views=12486
 I think people aren't realizing that Waystone (as proposed) rules out basically the perfect use for most people worried about an ECC break.  Which is a wallet where your coins have two P2MR leaves:  1. A regular secp lea
 https://x.com/jamesob/status/2133814557374120071
 
@@ -73,23 +73,23 @@ https://x.com/jamesob/status/2133814557374120071
 BREAKING: 🇺🇸 THE GENIUS ACT IS OFFICIALLY LAW IN AMERICA IN JUST 1 MONTH  THE 1st CRYPTO LAW IN AMERICA  TRILLIONS IN NEW LIQUIDITY FOR #BITCOIN INCOMING  MAJOR BANKS ARE ALREADY PREPARING  WE’RE WATCHING HISTORY UNFOLD 
 https://x.com/pete_rizzo_/status/2133796905352053048
 
-@pete_rizzo_ 2026-12-18 10:40 views=10795
+@pete_rizzo_ 2026-12-18 10:40 views=10958
 JUST IN: INVESTMENT LEGEND CATHIE WOOD JUST SAID #BITCOIN WILL BECOME “EVEN STRONGER” ONCE IT UPGRADES FOR QUANTUM  “WE HAVE A 5-YEAR INVESTMENT TIME HORIZON”  “THIS ANTI-FRAGILE ASSET BECOMES EVEN STRONGER BECAUSE OF TH
 https://x.com/pete_rizzo_/status/2133875118388678659
 
-@DocumentingBTC 2026-12-18 14:29 views=10518
+@DocumentingBTC 2026-12-18 14:29 views=10644
 Elon Musk is giving every kid in America 0.00000138 bitcoin of investment per SpaceX share being donated to their Trump Accounts.  Each share represents a small percentage of SpaceX, giving its owner an indirect financia
 https://x.com/DocumentingBTC/status/2133932545310072907
 
-@jamesob 2026-12-18 04:51 views=9582
-The devs proposing Waystone are openly fixated on moving Bitcoin off of secp256k1, the cryptosystem that has secured ~$180T dollars of traffic since bitcoin's inception.  That they are doing this with zero concrete evide
-https://x.com/jamesob/status/2133787094489366693
-
-@blocktrainer 2026-12-18 14:26 views=9413
+@blocktrainer 2026-12-18 14:26 views=9993
 Leider kam es nun auch bei Firefish zu einem Datenleck. 😕  Wie die Bitcoin-Kreditplattform bekannt gab, konnte sich ein Angreifer Zugriff auf interne Systeme sowie die Infrastruktur externer Dienstleister verschaffen.  B
 https://x.com/blocktrainer/status/2133931809880612957
 
-@pete_rizzo_ 2026-12-18 08:47 views=9173
+@jamesob 2026-12-18 04:51 views=9669
+The devs proposing Waystone are openly fixated on moving Bitcoin off of secp256k1, the cryptosystem that has secured ~$180T dollars of traffic since bitcoin's inception.  That they are doing this with zero concrete evide
+https://x.com/jamesob/status/2133787094489366693
+
+@pete_rizzo_ 2026-12-18 08:47 views=9228
 JUST IN: $4 TRILLION JPMORGAN JUST SAID #BITCOIN HAS A “GOOD CHANCE” OF QUANTUM UPGRADE AFTER JANUARY  QUANTUM-RESISTANT BTC IS GETTING CLOSER EVERY SINGLE DAY  IT’S HAPPENING 🔥
 https://x.com/pete_rizzo_/status/2133846571469140446
 
@@ -102,46 +102,38 @@ BREAKING: 🚨 JACK DORSEY'S BLOCK HIT WITH CHARGES OVER BANK SECRECY ACT VIOLAT
 https://x.com/SimplyBitcoin/status/2133730644761170221
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-18 05:21Z views=366234
+@SawyerMerritt 2026-12-18 05:21Z views=369027
 Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. https://t.co/esHhSaBTDL
 https://x.com/SawyerMerritt/status/2133794716106002525
 
-@SawyerMerritt 2026-12-18 07:53Z views=137796
+@SawyerMerritt 2026-12-18 07:53Z views=168061
 Here’s what the new snow effects look like in @Tesla’s updated Santa Mode in FSD V15.1.3 It's awesome ❄️ https://t.co/xLWAoJq02B
 https://x.com/SawyerMerritt/status/2133833086345359448
 
-@SawyerMerritt 2026-12-18 07:33Z views=89879
+@SawyerMerritt 2026-12-18 07:33Z views=91936
 Tesla has just launched new product page designs for the Model 3 and Model Y. There is now a single main landing page that tells you what each Model 3 or Model Y comes with, and then each trim gets its own page with a deeper dive. https://t.co/92gF7kcgPz
 https://x.com/SawyerMerritt/status/2133828089914257702
 
-@SawyerMerritt 2026-12-18 02:00Z views=70655
+@SawyerMerritt 2026-12-18 02:00Z views=70887
 Grok 4.8 is coming out next week. Other roadmap updates:
 https://x.com/SawyerMerritt/status/2133744224780890496
 
-@SawyerMerritt 2026-12-18 05:45Z views=62622
+@SawyerMerritt 2026-12-18 05:45Z views=63359
 Tesla FSD V15.1.3 is now starting to roll out. Downloading now on my Model Y. https://t.co/392iujNOgB
 https://x.com/SawyerMerritt/status/2133800842365206560
 
-@SawyerMerritt 2026-12-18 07:36Z views=51488
+@SawyerMerritt 2026-12-18 07:36Z views=52447
 Here's what the side airbags look like for the third-row seats in the Tesla Model Y L: https://t.co/6bnxRTJmcq
 https://x.com/SawyerMerritt/status/2133828814086017129
 
-@SawyerMerritt 2026-12-18 01:22Z views=46987
+@SawyerMerritt 2026-12-18 01:22Z views=47237
 What a shot. Starship Super Heavy Booster in Florida 🌴 https://t.co/v5zWx5zWcV
 https://x.com/SawyerMerritt/status/2133734566644850842
 
-@SawyerMerritt 2026-12-18 15:20Z views=31281
+@SawyerMerritt 2026-12-18 15:20Z views=34140
 Tesla has secured permits for a nearly 88,000 sqft Robotaxi hub in Orlando. According to City of Orlando permit records, Tesla plans to convert an existing warehouse at 7312 Kingspointe Parkway, with the building permit covering 87,978 square feet and construction and electrical
 https://x.com/SawyerMerritt/status/2133945520406106448
 
-@TeslaNerdDE 2026-12-18 11:57Z views=21492
+@TeslaNerdDE 2026-12-18 11:57Z views=24008
 🚨🔥 Wahnsinn, wie groß die Nachfrage beim Model Y gerade ist Wer heute in Deutschland das Model Y Premium mit Maximaler Reichweite und Allradantrieb konfiguriert, bekommt auf der Tesla Website eine voraussichtliche Auslieferung erst im Juni bis Juli 2027 angezeigt. Alle https://t.co/aD5A4dDw2X
 https://x.com/TeslaNerdDE/status/2133894318997799024
-
-@Teslarati 2026-12-18 11:57Z views=10464
-Tesla FSD v15.1.3 incoming! https://t.co/YJa7bsIw79
-https://x.com/Teslarati/status/2133894538574074027
-
-@Teslarati 2026-12-18 04:40Z views=9251
-Full screen maps are getting some upgrades so we can see charging and radar on the whole screen Right now it always splitscreens with Reality View
-https://x.com/Teslarati/status/2133784334888841260
