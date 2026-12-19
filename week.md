@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-14 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-19T07:15:10.430Z
+Horizon: Medium term. What has stayed loud this week. One day is not a trend.
+Updated: 2026-12-19T07:19:08.181Z
 
 Analysis
 Topic
@@ -30,7 +30,7 @@ Do Q-Proof, the second lock, and the $5 wallet stay voluntary? Who accepted the 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-14, views at least 8000:
-@jack 2026-12-18 15:23 views=297052
+@jack 2026-12-18 15:23 views=298654
 Yes
 https://x.com/jack/status/2133946137488892208
 
@@ -62,7 +62,7 @@ https://x.com/pete_rizzo_/status/2132801077997101463
 JUST IN: Developer Peter Rizun demos a post-quantum Bitcoin wallet that runs on a $5 chip 👀  It signs in a fraction of a second and recovers from a 12-word seed.
 https://x.com/BitcoinMagazine/status/2132872669242831047
 
-@BitcoinMagazine 2026-12-18 12:07 views=123596
+@BitcoinMagazine 2026-12-18 12:07 views=124106
 JUST IN: Jamie Dimon says JPMorgan is targeting July 1, 2027 to begin rolling out post-quantum encryption.  Meanwhile, Bitcoin developers are targeting draft proposals by the end of JANUARY.  Bitcoin is leading the quant
 https://x.com/BitcoinMagazine/status/2133896825757483393
 
@@ -511,90 +511,4 @@ https://x.com/TheBlueMatt/status/2133390175120355773
 https://x.com/Blockstream/status/2133619547160945004
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-14 22:06Z views=822028
-Running errands with Cybercab
-https://x.com/Tesla/status/2132598218299236812
-
-@Tesla 2026-12-17 08:00Z views=798166
-FSD Supervised looks out for you from every angle
-https://x.com/Tesla/status/2133472396749513157
-
-@SawyerMerritt 2026-12-19 00:18Z views=796932
-SpaceX has just published a 3-page letter responding to the 13 Democratic senators who criticized the Commerce Department's agreement with @SpaceX that would save American taxpayers $738 million and connect millions of American with internet. Key points from the letter: •
-https://x.com/SawyerMerritt/status/2134080920768430110
-
-@SawyerMerritt 2026-12-18 19:34Z views=296736
-Ford was the most recalled automaker in the US in 2026 so far, while @Tesla was one of the least. Tesla’s recall count in 2026 is down 45% from 2025, and its lowest annual total in 6 years. Total recalls (including physical & software update recalls): • Ford: 99 • FCA: 53 • https://t.co/L35DOFiD7m
-https://x.com/SawyerMerritt/status/2134009407730295123
-
-@SawyerMerritt 2026-12-18 21:37Z views=293467
-Driving next to a lake at sunset with Tesla’s new snowy Santa Mode in FSD V15.1.3 https://t.co/o5NXvsyFpl
-https://x.com/SawyerMerritt/status/2134040401988227159
-
-@Teslarati 2026-12-19 03:40Z views=225702
-🚨 The Grok team led by the awesome @aidan_bau resolved the complaint with Grok’s responses being too long while texting in your Tesla Here’s a Before and After. Grok’s responses are much quicker; the entire texting process is streamlined! Thanks Aidan and the Grok team! https://t.co/P0julv0im4
-https://x.com/Teslarati/status/2134131830034940349
-
-@SawyerMerritt 2026-12-18 15:20Z views=80774
-Tesla has secured permits for a nearly 88,000 sqft Robotaxi hub in Orlando. According to City of Orlando permit records, Tesla plans to convert an existing warehouse at 7312 Kingspointe Parkway, with the building permit covering 87,978 square feet and construction and electrical
-https://x.com/SawyerMerritt/status/2133945520406106448
-
-@TeslaNerdDE 2026-12-18 11:57Z views=78034
-🚨🔥 Wahnsinn, wie groß die Nachfrage beim Model Y gerade ist Wer heute in Deutschland das Model Y Premium mit Maximaler Reichweite und Allradantrieb konfiguriert, bekommt auf der Tesla Website eine voraussichtliche Auslieferung erst im Juni bis Juli 2027 angezeigt. Alle https://t.co/aD5A4dDw2X
-https://x.com/TeslaNerdDE/status/2133894318997799024
-
-@SawyerMerritt 2026-12-18 23:40Z views=58785
-This is incorrect. On the surface, Uber tries to give the appearance that they are in favor of autonomous vehicles, but behind the scenes, Uber has actively sided with unions to try and restrict or slow the rollout of autonomous vehicles in the U.S. • In New Jersey, Uber
-https://x.com/SawyerMerritt/status/2134071422389747777
-
-@FredLambert 2026-12-15 15:14Z views=57844
-Tesla's ADAS (Autopilot and Full Self-Driving) crashes hit a new record high of 284 in October, including two new fatal crashes – one in which a 12-year-old kid tragically. Tesla redacted all the important data around all of these crashes. I've been able to give you an idea of https://t.co/aiwOz35KfU
-https://x.com/FredLambert/status/2132856857022562531
-
-@alex_avoigt 2026-12-18 22:25Z views=57726
-As a mechanical engineer, I would say this: if these images are genuine, then, in my assessment, the railway section of the Kerch Bridge is beyond repair. Whoever planned the attack knew exactly which points were the most vulnerable. Since the forces exerted during the passage
-https://x.com/alex_avoigt/status/2134052501611540666
-
-@SawyerMerritt 2026-12-18 23:37Z views=48526
-Tesla just registered another 99 Cybercabs for its Robotaxi fleet in Texas, according to the Texas DMV. Tesla has now registered a total of 2,446 Cybercab and Model Y robotaxis in Texas to date, with 70% of those being Cybercabs. https://t.co/Fpf2XS2dEe
-https://x.com/SawyerMerritt/status/2134070703486115984
-
-@SawyerMerritt 2026-12-18 23:57Z views=39477
-Waymo is renewing its push to legalize Robotaxis in New York. Nearly a year after Gov. Kathy Hochul withdrew a proposal to allow autonomous for-hire vehicles to operate in New York State, Waymo has been meeting with the governor's office and state legislators, urging them to
-https://x.com/SawyerMerritt/status/2134075648557596787
-
-@SawyerMerritt 2026-12-18 19:12Z views=38525
-Tesla has just opened its first Tesla Semi truck charging station in Las Vegas. Tesla now has opened 10 Megacharger stations across 6 states, including: California, Nevada, Georgia, Texas, Illinois and North Carolina. https://t.co/4bsNTmBDLi
-https://x.com/SawyerMerritt/status/2134003978182807803
-
-@Teslarati 2026-12-18 18:08Z views=21642
-Making coffee in the front of your Cybertruck is not a proper use of the FSD suite Please don't do this, or at the very least, don't record yourself doing this 😂 https://t.co/SoOqZPDCD7
-https://x.com/Teslarati/status/2133987884084691455
-
-@Teslarati 2026-12-18 21:35Z views=21528
-Admittedly, I do not particularly care for the new messaging with Grok feature with the Tesla Holiday Update Grok talks entirely too much throughout the process of receiving, responding, and sending a text message Can we PLEASE get an option for shorter Grok responses https://t.co/Kr0YTZdMfN
-https://x.com/Teslarati/status/2134039853511905667
-
-@DriveTeslaca 2026-12-18 18:39Z views=17888
-Tesla reveals new Model Y L badge hinting at end of Launch Series https://t.co/PV17xUQvjr
-https://x.com/DriveTeslaca/status/2133995644641857816
-
-@ambermac 2026-12-18 16:16Z views=17466
-Embarrassing behaviour for any tech company. It's this kind of immature, petty chirping that continues to plague the industry.
-https://x.com/ambermac/status/2133959567448903928
-
-@FredLambert 2026-12-17 19:14Z views=14527
-Oh lord!
-https://x.com/FredLambert/status/2133642047403815119
-
-@Teslarati 2026-12-18 23:20Z views=13178
-Interesting thread and absolutely worth the read:
-https://x.com/Teslarati/status/2134066301182312806
-
-@Teslarati 2026-12-19 00:10Z views=11869
-🚨 YAHOOO! Grok Bot is going to give some shorter responses to streamline the messaging feature with the Tesla Holiday Update! Thanks Aidan!
-https://x.com/Teslarati/status/2134078782554153357
-
-@alex_avoigt 2026-12-18 11:22Z views=10454
-It will come to 🇪🇺 Europe too.
-https://x.com/alex_avoigt/status/2133885590596981086
+None.
