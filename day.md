@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-19 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-19T07:30:06.768Z
+Updated: 2026-12-19T07:45:05.708Z
 
 Analysis
 
@@ -30,30 +30,30 @@ Halving progress 67%. #Bitcoin
 https://x.com/therationalroot/status/2134134506710093978
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-19 00:18Z views=810262
+@SawyerMerritt 2026-12-19 00:18Z views=822986
 SpaceX has just published a 3-page letter responding to the 13 Democratic senators who criticized the Commerce Department's agreement with @SpaceX that would save American taxpayers $738 million and connect millions of American with internet. Key points from the letter: •
 https://x.com/SawyerMerritt/status/2134080920768430110
 
-@Teslarati 2026-12-19 03:40Z views=232117
+@Teslarati 2026-12-19 03:40Z views=238038
 🚨 The Grok team led by the awesome @aidan_bau resolved the complaint with Grok’s responses being too long while texting in your Tesla Here’s a Before and After. Grok’s responses are much quicker; the entire texting process is streamlined! Thanks Aidan and the Grok team! https://t.co/P0julv0im4
 https://x.com/Teslarati/status/2134131830034940349
 
-@SawyerMerritt 2026-12-18 23:40Z views=59466
+@SawyerMerritt 2026-12-18 23:40Z views=60035
 This is incorrect. On the surface, Uber tries to give the appearance that they are in favor of autonomous vehicles, but behind the scenes, Uber has actively sided with unions to try and restrict or slow the rollout of autonomous vehicles in the U.S. • In New Jersey, Uber
 https://x.com/SawyerMerritt/status/2134071422389747777
 
-@SawyerMerritt 2026-12-18 23:37Z views=49028
+@SawyerMerritt 2026-12-18 23:37Z views=49563
 Tesla just registered another 99 Cybercabs for its Robotaxi fleet in Texas, according to the Texas DMV. Tesla has now registered a total of 2,446 Cybercab and Model Y robotaxis in Texas to date, with 70% of those being Cybercabs. https://t.co/Fpf2XS2dEe
 https://x.com/SawyerMerritt/status/2134070703486115984
 
-@SawyerMerritt 2026-12-18 23:57Z views=39868
+@SawyerMerritt 2026-12-18 23:57Z views=40255
 Waymo is renewing its push to legalize Robotaxis in New York. Nearly a year after Gov. Kathy Hochul withdrew a proposal to allow autonomous for-hire vehicles to operate in New York State, Waymo has been meeting with the governor's office and state legislators, urging them to
 https://x.com/SawyerMerritt/status/2134075648557596787
 
-@Teslarati 2026-12-18 23:20Z views=13330
+@Teslarati 2026-12-18 23:20Z views=13473
 Interesting thread and absolutely worth the read:
 https://x.com/Teslarati/status/2134066301182312806
 
-@Teslarati 2026-12-19 00:10Z views=12123
+@Teslarati 2026-12-19 00:10Z views=12391
 🚨 YAHOOO! Grok Bot is going to give some shorter responses to streamline the messaging feature with the Tesla Holiday Update! Thanks Aidan!
 https://x.com/Teslarati/status/2134078782554153357
