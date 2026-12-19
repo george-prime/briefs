@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-19 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-19T16:45:06.083Z
+Updated: 2026-12-19T17:00:05.930Z
 
 Analysis
 
@@ -25,19 +25,19 @@ Full Waystone rules for secp256k1 and two P2MR leaves are not in these posts. Wh
 
 Viral posts:
 Bitcoin viral originals since 2026-12-19, views at least 8000:
-@pete_rizzo_ 2026-12-19 09:40 views=62232
+@pete_rizzo_ 2026-12-19 09:40 views=65057
 BILLIONAIRE MICHAEL SAYLOR WARNS THE AI CRASH IS COMING AND IT WILL SEND #BITCOIN ABSOLUTELY SOARING  "AI IS GOING TO DEMONETIZE EQUITIES"  "THERE WILL BE A ROTATION INTO SCARCE CAPITAL"  "ROBOTS CANNOT MAKE MORE BTC"  "
 https://x.com/pete_rizzo_/status/2134222204791304518
 
-@BitcoinMagazine 2026-12-19 13:39 views=31729
+@BitcoinMagazine 2026-12-19 13:39 views=33043
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs saw $902.4 million in net outflows this week.  Friday brought $12.6 million in net inflows, snapping a six-day outflow streak. 👀
 https://x.com/BitcoinMagazine/status/2134282573190676943
 
-@APompliano 2026-12-19 15:31 views=15549
+@APompliano 2026-12-19 15:31 views=16748
 This week @jvisserlabs explains why he believes the stock market just had a washout and why investors should be focused on investing in value creation versus value capture.  Jordi unveils his new framework for AI agents:
 https://x.com/APompliano/status/2134310680777892079
 
-@pete_rizzo_ 2026-12-19 12:02 views=13453
+@pete_rizzo_ 2026-12-19 12:02 views=13996
 JUST IN: $8 TRILLION FIDELITY JUST SAID #BITCOIN WILL UPGRADE AND END THE QUANTUM THREAT  "THEY WILL FIX THE BTC CODE"  "EVEN IF YOU NEED TO BE PATIENT, IT MAKES SENSE TO BUY"  THE LARGEST FINANCIAL INSTITUTIONS IN THE W
 https://x.com/pete_rizzo_/status/2134258030925455784
 
@@ -45,63 +45,47 @@ https://x.com/pete_rizzo_/status/2134258030925455784
 Halving progress 67%. #Bitcoin
 https://x.com/therationalroot/status/2134134506710093978
 
-@pete_rizzo_ 2026-12-19 07:15 views=9398
+@pete_rizzo_ 2026-12-19 07:15 views=9791
 WORLD'S LARGEST STABLECOIN USDT HAS BOUGHT OVER 111,500 #BITCOIN SINCE 2022  THEY HAVE NEVER SOLD A SINGLE SAT  THEY NOW HOLD $6,750,000,000 WORTH OF BTC  THIS IS TRUE CONVICTION 🔥
 https://x.com/pete_rizzo_/status/2134185714938265640
 
-@giacomozucco 2026-12-19 10:15 views=8844
+@giacomozucco 2026-12-19 10:15 views=9092
 This is most likely the plan. This will be our fight.   Anything proposed now that could make such attack easier,  either technically (output type segregation) or socially (overtone window moving towards "consensus as ba
 https://x.com/giacomozucco/status/2134231123672928573
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-19 00:18Z views=1248077
+@SawyerMerritt 2026-12-19 00:18Z views=1258588
 SpaceX has just published a 3-page letter responding to the 13 Democratic senators who criticized the Commerce Department's agreement with @SpaceX that would save American taxpayers $738 million and connect millions of American with internet. Key points from the letter: •
 https://x.com/SawyerMerritt/status/2134080920768430110
 
-@Teslarati 2026-12-19 03:40Z views=369582
-🚨 The Grok team led by the awesome @aidan_bau resolved the complaint with Grok’s responses being too long while texting in your Tesla Here’s a Before and After. Grok’s responses are much quicker; the entire texting process is streamlined! Thanks Aidan and the Grok team! https://t.co/P0julv0im4
-https://x.com/Teslarati/status/2134131830034940349
-
-@SawyerMerritt 2026-12-18 23:40Z views=74638
+@SawyerMerritt 2026-12-18 23:40Z views=74987
 This is incorrect. On the surface, Uber tries to give the appearance that they are in favor of autonomous vehicles, but behind the scenes, Uber has actively sided with unions to try and restrict or slow the rollout of autonomous vehicles in the U.S. • In New Jersey, Uber
 https://x.com/SawyerMerritt/status/2134071422389747777
 
-@SawyerMerritt 2026-12-18 23:57Z views=52136
+@SawyerMerritt 2026-12-18 23:57Z views=52375
 Waymo is renewing its push to legalize Robotaxis in New York. Nearly a year after Gov. Kathy Hochul withdrew a proposal to allow autonomous for-hire vehicles to operate in New York State, Waymo has been meeting with the governor's office and state legislators, urging them to
 https://x.com/SawyerMerritt/status/2134075648557596787
 
-@SawyerMerritt 2026-12-19 15:39Z views=32475
+@SawyerMerritt 2026-12-19 15:39Z views=37207
 SpaceX has released the next episode of its docuseries about Starship called "Don't Panic" https://t.co/OQf02ZKgzy
 https://x.com/SawyerMerritt/status/2134312637370364159
 
-@SawyerMerritt 2026-12-19 15:24Z views=20614
-AI3 Tesla owners in Australia are starting to get FSD V14.3 Lite
-https://x.com/SawyerMerritt/status/2134308776975212799
-
-@SawyerMerritt 2026-12-19 15:15Z views=20031
-The new Starlink Mini 2 is now available to pre-order in Australia, New Zealand, UK and Europe. • Up to 4.5 hours of connectivity on a single charge with the quick-swap battery (or plug in USB-C). • Weight: 3.53 Ibs (1.6 kg) including battery and kickstand • Dimensions: 10.35
-https://x.com/SawyerMerritt/status/2134306728690827281
-
-@Teslarati 2026-12-18 23:20Z views=17440
-Interesting thread and absolutely worth the read:
-https://x.com/Teslarati/status/2134066301182312806
-
-@Teslarati 2026-12-19 00:10Z views=17089
-🚨 YAHOOO! Grok Bot is going to give some shorter responses to streamline the messaging feature with the Tesla Holiday Update! Thanks Aidan!
-https://x.com/Teslarati/status/2134078782554153357
-
-@SawyerMerritt 2026-12-19 16:20Z views=15692
+@SawyerMerritt 2026-12-19 16:20Z views=23891
 Elon's reaction to SpaceX catching Starship for the first time ever: "Oh my fucking god" https://t.co/0Wh5jdlEYJ
 https://x.com/SawyerMerritt/status/2134323045158559767
 
-@DriveTeslaca 2026-12-19 04:39Z views=12400
-Bison give Reality View a bit of a trouble 🤣 https://t.co/TimC7gvO78
-https://x.com/DriveTeslaca/status/2134146547755729387
+@SawyerMerritt 2026-12-19 15:24Z views=21793
+AI3 Tesla owners in Australia are starting to get FSD V14.3 Lite
+https://x.com/SawyerMerritt/status/2134308776975212799
 
-@SawyerMerritt 2026-12-19 16:28Z views=9906
+@SawyerMerritt 2026-12-19 15:15Z views=21216
+The new Starlink Mini 2 is now available to pre-order in Australia, New Zealand, UK and Europe. • Up to 4.5 hours of connectivity on a single charge with the quick-swap battery (or plug in USB-C). • Weight: 3.53 Ibs (1.6 kg) including battery and kickstand • Dimensions: 10.35
+https://x.com/SawyerMerritt/status/2134306728690827281
+
+@SawyerMerritt 2026-12-19 16:28Z views=13631
 One of my followers just ordered his first @Tesla to replace a gas guzzling SUV for his work commute. He said FSD is the #1 reason he is buying a new Model Y. https://t.co/9aZaSHX2qh
 https://x.com/SawyerMerritt/status/2134325081241518484
 
-@Teslarati 2026-12-19 01:45Z views=9589
-Did an entire ride using the Full Screen Map today. Underrated https://t.co/oqzm6IoQBs
-https://x.com/Teslarati/status/2134102813336625321
+@DriveTeslaca 2026-12-19 04:39Z views=13103
+Bison give Reality View a bit of a trouble 🤣 https://t.co/TimC7gvO78
+https://x.com/DriveTeslaca/status/2134146547755729387
