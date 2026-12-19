@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-19 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-19T00:00:06.539Z
+Updated: 2026-12-19T00:15:06.347Z
 
 Analysis
 
@@ -28,10 +28,14 @@ Bitcoin viral originals since 2026-12-19, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-18 23:37Z views=12502
+@SawyerMerritt 2026-12-18 23:40Z views=17762
+This is incorrect. On the surface, Uber tries to give the appearance that they are in favor of autonomous vehicles, but behind the scenes, Uber has actively sided with unions to try and restrict or slow the rollout of autonomous vehicles in the U.S. • In New Jersey, Uber
+https://x.com/SawyerMerritt/status/2134071422389747777
+
+@SawyerMerritt 2026-12-18 23:37Z views=16540
 Tesla just registered another 99 Cybercabs for its Robotaxi fleet in Texas, according to the Texas DMV. Tesla has now registered a total of 2,446 Cybercab and Model Y robotaxis in Texas to date, with 70% of those being Cybercabs. https://t.co/Fpf2XS2dEe
 https://x.com/SawyerMerritt/status/2134070703486115984
 
-@SawyerMerritt 2026-12-18 23:40Z views=11853
-This is incorrect. On the surface, Uber tries to give the appearance that they are in favor of autonomous vehicles, but behind the scenes, Uber has actively sided with unions to try and restrict or slow the rollout of autonomous vehicles in the U.S. • In New Jersey, Uber
-https://x.com/SawyerMerritt/status/2134071422389747777
+@SawyerMerritt 2026-12-18 23:57Z views=10843
+Waymo is renewing its push to legalize Robotaxis in New York. Nearly a year after Gov. Kathy Hochul withdrew a proposal to allow autonomous for-hire vehicles to operate in New York State, Waymo has been meeting with the governor's office and state legislators, urging them to
+https://x.com/SawyerMerritt/status/2134075648557596787
