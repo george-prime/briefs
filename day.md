@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-19 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-19T13:00:06.377Z
+Updated: 2026-12-19T13:15:06.150Z
 
 Analysis
 
@@ -25,7 +25,7 @@ Full Waystone rules for secp256k1 and two P2MR leaves are not in these posts. Wh
 
 Viral posts:
 Bitcoin viral originals since 2026-12-19, views at least 8000:
-@pete_rizzo_ 2026-12-19 09:40 views=23689
+@pete_rizzo_ 2026-12-19 09:40 views=25642
 BILLIONAIRE MICHAEL SAYLOR WARNS THE AI CRASH IS COMING AND IT WILL SEND #BITCOIN ABSOLUTELY SOARING  "AI IS GOING TO DEMONETIZE EQUITIES"  "THERE WILL BE A ROTATION INTO SCARCE CAPITAL"  "ROBOTS CANNOT MAKE MORE BTC"  "
 https://x.com/pete_rizzo_/status/2134222204791304518
 
@@ -34,34 +34,34 @@ Halving progress 67%. #Bitcoin
 https://x.com/therationalroot/status/2134134506710093978
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-19 00:18Z views=1049903
+@SawyerMerritt 2026-12-19 00:18Z views=1062513
 SpaceX has just published a 3-page letter responding to the 13 Democratic senators who criticized the Commerce Department's agreement with @SpaceX that would save American taxpayers $738 million and connect millions of American with internet. Key points from the letter: •
 https://x.com/SawyerMerritt/status/2134080920768430110
 
-@Teslarati 2026-12-19 03:40Z views=322114
+@Teslarati 2026-12-19 03:40Z views=326320
 🚨 The Grok team led by the awesome @aidan_bau resolved the complaint with Grok’s responses being too long while texting in your Tesla Here’s a Before and After. Grok’s responses are much quicker; the entire texting process is streamlined! Thanks Aidan and the Grok team! https://t.co/P0julv0im4
 https://x.com/Teslarati/status/2134131830034940349
 
-@SawyerMerritt 2026-12-18 23:40Z views=67910
+@SawyerMerritt 2026-12-18 23:40Z views=68349
 This is incorrect. On the surface, Uber tries to give the appearance that they are in favor of autonomous vehicles, but behind the scenes, Uber has actively sided with unions to try and restrict or slow the rollout of autonomous vehicles in the U.S. • In New Jersey, Uber
 https://x.com/SawyerMerritt/status/2134071422389747777
 
-@SawyerMerritt 2026-12-18 23:37Z views=57887
+@SawyerMerritt 2026-12-18 23:37Z views=58337
 Tesla just registered another 99 Cybercabs for its Robotaxi fleet in Texas, according to the Texas DMV. Tesla has now registered a total of 2,446 Cybercab and Model Y robotaxis in Texas to date, with 70% of those being Cybercabs. https://t.co/Fpf2XS2dEe
 https://x.com/SawyerMerritt/status/2134070703486115984
 
-@SawyerMerritt 2026-12-18 23:57Z views=46481
+@SawyerMerritt 2026-12-18 23:57Z views=46869
 Waymo is renewing its push to legalize Robotaxis in New York. Nearly a year after Gov. Kathy Hochul withdrew a proposal to allow autonomous for-hire vehicles to operate in New York State, Waymo has been meeting with the governor's office and state legislators, urging them to
 https://x.com/SawyerMerritt/status/2134075648557596787
 
-@Teslarati 2026-12-18 23:20Z views=15838
+@Teslarati 2026-12-18 23:20Z views=15944
 Interesting thread and absolutely worth the read:
 https://x.com/Teslarati/status/2134066301182312806
 
-@Teslarati 2026-12-19 00:10Z views=15093
+@Teslarati 2026-12-19 00:10Z views=15197
 🚨 YAHOOO! Grok Bot is going to give some shorter responses to streamline the messaging feature with the Tesla Holiday Update! Thanks Aidan!
 https://x.com/Teslarati/status/2134078782554153357
 
-@Teslarati 2026-12-19 01:45Z views=8270
+@Teslarati 2026-12-19 01:45Z views=8342
 Did an entire ride using the Full Screen Map today. Underrated https://t.co/oqzm6IoQBs
 https://x.com/Teslarati/status/2134102813336625321
