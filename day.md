@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-20T06:00:05.976Z
+Updated: 2026-12-20T06:15:03.626Z
 
 Analysis
 
@@ -25,17 +25,13 @@ Full Waystone rules for secp256k1 and two P2MR leaves are not in these posts. Wh
 
 Viral posts:
 Bitcoin viral originals since 2026-12-20, views at least 8000:
-None.
+@pete_rizzo_ 2026-12-20 00:25 views=16765
+BILLIONAIRE GRANT CARDONE TELLS HIS 3,000,000 FOLLOWERS ON YOUTUBE:   "MY GOAL USED TO BE OWNING 100,000 APARTMENTS"  "NOW IT'S OWNING 10,000 #BITCOIN"   HE IS BUYING EVERY SINGLE DIP 🔥
+https://x.com/pete_rizzo_/status/2134445042228142583
+
+@pete_rizzo_ 2026-12-20 02:15 views=14627
+WORLD'S RICHEST MAN ELON MUSK SAYS #BITCOIN WILL NEVER BE DESTROYED BY QUANTUM COMPUTERS  “YOU DON'T NEED TO WORRY”  ABSOLUTELY BULLISH 🚀
+https://x.com/pete_rizzo_/status/2134472604862038312
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-20 03:49Z views=38758
-Tesla has released a new app update with “Cybercab support” 👀 https://t.co/6B7JIUH5B4
-https://x.com/SawyerMerritt/status/2134496398334918823
-
-@SawyerMerritt 2026-12-20 03:40Z views=33358
-Here's what the Cybercab will look like in your Tesla app after you take delivery. Looks great
-https://x.com/SawyerMerritt/status/2134494075071967587
-
-@Teslarati 2026-12-20 01:12Z views=8667
-Elon added later that Starship could fly tomorrow on Sunday, but weather would have to trend in the right direction
-https://x.com/Teslarati/status/2134456929837822113
+None.
