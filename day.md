@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
-Horizon: Short term. What matters in the next hours. Ignore last month.
-Updated: 2026-12-20T07:16:02.441Z
+Horizon: Short term. What matters in the next hours.
+Updated: 2026-12-20T07:30:04.472Z
 
 Analysis
 Topic: Next few hours only. Two Bitcoin claim posts from @pete_rizzo_ and a separate Tesla app note from @SawyerMerritt. All supplied posts are dated 2026-12-20.
@@ -22,10 +22,4 @@ WORLD'S RICHEST MAN ELON MUSK SAYS #BITCOIN WILL NEVER BE DESTROYED BY QUANTUM C
 https://x.com/pete_rizzo_/status/2134472604862038312
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-20 03:49Z views=44787
-Tesla has released a new app update with “Cybercab support” 👀 https://t.co/6B7JIUH5B4
-https://x.com/SawyerMerritt/status/2134496398334918823
-
-@SawyerMerritt 2026-12-20 03:40Z views=38167
-Here's what the Cybercab will look like in your Tesla app after you take delivery. Looks great
-https://x.com/SawyerMerritt/status/2134494075071967587
+None.
