@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-20T18:30:06.212Z
+Updated: 2026-12-20T18:45:05.426Z
 
 Analysis
 Topic
@@ -24,11 +24,11 @@ Does the reported Strategy buy already cover the hinted announcement, or is anot
 
 Viral posts:
 Bitcoin viral originals since 2026-12-20, views at least 8000:
-@BitcoinMagazine 2026-12-20 12:59 views=54757
+@BitcoinMagazine 2026-12-20 12:59 views=56943
 JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀      "An orange dot for Christmas."
 https://x.com/BitcoinMagazine/status/2134634833661792580
 
-@BitcoinMagazine 2026-12-20 14:00 views=45453
+@BitcoinMagazine 2026-12-20 14:00 views=47987
 JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀    "Stacking more." 🚀
 https://x.com/BitcoinMagazine/status/2134650103793135819
 
@@ -36,7 +36,7 @@ https://x.com/BitcoinMagazine/status/2134650103793135819
 y^2=x^3+ax+b mod p
 https://x.com/adam3us/status/2134631683110453491
 
-@pete_rizzo_ 2026-12-20 10:55 views=18354
+@pete_rizzo_ 2026-12-20 10:55 views=18574
 🇧🇹 THE KING OF BHUTAN OFFICIALLY SIGNS A NEW ROYAL DECREE CREATING A NEW CENTRAL BANK THAT CAN HOLD #BITCOIN  NATIONS ARE BUILDING BTC INTO THE FABRIC OF THEIR MONETARY SYSTEM  TOTAL GLOBAL ADOPTION. IT'S COMING 🚀
 https://x.com/pete_rizzo_/status/2134603467637276780
 
@@ -44,11 +44,11 @@ https://x.com/pete_rizzo_/status/2134603467637276780
 BILLIONAIRE GRANT CARDONE TELLS HIS 3,000,000 FOLLOWERS ON YOUTUBE:   "MY GOAL USED TO BE OWNING 100,000 APARTMENTS"  "NOW IT'S OWNING 10,000 #BITCOIN"   HE IS BUYING EVERY SINGLE DIP 🔥
 https://x.com/pete_rizzo_/status/2134445042228142583
 
-@pete_rizzo_ 2026-12-20 12:54 views=16032
+@pete_rizzo_ 2026-12-20 12:54 views=16557
 BREAKING: BILLIONAIRE MICHAEL SAYLOR JUST ANNOUNCED STRATEGY IS BUYING MORE #BITCOIN   THE ENTIRE WORLD IS FUDDING BTC AND HE JUST KEEPS BUYING RELENTLESSLY   RIP BEARS 🚀
 https://x.com/pete_rizzo_/status/2134633514737778699
 
-@pete_rizzo_ 2026-12-20 06:30 views=15085
+@pete_rizzo_ 2026-12-20 06:30 views=15254
 JUST IN: OVER 6,000 QUANTUM-SAFE #BITCOIN TRANSACTIONS HAVE NOW BEEN CONFIRMED ON THE BLOCKCHAIN   NO SOFT FORK OR UPGRADE REQUIRED  THE FUD IS FADING  THIS DIP IS TEMPORARY. JUST HODL ✊🔥
 https://x.com/pete_rizzo_/status/2134536777499033954
 
@@ -56,51 +56,51 @@ https://x.com/pete_rizzo_/status/2134536777499033954
 WORLD'S RICHEST MAN ELON MUSK SAYS #BITCOIN WILL NEVER BE DESTROYED BY QUANTUM COMPUTERS  “YOU DON'T NEED TO WORRY”  ABSOLUTELY BULLISH 🚀
 https://x.com/pete_rizzo_/status/2134472604862038312
 
-@pete_rizzo_ 2026-12-20 08:25 views=12625
+@pete_rizzo_ 2026-12-20 08:25 views=12733
 CYPHERPUNK LEGEND ADAM BACK ABSOLUTELY DESTROYED #BITCOIN QUANTUM FUD LIVE ON BLOOMBERG  ⚡ QUANTUM COMPUTERS ARE “EXTREMELY BASIC”  ⚡ WE STILL HAVE “A DECADE” TO PREPARE  DON’T BELIEVE THE FUD. HODL 🚀
 https://x.com/pete_rizzo_/status/2134565718439944351
 
-@pete_rizzo_ 2026-12-20 13:41 views=12172
+@pete_rizzo_ 2026-12-20 13:41 views=12625
 BREAKING: $1 BILLION STRIVE JUST ANNOUNCED IT IS BUYING EVEN MORE #BITCOIN   THE 2nd LARGEST GLOBAL TREASURY IS BUYING THE FEAR  BOTTOM IS IN 🚀
 https://x.com/pete_rizzo_/status/2134645353127501843
 
-@blocktrainer 2026-12-20 13:25 views=10251
+@blocktrainer 2026-12-20 13:25 views=10508
 Die Upgrade-Vorschläge wurden überarbeitet und eine zeitnahe Aktivierung erscheint möglich. 🔥  Doch reicht das? @Polymarket zeigt hohe Wahrscheinlichkeiten für einen baldigen Bruch von Bitcoins secp256k1. 😳  Heute um 20:
 https://x.com/blocktrainer/status/2134641401644065087
 
-@blocktrainer 2026-12-20 10:35 views=8451
+@blocktrainer 2026-12-20 10:35 views=8522
 Mit „Hashstone“ präsentieren einige Bitcoin-Entwickler eine Alternative zu dem kürzlich vorgestellten „Waystone“.   Was unterscheidet die beiden Kryptografie-Upgrades, die beide zum Ziel haben, Bitcoin möglichst schnell 
 https://x.com/blocktrainer/status/2134598588621594843
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-20 15:56Z views=260878
+@SawyerMerritt 2026-12-20 15:56Z views=270511
 Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production to include Cybercab in 2029, plant manager André Thierig said. "I'm fairly certain that a substantial four-digit number of additional employees will be needed." The factory
 https://x.com/SawyerMerritt/status/2134679364352512475
 
-@SawyerMerritt 2026-12-20 03:49Z views=82413
+@SawyerMerritt 2026-12-20 03:49Z views=82942
 Tesla has released a new app update with “Cybercab support” 👀 https://t.co/6B7JIUH5B4
 https://x.com/SawyerMerritt/status/2134496398334918823
 
-@SawyerMerritt 2026-12-20 03:40Z views=64379
+@SawyerMerritt 2026-12-20 03:40Z views=64637
 Here's what the Cybercab will look like in your Tesla app after you take delivery. Looks great
 https://x.com/SawyerMerritt/status/2134494075071967587
 
-@SawyerMerritt 2026-12-20 16:13Z views=44070
+@SawyerMerritt 2026-12-20 16:13Z views=46598
 The International Business Times gave 10 reasons today to buy a Tesla Cybertruck before production ends at the end of Summer 2027: 1) A chance to own a piece of automotive history 2) Supercar acceleration in a pickup (0-60mph in 2.6s) 3) Serious towing capability (up to 11k lbs) https://t.co/ddOBREKrsg
 https://x.com/SawyerMerritt/status/2134683673228157382
 
-@Teslarati 2026-12-20 01:12Z views=14785
-Elon added later that Starship could fly tomorrow on Sunday, but weather would have to trend in the right direction
-https://x.com/Teslarati/status/2134456929837822113
+@SawyerMerritt 2026-12-20 18:06Z views=17895
+Starship Flight 16 livestream link https://t.co/3oOGpnPqEC
+https://x.com/SawyerMerritt/status/2134712071551893739
 
-@SawyerMerritt 2026-12-20 17:41Z views=14373
+@SawyerMerritt 2026-12-20 17:41Z views=15100
 Starship Flight 16 has a ~45% chance of launching later today.
 https://x.com/SawyerMerritt/status/2134705675733442977
 
-@Teslarati 2026-12-20 03:44Z views=13414
+@Teslarati 2026-12-20 01:12Z views=14872
+Elon added later that Starship could fly tomorrow on Sunday, but weather would have to trend in the right direction
+https://x.com/Teslarati/status/2134456929837822113
+
+@Teslarati 2026-12-20 03:44Z views=13590
 What pulling up to Disney World with Tesla Reality View looks like https://t.co/sNxqMSTBj3
 https://x.com/Teslarati/status/2134495231886205411
-
-@SawyerMerritt 2026-12-20 18:06Z views=13391
-Starship Flight 16 livestream link https://t.co/3oOGpnPqEC
-https://x.com/SawyerMerritt/status/2134712071551893739
