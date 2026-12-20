@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-20T11:45:05.626Z
+Updated: 2026-12-20T12:00:05.675Z
 
 Analysis
 Topic: Next few hours only. Two Bitcoin claim posts from @pete_rizzo_ and a separate Tesla app note from @SawyerMerritt. All supplied posts are dated 2026-12-20.
@@ -21,15 +21,15 @@ https://x.com/pete_rizzo_/status/2134445042228142583
 WORLD'S RICHEST MAN ELON MUSK SAYS #BITCOIN WILL NEVER BE DESTROYED BY QUANTUM COMPUTERS  “YOU DON'T NEED TO WORRY”  ABSOLUTELY BULLISH 🚀
 https://x.com/pete_rizzo_/status/2134472604862038312
 
-@pete_rizzo_ 2026-12-20 06:30 views=10273
+@pete_rizzo_ 2026-12-20 06:30 views=10438
 JUST IN: OVER 6,000 QUANTUM-SAFE #BITCOIN TRANSACTIONS HAVE NOW BEEN CONFIRMED ON THE BLOCKCHAIN   NO SOFT FORK OR UPGRADE REQUIRED  THE FUD IS FADING  THIS DIP IS TEMPORARY. JUST HODL ✊🔥
 https://x.com/pete_rizzo_/status/2134536777499033954
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-20 03:49Z views=59836
+@SawyerMerritt 2026-12-20 03:49Z views=60534
 Tesla has released a new app update with “Cybercab support” 👀 https://t.co/6B7JIUH5B4
 https://x.com/SawyerMerritt/status/2134496398334918823
 
-@SawyerMerritt 2026-12-20 03:40Z views=49026
+@SawyerMerritt 2026-12-20 03:40Z views=49500
 Here's what the Cybercab will look like in your Tesla app after you take delivery. Looks great
 https://x.com/SawyerMerritt/status/2134494075071967587
