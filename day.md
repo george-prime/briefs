@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-20T03:30:06.345Z
+Updated: 2026-12-20T03:45:05.440Z
 
 Analysis
 
@@ -28,4 +28,6 @@ Bitcoin viral originals since 2026-12-20, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@Teslarati 2026-12-20 03:44Z views=0
+What pulling up to Disney World with Tesla Reality View looks like https://t.co/sNxqMSTBj3
+https://x.com/Teslarati/status/2134495231886205411
