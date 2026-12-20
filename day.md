@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-20T17:00:06.299Z
+Updated: 2026-12-20T17:15:06.084Z
 
 Analysis
 Topic
@@ -24,11 +24,11 @@ Does the reported Strategy buy already cover the hinted announcement, or is anot
 
 Viral posts:
 Bitcoin viral originals since 2026-12-20, views at least 8000:
-@BitcoinMagazine 2026-12-20 12:59 views=44731
+@BitcoinMagazine 2026-12-20 12:59 views=45578
 JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀      "An orange dot for Christmas."
 https://x.com/BitcoinMagazine/status/2134634833661792580
 
-@BitcoinMagazine 2026-12-20 14:00 views=38174
+@BitcoinMagazine 2026-12-20 14:00 views=38285
 JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀    "Stacking more." 🚀
 https://x.com/BitcoinMagazine/status/2134650103793135819
 
@@ -36,7 +36,7 @@ https://x.com/BitcoinMagazine/status/2134650103793135819
 y^2=x^3+ax+b mod p
 https://x.com/adam3us/status/2134631683110453491
 
-@pete_rizzo_ 2026-12-20 10:55 views=17068
+@pete_rizzo_ 2026-12-20 10:55 views=17283
 🇧🇹 THE KING OF BHUTAN OFFICIALLY SIGNS A NEW ROYAL DECREE CREATING A NEW CENTRAL BANK THAT CAN HOLD #BITCOIN  NATIONS ARE BUILDING BTC INTO THE FABRIC OF THEIR MONETARY SYSTEM  TOTAL GLOBAL ADOPTION. IT'S COMING 🚀
 https://x.com/pete_rizzo_/status/2134603467637276780
 
@@ -48,47 +48,47 @@ https://x.com/pete_rizzo_/status/2134445042228142583
 WORLD'S RICHEST MAN ELON MUSK SAYS #BITCOIN WILL NEVER BE DESTROYED BY QUANTUM COMPUTERS  “YOU DON'T NEED TO WORRY”  ABSOLUTELY BULLISH 🚀
 https://x.com/pete_rizzo_/status/2134472604862038312
 
-@pete_rizzo_ 2026-12-20 12:54 views=14148
+@pete_rizzo_ 2026-12-20 12:54 views=14482
 BREAKING: BILLIONAIRE MICHAEL SAYLOR JUST ANNOUNCED STRATEGY IS BUYING MORE #BITCOIN   THE ENTIRE WORLD IS FUDDING BTC AND HE JUST KEEPS BUYING RELENTLESSLY   RIP BEARS 🚀
 https://x.com/pete_rizzo_/status/2134633514737778699
 
-@pete_rizzo_ 2026-12-20 06:30 views=13948
+@pete_rizzo_ 2026-12-20 06:30 views=14119
 JUST IN: OVER 6,000 QUANTUM-SAFE #BITCOIN TRANSACTIONS HAVE NOW BEEN CONFIRMED ON THE BLOCKCHAIN   NO SOFT FORK OR UPGRADE REQUIRED  THE FUD IS FADING  THIS DIP IS TEMPORARY. JUST HODL ✊🔥
 https://x.com/pete_rizzo_/status/2134536777499033954
 
-@pete_rizzo_ 2026-12-20 08:25 views=11842
+@pete_rizzo_ 2026-12-20 08:25 views=11989
 CYPHERPUNK LEGEND ADAM BACK ABSOLUTELY DESTROYED #BITCOIN QUANTUM FUD LIVE ON BLOOMBERG  ⚡ QUANTUM COMPUTERS ARE “EXTREMELY BASIC”  ⚡ WE STILL HAVE “A DECADE” TO PREPARE  DON’T BELIEVE THE FUD. HODL 🚀
 https://x.com/pete_rizzo_/status/2134565718439944351
 
-@pete_rizzo_ 2026-12-20 13:41 views=10762
+@pete_rizzo_ 2026-12-20 13:41 views=11069
 BREAKING: $1 BILLION STRIVE JUST ANNOUNCED IT IS BUYING EVEN MORE #BITCOIN   THE 2nd LARGEST GLOBAL TREASURY IS BUYING THE FEAR  BOTTOM IS IN 🚀
 https://x.com/pete_rizzo_/status/2134645353127501843
 
-@blocktrainer 2026-12-20 13:25 views=8633
+@blocktrainer 2026-12-20 13:25 views=8965
 Die Upgrade-Vorschläge wurden überarbeitet und eine zeitnahe Aktivierung erscheint möglich. 🔥  Doch reicht das? @Polymarket zeigt hohe Wahrscheinlichkeiten für einen baldigen Bruch von Bitcoins secp256k1. 😳  Heute um 20:
 https://x.com/blocktrainer/status/2134641401644065087
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-20 15:56Z views=159463
+@SawyerMerritt 2026-12-20 15:56Z views=184968
 Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production to include Cybercab in 2029, plant manager André Thierig said. "I'm fairly certain that a substantial four-digit number of additional employees will be needed." The factory
 https://x.com/SawyerMerritt/status/2134679364352512475
 
-@SawyerMerritt 2026-12-20 03:49Z views=78234
+@SawyerMerritt 2026-12-20 03:49Z views=79072
 Tesla has released a new app update with “Cybercab support” 👀 https://t.co/6B7JIUH5B4
 https://x.com/SawyerMerritt/status/2134496398334918823
 
-@SawyerMerritt 2026-12-20 03:40Z views=61868
+@SawyerMerritt 2026-12-20 03:40Z views=62418
 Here's what the Cybercab will look like in your Tesla app after you take delivery. Looks great
 https://x.com/SawyerMerritt/status/2134494075071967587
 
-@SawyerMerritt 2026-12-20 16:13Z views=24474
+@SawyerMerritt 2026-12-20 16:13Z views=28695
 The International Business Times gave 10 reasons today to buy a Tesla Cybertruck before production ends at the end of Summer 2027: 1) A chance to own a piece of automotive history 2) Supercar acceleration in a pickup (0-60mph in 2.6s) 3) Serious towing capability (up to 11k lbs) https://t.co/ddOBREKrsg
 https://x.com/SawyerMerritt/status/2134683673228157382
 
-@Teslarati 2026-12-20 01:12Z views=14351
+@Teslarati 2026-12-20 01:12Z views=14426
 Elon added later that Starship could fly tomorrow on Sunday, but weather would have to trend in the right direction
 https://x.com/Teslarati/status/2134456929837822113
 
-@Teslarati 2026-12-20 03:44Z views=12597
+@Teslarati 2026-12-20 03:44Z views=12727
 What pulling up to Disney World with Tesla Reality View looks like https://t.co/sNxqMSTBj3
 https://x.com/Teslarati/status/2134495231886205411
