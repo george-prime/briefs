@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-20T05:15:06.209Z
+Updated: 2026-12-20T05:30:05.989Z
 
 Analysis
 
@@ -28,10 +28,14 @@ Bitcoin viral originals since 2026-12-20, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-20 03:49Z views=32966
+@SawyerMerritt 2026-12-20 03:49Z views=35007
 Tesla has released a new app update with “Cybercab support” 👀 https://t.co/6B7JIUH5B4
 https://x.com/SawyerMerritt/status/2134496398334918823
 
-@SawyerMerritt 2026-12-20 03:40Z views=28775
+@SawyerMerritt 2026-12-20 03:40Z views=30504
 Here's what the Cybercab will look like in your Tesla app after you take delivery. Looks great
 https://x.com/SawyerMerritt/status/2134494075071967587
+
+@Teslarati 2026-12-20 01:12Z views=8221
+Elon added later that Starship could fly tomorrow on Sunday, but weather would have to trend in the right direction
+https://x.com/Teslarati/status/2134456929837822113
