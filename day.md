@@ -1,15 +1,26 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-20T15:15:05.429Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-20T15:16:26.519Z
 
 Analysis
-Topic: Next few hours only. Two Bitcoin claim posts from @pete_rizzo_ and a separate Tesla app note from @SawyerMerritt. All supplied posts are dated 2026-12-20.
-Bitcoin: Rizzo writes that Grant Cardone told 3,000,000 YouTube followers his goal used to be owning 100,000 apartments and is now owning 10,000 Bitcoin, and that Cardone is buying every dip. Views 16,765. A later Rizzo post says Elon Musk said Bitcoin will never be destroyed by quantum computers and "you don't need to worry." Views 14,627. Rizzo calls that bullish. Reported in those posts, not verified.
-Tesla: Merritt says Tesla released an app update with Cybercab support. Views 44,787. He also posts what Cybercab will look like in the Tesla app after delivery. Views 38,167. Keep this off the Bitcoin note.
-What lasts: The 10,000 Bitcoin goal and the quantum line, only if the original remarks show up. Cybercab support in the app, only if users can actually see it.
-What is noise: Bullish labels, dip-buying color with no buys shown, and "looks great" on a screenshot.
-Open questions: Is the Cardone line on a real YouTube video, and are any buys shown? Did Musk say the quantum line, and where? Is Cybercab support live for users now, or only a preview?
+Topic
+Next hours only. Reported Saylor Bitcoin claims, plus a separate Tesla app note. Claims in the posts are not verified here.
+
+Bitcoin
+BitcoinMagazine (12:59) reports Michael Saylor hints at another Bitcoin announcement tomorrow: "An orange dot for Christmas." Pete Rizzo (12:54) reports Saylor announced Strategy is buying more Bitcoin. Both are same-day claims, not proof. Adam Back posted only y^2=x^3+ax+b mod p. Rizzo also reports Cardone's goal is now 10,000 Bitcoin and that he is buying dips, a Bhutan royal decree for a central bank that can hold Bitcoin, Musk saying Bitcoin will not be destroyed by quantum computers ("You don't need to worry"), over 6,000 quantum-safe Bitcoin transactions with no soft fork, and Back on Bloomberg calling quantum computers "extremely basic" with "a decade" to prepare.
+
+Tesla
+Separate from Bitcoin. Sawyer Merritt reports a Tesla app update with "Cybercab support" and how a Cybercab looks in the app after delivery. The posts give no price or delivery figure.
+
+What lasts
+The near Bitcoin item is the reported hint and the reported Strategy buy. Neither is confirmed here. The Tesla note is an app change, not a Bitcoin fact.
+
+What is noise
+Quantum argument posts, adoption slogans, and a stated personal buy goal. None of that settles the next hours.
+
+Open questions
+Does the reported Strategy buy already cover the hinted announcement, or is another post still expected? What, if anything, is posted in the next hours? Is Cybercab support only an image in the app?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-20, views at least 8000:
@@ -53,7 +64,3 @@ https://x.com/SawyerMerritt/status/2134496398334918823
 @SawyerMerritt 2026-12-20 03:40Z views=57764
 Here's what the Cybercab will look like in your Tesla app after you take delivery. Looks great
 https://x.com/SawyerMerritt/status/2134494075071967587
-
-@DriveTeslaca 2026-12-19 23:15Z views=8841
-2027 Jaecoo ET reservations in Canada open with a refundable $100 deposit https://t.co/0rODB2hQoe
-https://x.com/DriveTeslaca/status/2134427461752590464
