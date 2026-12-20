@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-20 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-20T11:15:05.676Z
+Updated: 2026-12-20T11:30:05.460Z
 
 Analysis
 Topic: Next few hours only. Two Bitcoin claim posts from @pete_rizzo_ and a separate Tesla app note from @SawyerMerritt. All supplied posts are dated 2026-12-20.
@@ -21,15 +21,23 @@ https://x.com/pete_rizzo_/status/2134445042228142583
 WORLD'S RICHEST MAN ELON MUSK SAYS #BITCOIN WILL NEVER BE DESTROYED BY QUANTUM COMPUTERS  “YOU DON'T NEED TO WORRY”  ABSOLUTELY BULLISH 🚀
 https://x.com/pete_rizzo_/status/2134472604862038312
 
-@pete_rizzo_ 2026-12-20 06:30 views=9882
+@pete_rizzo_ 2026-12-20 06:30 views=10085
 JUST IN: OVER 6,000 QUANTUM-SAFE #BITCOIN TRANSACTIONS HAVE NOW BEEN CONFIRMED ON THE BLOCKCHAIN   NO SOFT FORK OR UPGRADE REQUIRED  THE FUD IS FADING  THIS DIP IS TEMPORARY. JUST HODL ✊🔥
 https://x.com/pete_rizzo_/status/2134536777499033954
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-20 03:49Z views=58505
+@SawyerMerritt 2026-12-20 03:49Z views=59177
 Tesla has released a new app update with “Cybercab support” 👀 https://t.co/6B7JIUH5B4
 https://x.com/SawyerMerritt/status/2134496398334918823
 
-@SawyerMerritt 2026-12-20 03:40Z views=48059
+@SawyerMerritt 2026-12-20 03:40Z views=48525
 Here's what the Cybercab will look like in your Tesla app after you take delivery. Looks great
 https://x.com/SawyerMerritt/status/2134494075071967587
+
+@Teslarati 2026-12-20 01:12Z views=11212
+Elon added later that Starship could fly tomorrow on Sunday, but weather would have to trend in the right direction
+https://x.com/Teslarati/status/2134456929837822113
+
+@Teslarati 2026-12-20 03:44Z views=8897
+What pulling up to Disney World with Tesla Reality View looks like https://t.co/sNxqMSTBj3
+https://x.com/Teslarati/status/2134495231886205411
