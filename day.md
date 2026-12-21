@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-21T02:45:05.371Z
+Updated: 2026-12-21T03:00:05.629Z
 
 Analysis
 Topic
@@ -27,6 +27,6 @@ Bitcoin viral originals since 2026-12-21, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=32289
+@SawyerMerritt 2026-12-21 00:08Z views=33282
 Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
 https://x.com/SawyerMerritt/status/2134803257625067830
