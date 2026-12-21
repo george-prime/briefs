@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-21T07:56:00.892Z
+Updated: 2026-12-21T07:58:40.142Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -25,7 +25,7 @@ Tesla watched accounts, originals since then. Views at least 8000, or views unkn
 None.
 
 Reply candidates since 2026-12-21 (1):
-@natbrunell 2026-12-21 05:48 reply_candidate views=7043
+@natbrunell 2026-12-21 05:48 reply_candidate views=7115
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
@@ -46,3 +46,25 @@ https://x.com/BitcoinMagazine/status/2134830488917254368
 @pete_rizzo_ 2026-12-21 01:30 views=6792
 JUST IN: NEARLY 1,000 CODERS ARE NOW REVIEWING #BITCOIN'S NEXT POST QUANTUM UPGRADE SHRINCS   AN ANONYMOUS ARMY HAS MADE NEARLY 100,000 PULL REQUESTS AND 200,000 COMMITS   WE ARE M
 https://x.com/pete_rizzo_/status/2134823913783763190
+
+Viral hooks detected:
+
+1. Ein oder zwei Zeilen, Frage am Ende
+Beispiel: https://x.com/100xdump/status/2130302169031254131
+Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
+Wie es funktioniert: Eine Behauptung, dann eine Frage mit zwei Seiten. Keine Liste, kein Bild, kein Link. Der Leser muss sich entscheiden.
+
+2. Foto, Text nur als Rahmen
+Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
+Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https:
+Wie es funktioniert: Das Bild trägt den Post. Der Text nennt nur, was man sehen soll.
+
+3. Mehrere Zeilen, konkrete Frage
+Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
+Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
+Wie es funktioniert: Erst die Lage, dann die Frage. Keine Liste, keine Medien. Am Ende werden ein paar Accounts angesprochen.
+
+4. Kurzer Satz über einem Quote
+Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
+Text: Buy/Work to get Bitcoin
+Wie es funktioniert: Eine Zeile eigene Meinung. Der zitierte Post liefert den Kontext.
