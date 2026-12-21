@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-21T06:30:05.447Z
+Updated: 2026-12-21T06:45:05.373Z
 
 Analysis
 Topic
@@ -33,6 +33,4 @@ Altcoins were always an arbitrage on Bitcoin's trend, using regulatory and infor
 https://x.com/jackmallers/status/2134855762098749559
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@TeslaNerdDE 2026-12-21 06:30Z views=0
-🇪🇺 TAD News der Woche 🗓️ Was für eine Woche, Brüssel hat Ja gesagt und jetzt beginnt das Warten 👇 🗳️ Historisches Ja in Brüssel Am 15. Dezember haben die EU Staaten 🇪🇺 im TCMV für TAD gestimmt 🔥 Laut dem offiziellen Abstimmungsblatt waren 22 Länder dafür, kein einziges https://t.co/J6Tq2NVHHK
-https://x.com/TeslaNerdDE/status/2134899168250581111
+None.
