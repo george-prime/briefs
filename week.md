@@ -1,32 +1,26 @@
 Week Brief
 Window start: 2026-12-21 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-21T15:15:10.185Z
+Horizon: Medium term. What has stayed loud this week. One day is not a trend.
+Updated: 2026-12-21T15:17:52.000Z
 
 Analysis
 Topic
-Quantum risk and opt-in post-quantum tools stayed loud in Bitcoin posts from Dec 14 to Dec 16. Tesla posts in the same window were autonomy, plus one factory claim. Kept separate.
+Supplied posts are all 2026-12-21. One day is not a week and not a medium-term trend. Loudest Bitcoin items are a Strategy buy print, quantum exposure headlines, and "Bitcoin was the signal" lines.
 
 Bitcoin
-Bitcoin Magazine and Pete Rizzo reported Bill Gates claiming AI could break Bitcoin's cryptography. They set that beside reported Microsoft software flaws and said no bitcoin was hacked. That pairing is their claim, not a check.
-
-Reported responses, unverified here: David Chaum released Q-Proof, described as an open-source tool to tie bitcoin to a post-quantum shadow key with no fork. Ben Fisch said anyone can add a quantum-safe second lock today with no change to Bitcoin's rules. Peter Rizun demoed a post-quantum wallet on a $5 chip that signs in a fraction of a second and recovers from a 12-word seed. Bitcoin Magazine said proposed scheme SHRINCS is being stress-tested by over 500 contributors using AI agents, with 1,192 findings accepted.
-
-Lyn Alden was reported against freezing Satoshi's coins in a quantum upgrade. She said Bitcoin is a digital commodity, and that freezing starts to look more like a digital equity.
-
-Strategy and Saylor posted the same note: 500 BTC bought, 853,500 BTC held as of Dec 13, 2026, and $4.5B of USD assets. They also reported a $307M securities repurchase and a $1B increase to that program. One update, posted twice. Pompliano said AI makes scarcity more valuable, and grouped Bitcoin with gold and land because the money printer will not stop. Opinion only.
+Saylor and Strategy report buying 1,500 BTC and repurchasing $328M of STRC. They report 855,000 BTC and $4.7B of USD assets as of 12/20/26. Saylor's post is the top view count here, 174,729. Bitcoin Magazine reports that buy as $68.3 million. The same account reports quantum-exposed supply down a record 1.56 million BTC in a month, with 5.61 million BTC (27.9% of supply) still exposed, and reports Bitwise saying markets now price a post-quantum upgrade by 2027. Excellion says Satoshi is not going to move the coins. Armstrong is reported calling most tokens noise and speculation, putting Bitcoin first, and saying that phase is over. Mallers and Brunell post the same signal line. Reported, not verified.
 
 Tesla
-Tesla posted Cybercab running errands and FSD Supervised watching from every angle. Sawyer Merritt reported Austin Uber drivers waiting longer as more riders pick autonomous vehicles, Miami Cybercab waits over an hour, and the Robotaxi app at number 1 in Travel on the US App Store. He reported supervised FSD miles crossing 19 billion, at 48 million miles a day. He also reported Giga Berlin Model Y output at 7,500 a week, the plant manager's stated maximum for this expansion stage. Reported, not verified.
+Separate. Sawyer Merritt reports Elon saying X will add an option to keep likes, replies, and reposts visible on the main feed, 55,645 views. He also reports Tesla Assisted Driving (FSD Supervised) approved in Switzerland, 13,696 views. Neither post makes a Bitcoin claim.
 
 What lasts
-The quantum cluster ran across days and accounts: a threat claim, no-fork tools, a cheap wallet, a signature stress test, and a fight over freezing coins. Opt-in tools versus a rule change is the part that can still matter later. On Tesla, autonomy posts repeated. Berlin is one quote.
+Only if it shows up again after this date. The posts that point past one day are the treasury print, dated as of 12/20/26, and the quantum thread: a claimed one-month drop and a cited 2027 upgrade. Same-day replies argue signature schemes and upgrade design. That is a debate, not a settled change.
 
 What is noise
-Gates plus a Microsoft hack contrast is a one-cycle dunk. The Strategy note is one buy, copied. Pompliano adds no new fact. A single just-in post is not a trend.
+Repeat headlines of the same 1,500 BTC buy. Slogan posts. A Satoshi line with no new evidence in the text. Breaking-list items under the viral original bar, including hype about debt simulations and coder counts. X feed settings and a Switzerland driving approval are not Bitcoin.
 
 Open questions
-Do Q-Proof, the second lock, and the $5 wallet stay voluntary? Who accepted the 1,192 SHRINCS findings, and what failed? If a quantum upgrade is proposed, is freezing Satoshi's coins still opposed, as Alden argued? Does 853,500 BTC matter more than a 500 BTC add? For Tesla, are Austin and Miami waits demand or local stories, and does 7,500 a week hold past this stage?
+Did exposed supply fall by 1.56 million BTC, and which coins moved? Is the 2027 line a Bitwise claim about pricing, or a schedule? Does Strategy keep buying and repurchasing, or is 12/21 one print? A reply says old coins moving would only prove they moved. This set does not answer that.
 
 Viral posts:
 Bitcoin viral originals since 2026-12-21, views at least 8000:
@@ -34,11 +28,11 @@ Bitcoin viral originals since 2026-12-21, views at least 8000:
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of
 https://x.com/saylor/status/2134998301967872127
 
-@Excellion 2026-12-21 09:33 views=55294
+@Excellion 2026-12-21 09:33 views=57236
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@Strategy 2026-12-21 13:03 views=46575
+@Strategy 2026-12-21 13:03 views=47013
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of
 https://x.com/Strategy/status/2134998254186381541
 
@@ -50,7 +44,7 @@ https://x.com/BitcoinMagazine/status/2134981645816185193
 JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says "most crypto tokens were noise and speculation" and puts Bitcoin first on what actually works 👀  "That phase is over."
 https://x.com/BitcoinMagazine/status/2134830488917254368
 
-@BitcoinMagazine 2026-12-21 13:05 views=32963
+@BitcoinMagazine 2026-12-21 13:05 views=33256
 JUST IN: Michael Saylor's Strategy buys 1,500 Bitcoin worth $68.3 million 🚀
 https://x.com/BitcoinMagazine/status/2134998659049857445
 
@@ -58,7 +52,7 @@ https://x.com/BitcoinMagazine/status/2134998659049857445
 Altcoins were always an arbitrage on Bitcoin's trend, using regulatory and informational gaps to recreate less accountable central banks that print money out of thin air for insiders.  Bitcoin was always the signal. Stay
 https://x.com/jackmallers/status/2134855762098749559
 
-@natbrunell 2026-12-21 05:48 views=19587
+@natbrunell 2026-12-21 05:48 views=19967
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
@@ -67,56 +61,52 @@ JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in
 https://x.com/BitcoinMagazine/status/2135008872477962305
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=55574
+@SawyerMerritt 2026-12-21 00:08Z views=55645
 Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
 https://x.com/SawyerMerritt/status/2134803257625067830
 
-@SawyerMerritt 2026-12-21 14:57Z views=12774
+@SawyerMerritt 2026-12-21 14:57Z views=13696
 Tesla has announced that Tesla Assisted Driving (FSD Supervised) has been approved in Switzerland. We're about to get some beautiful FSD scenery from local owners. https://t.co/HLlDWhHHYy
 https://x.com/SawyerMerritt/status/2135027000368624102
 
-@Teslarati 2026-12-21 00:29Z views=8405
-I made a Fantasy Football @bot today just to see what happens I won my weekly $5 Sunday league with my buddies @bot knows ball https://t.co/6IqPQwf5WS
-https://x.com/Teslarati/status/2134808420507410675
-
 Reply candidates since 2026-12-21 (19):
-@SimplyBitcoin 2026-12-21 14:55 reply_candidate views=1236
+@SimplyBitcoin 2026-12-21 14:55 reply_candidate views=1334
 Bitcoin developers are publicly arguing over how to protect your money. Good.  Imagine having this much visibility into the decisions your bank makes about your savings.  Dante exp
 https://x.com/SimplyBitcoin/status/2135026487178772679
 
-@Blockstream 2026-12-21 14:25 reply_candidate views=4541
+@Blockstream 2026-12-21 14:25 reply_candidate views=4630
 Lending, a DEX, clear signing: much of this year's Simplicity work was demoed on this call.
 https://x.com/Blockstream/status/2135018831646982303
 
-@lopp 2026-12-21 13:51 reply_candidate views=4063
+@lopp 2026-12-21 13:51 reply_candidate views=4104
 Full validation sync of rbitcoin v0.10.3 to block 980,000 took my benchmark machine 14 hours 57 minutes.
 https://x.com/lopp/status/2135010371970982212
 
-@BitBoxSwiss 2026-12-21 13:18 reply_candidate views=7007
+@BitBoxSwiss 2026-12-21 13:18 reply_candidate views=7104
 We are currently investigating a potential data breach with our fiat payment provider. With the help of affected people, we were able to narrow down the potential source of a recen
 https://x.com/BitBoxSwiss/status/2135001997031960752
 
-@Breez_Tech 2026-12-21 13:11 reply_candidate views=724
+@Breez_Tech 2026-12-21 13:11 reply_candidate views=732
 https://x.com/i/article/2134685690608685056
 https://x.com/Breez_Tech/status/2135000226100306069
 
-@blocktrainer 2026-12-21 13:07 reply_candidate views=5249
+@blocktrainer 2026-12-21 13:07 reply_candidate views=5268
 Strategy hat in der vergangenen Woche weitere 1.500 Bitcoin für 68,3 Mio. $ gekauft, zu 45.551 $ je BTC.  Das Unternehmen emittierte dafür MSTR-Stammaktien für 629,5 Mio. $ – 328,3
 https://x.com/blocktrainer/status/2134999281463665023
 
-@BitcoinMagazine 2026-12-21 13:05 reply_candidate views=33256
+@BitcoinMagazine 2026-12-21 13:05 reply_candidate views=33807
 JUST IN: Michael Saylor's Strategy buys 1,500 Bitcoin worth $68.3 million 🚀
 https://x.com/BitcoinMagazine/status/2134998659049857445
 
-@Strategy 2026-12-21 13:03 reply_candidate views=46575
+@Strategy 2026-12-21 13:03 reply_candidate views=47013
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
 https://x.com/Strategy/status/2134998254186381541
 
-@pete_rizzo_ 2026-12-21 13:02 reply_candidate views=7592
+@pete_rizzo_ 2026-12-21 13:02 reply_candidate views=7600
 BREAKING: MICHAEL SAYLOR'S STRATEGY JUST ANNOUNCED THEY BOUGHT 1,500 #BITCOIN WORTH OVER $68,000,000  THE ENTIRE WORLD IS TELLING HIM TO SELL BUT HE WON'T LISTEN  HE JUST CONTINUES
 https://x.com/pete_rizzo_/status/2134997910291194283
 
-@saifedean 2026-12-21 12:25 reply_candidate views=3877
+@saifedean 2026-12-21 12:25 reply_candidate views=3889
 Get top bitcoin books in high quality long-lasting hardcover, audiobook, or ebook with worldwide delivery and seamless checkout via Bitcoin (on-chain & Lightning) or fiat. Enjoy a 
 https://x.com/saifedean/status/2134988546154881431
 
@@ -140,7 +130,7 @@ https://x.com/darosior/status/2134957255317422506
 Satoshi's coins moving would not prove anything other than that they have been moved.
 https://x.com/knutsvanholm/status/2134953460470599698
 
-@Excellion 2026-12-21 09:33 reply_candidate views=55294
+@Excellion 2026-12-21 09:33 reply_candidate views=57236
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
@@ -152,7 +142,7 @@ https://x.com/relai_app/status/2134923973720719775
 Can I dare to dream that the shitcoin era may finally be mostly behind us?  "Crypto" now finally means discussing security of Bitcoin's signature schemes.  "Token" now finally mean
 https://x.com/giacomozucco/status/2134909930217832732
 
-@natbrunell 2026-12-21 05:48 reply_candidate views=19587
+@natbrunell 2026-12-21 05:48 reply_candidate views=19967
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
@@ -161,7 +151,7 @@ Highlights since 2026-12-21, every original at 8000 views or more (9):
 JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀  "... this tangible progress should gradually remove the q
 https://x.com/BitcoinMagazine/status/2135008872477962305
 
-@BitcoinMagazine 2026-12-21 13:05 views=33256
+@BitcoinMagazine 2026-12-21 13:05 views=33807
 JUST IN: Michael Saylor's Strategy buys 1,500 Bitcoin worth $68.3 million 🚀
 https://x.com/BitcoinMagazine/status/2134998659049857445
 
@@ -169,7 +159,7 @@ https://x.com/BitcoinMagazine/status/2134998659049857445
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
 https://x.com/saylor/status/2134998301967872127
 
-@Strategy 2026-12-21 13:03 views=46575
+@Strategy 2026-12-21 13:03 views=47013
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
 https://x.com/Strategy/status/2134998254186381541
 
@@ -177,11 +167,11 @@ https://x.com/Strategy/status/2134998254186381541
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
-@Excellion 2026-12-21 09:33 views=55294
+@Excellion 2026-12-21 09:33 views=57236
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@natbrunell 2026-12-21 05:48 views=19587
+@natbrunell 2026-12-21 05:48 views=19967
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
@@ -198,11 +188,11 @@ Breaking since 2026-12-21 (9):
 JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀  "... this tangible progress should gradually remove the q
 https://x.com/BitcoinMagazine/status/2135008872477962305
 
-@BitcoinMagazine 2026-12-21 13:05 views=33256
+@BitcoinMagazine 2026-12-21 13:05 views=33807
 JUST IN: Michael Saylor's Strategy buys 1,500 Bitcoin worth $68.3 million 🚀
 https://x.com/BitcoinMagazine/status/2134998659049857445
 
-@pete_rizzo_ 2026-12-21 13:02 views=7592
+@pete_rizzo_ 2026-12-21 13:02 views=7600
 BREAKING: MICHAEL SAYLOR'S STRATEGY JUST ANNOUNCED THEY BOUGHT 1,500 #BITCOIN WORTH OVER $68,000,000  THE ENTIRE WORLD IS TELLING HIM TO SELL BUT HE WON'T LISTEN  HE JUST CONTINUES
 https://x.com/pete_rizzo_/status/2134997910291194283
 
