@@ -189,7 +189,8 @@ Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our 
 https://x.com/Strategy/status/2132461243634008159
 
 @BitcoinMagazine 2026-12-14 11:51 views=191231
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @100trillionUSD 2026-12-06 15:36 views=184673
@@ -565,7 +566,10 @@ JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but 
 https://x.com/BitcoinMagazine/status/2130687726211252236
 
 @BitcoinMagazine 2026-12-20 20:06 views=73595
-JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance  "There is no reason to rush post-qu
+JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements
+• No hard forks
+• No forcing anyone to move coins
+• Upgrades as insurance  "There is no reason to rush post-qu
 https://x.com/BitcoinMagazine/status/2134742161702949027
 
 @DocumentingBTC 2026-12-11 15:19 views=73297
