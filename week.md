@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-21T08:00:11.048Z
+Updated: 2026-12-21T08:15:10.581Z
 
 Analysis
 Topic
@@ -39,12 +39,12 @@ Altcoins were always an arbitrage on Bitcoin's trend, using regulatory and infor
 https://x.com/jackmallers/status/2134855762098749559
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=45041
+@SawyerMerritt 2026-12-21 00:08Z views=45448
 Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
 https://x.com/SawyerMerritt/status/2134803257625067830
 
 Reply candidates since 2026-12-21 (1):
-@natbrunell 2026-12-21 05:48 reply_candidate views=7192
+@natbrunell 2026-12-21 05:48 reply_candidate views=7624
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
