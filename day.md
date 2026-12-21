@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-21 Europe/Zurich
-Horizon: Short term. What matters in the next hours. Ignore last month.
-Updated: 2026-12-21T07:15:45.612Z
+Horizon: Short term. What matters in the next hours.
+Updated: 2026-12-21T07:30:05.496Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -22,6 +22,4 @@ Altcoins were always an arbitrage on Bitcoin's trend, using regulatory and infor
 https://x.com/jackmallers/status/2134855762098749559
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=43815
-Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
-https://x.com/SawyerMerritt/status/2134803257625067830
+None.
