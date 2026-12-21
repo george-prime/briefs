@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-21T13:15:11.297Z
+Updated: 2026-12-21T13:30:11.815Z
 
 Analysis
 Topic
@@ -34,11 +34,11 @@ Bitcoin viral originals since 2026-12-21, views at least 8000:
 JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says "most crypto tokens were noise and speculation" and puts Bitcoin first on what actually works 👀  "That phase is over."
 https://x.com/BitcoinMagazine/status/2134830488917254368
 
-@Excellion 2026-12-21 09:33 views=37253
+@Excellion 2026-12-21 09:33 views=39675
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@BitcoinMagazine 2026-12-21 11:57 views=31904
+@BitcoinMagazine 2026-12-21 11:57 views=34054
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
@@ -46,62 +46,66 @@ https://x.com/BitcoinMagazine/status/2134981645816185193
 Altcoins were always an arbitrage on Bitcoin's trend, using regulatory and informational gaps to recreate less accountable central banks that print money out of thin air for insiders.  Bitcoin was always the signal. Stay
 https://x.com/jackmallers/status/2134855762098749559
 
-@natbrunell 2026-12-21 05:48 views=16003
+@natbrunell 2026-12-21 05:48 views=16577
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=52301
+@SawyerMerritt 2026-12-21 00:08Z views=52717
 Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
 https://x.com/SawyerMerritt/status/2134803257625067830
 
-@Teslarati 2026-12-21 00:29Z views=8082
+@Teslarati 2026-12-21 00:29Z views=8129
 I made a Fantasy Football @bot today just to see what happens I won my weekly $5 Sunday league with my buddies @bot knows ball https://t.co/6IqPQwf5WS
 https://x.com/Teslarati/status/2134808420507410675
 
-Reply candidates since 2026-12-21 (8):
-@BitcoinMagazine 2026-12-21 11:57 reply_candidate views=31904
+Reply candidates since 2026-12-21 (9):
+@SimplyBitcoin 2026-12-21 12:05 reply_candidate views=2405
+The hardest part of being a Bitcoiner is discovering that most people who ask you about Bitcoin actually only wanted a 30-second answer. 😂
+https://x.com/SimplyBitcoin/status/2134983549799280774
+
+@BitcoinMagazine 2026-12-21 11:57 reply_candidate views=34054
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
-@BitcoinErrorLog 2026-12-21 10:54 reply_candidate views=488
+@BitcoinErrorLog 2026-12-21 10:54 reply_candidate views=511
 OSSIFICATION is a red herring.  It is too specific to use on every topic like this.  Yes, live software changes over time naturally, but no one is arguing against that. Such issues
 https://x.com/BitcoinErrorLog/status/2134965671385514402
 
-@darosior 2026-12-21 10:20 reply_candidate views=4580
+@darosior 2026-12-21 10:20 reply_candidate views=4740
 The latest talking point of standalone-256k1 advocates really works against their position.  If 256k1 does end up broken, a P2MR output type that obscures how much reliance on 256k
 https://x.com/darosior/status/2134957255317422506
 
-@knutsvanholm 2026-12-21 10:05 reply_candidate views=3669
+@knutsvanholm 2026-12-21 10:05 reply_candidate views=3855
 Satoshi's coins moving would not prove anything other than that they have been moved.
 https://x.com/knutsvanholm/status/2134953460470599698
 
-@Excellion 2026-12-21 09:33 reply_candidate views=37253
+@Excellion 2026-12-21 09:33 reply_candidate views=39675
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@relai_app 2026-12-21 08:08 reply_candidate views=1655
+@relai_app 2026-12-21 08:08 reply_candidate views=1695
 Don't give your bitcoin to banks.
 https://x.com/relai_app/status/2134923973720719775
 
-@giacomozucco 2026-12-21 07:12 reply_candidate views=3343
+@giacomozucco 2026-12-21 07:12 reply_candidate views=3466
 Can I dare to dream that the shitcoin era may finally be mostly behind us?  "Crypto" now finally means discussing security of Bitcoin's signature schemes.  "Token" now finally mean
 https://x.com/giacomozucco/status/2134909930217832732
 
-@natbrunell 2026-12-21 05:48 reply_candidate views=16003
+@natbrunell 2026-12-21 05:48 reply_candidate views=16577
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
 Highlights since 2026-12-21, every original at 8000 views or more (5):
-@BitcoinMagazine 2026-12-21 11:57 views=31904
+@BitcoinMagazine 2026-12-21 11:57 views=34054
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
-@Excellion 2026-12-21 09:33 views=37253
+@Excellion 2026-12-21 09:33 views=39675
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@natbrunell 2026-12-21 05:48 views=16003
+@natbrunell 2026-12-21 05:48 views=16577
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
@@ -114,7 +118,7 @@ JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says "most crypto tokens were noi
 https://x.com/BitcoinMagazine/status/2134830488917254368
 
 Breaking since 2026-12-21 (6):
-@BitcoinMagazine 2026-12-21 11:57 views=31904
+@BitcoinMagazine 2026-12-21 11:57 views=34054
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
