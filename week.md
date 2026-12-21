@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-21T03:00:10.148Z
+Updated: 2026-12-21T03:15:02.638Z
 
 Analysis
 Topic
@@ -33,6 +33,4 @@ Bitcoin viral originals since 2026-12-21, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=33282
-Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
-https://x.com/SawyerMerritt/status/2134803257625067830
+None.
