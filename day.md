@@ -1,26 +1,15 @@
 Day Brief
 Window start: 2026-12-21 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-21T07:15:06.133Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-21T07:15:45.612Z
 
 Analysis
-Topic
-Next hours only. Reported Saylor Bitcoin claims, plus a separate Tesla app note. Claims in the posts are not verified here.
-
-Bitcoin
-BitcoinMagazine (12:59) reports Michael Saylor hints at another Bitcoin announcement tomorrow: "An orange dot for Christmas." Pete Rizzo (12:54) reports Saylor announced Strategy is buying more Bitcoin. Both are same-day claims, not proof. Adam Back posted only y^2=x^3+ax+b mod p. Rizzo also reports Cardone's goal is now 10,000 Bitcoin and that he is buying dips, a Bhutan royal decree for a central bank that can hold Bitcoin, Musk saying Bitcoin will not be destroyed by quantum computers ("You don't need to worry"), over 6,000 quantum-safe Bitcoin transactions with no soft fork, and Back on Bloomberg calling quantum computers "extremely basic" with "a decade" to prepare.
-
-Tesla
-Separate from Bitcoin. Sawyer Merritt reports a Tesla app update with "Cybercab support" and how a Cybercab looks in the app after delivery. The posts give no price or delivery figure.
-
-What lasts
-The near Bitcoin item is the reported hint and the reported Strategy buy. Neither is confirmed here. The Tesla note is an app change, not a Bitcoin fact.
-
-What is noise
-Quantum argument posts, adoption slogans, and a stated personal buy goal. None of that settles the next hours.
-
-Open questions
-Does the reported Strategy buy already cover the hinted announcement, or is another post still expected? What, if anything, is posted in the next hours? Is Cybercab support only an image in the app?
+Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
+Bitcoin: Bitcoin Magazine (43,015 views, 01:57) reports Coinbase CEO Brian Armstrong said "most crypto tokens were noise and speculation," put Bitcoin first on what actually works, and said "That phase is over." Jack Mallers (26,195 views, 03:37) says non-Bitcoin tokens were an arbitrage on Bitcoin's trend, using regulatory and informational gaps to recreate less accountable central banks that print money out of thin air for insiders, and that Bitcoin was the signal. Both claims are reported, not verified.
+Tesla: Sawyer Merritt (43,815 views, 00:08Z) reports Elon says X will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts). No vehicle, energy, or market claim in that post. Reported, not verified.
+What lasts: Two Bitcoin posts, about two hours apart, carry the same reported split: Bitcoin as the signal, other tokens as the fade. That is the line in circulation now.
+What is noise: Neither Bitcoin post is a checked transcript, a proof, a price, or a new rule. The X metrics note is a feed option, not a Tesla operating update.
+Open questions: Is there an Armstrong source beyond the magazine post? Is Mallers closing a phase or restating a view? Does the metrics option appear in the next hours, and does it change how these posts are read?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-21, views at least 8000:
