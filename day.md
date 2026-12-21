@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-21T13:45:06.515Z
+Updated: 2026-12-21T14:00:06.366Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -13,15 +13,19 @@ Open questions: Is there an Armstrong source beyond the magazine post? Is Maller
 
 Viral posts:
 Bitcoin viral originals since 2026-12-21, views at least 8000:
+@saylor 2026-12-21 13:03 views=174729
+Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of
+https://x.com/saylor/status/2134998301967872127
+
+@Excellion 2026-12-21 09:33 views=44732
+Told you guys, Satoshi isn't going to move them!
+https://x.com/Excellion/status/2134945438826655780
+
 @BitcoinMagazine 2026-12-21 01:57 views=43015
 JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says "most crypto tokens were noise and speculation" and puts Bitcoin first on what actually works 👀  "That phase is over."
 https://x.com/BitcoinMagazine/status/2134830488917254368
 
-@Excellion 2026-12-21 09:33 views=42275
-Told you guys, Satoshi isn't going to move them!
-https://x.com/Excellion/status/2134945438826655780
-
-@BitcoinMagazine 2026-12-21 11:57 views=35783
+@BitcoinMagazine 2026-12-21 11:57 views=37436
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
@@ -29,70 +33,90 @@ https://x.com/BitcoinMagazine/status/2134981645816185193
 Altcoins were always an arbitrage on Bitcoin's trend, using regulatory and informational gaps to recreate less accountable central banks that print money out of thin air for insiders.  Bitcoin was always the signal. Stay
 https://x.com/jackmallers/status/2134855762098749559
 
-@natbrunell 2026-12-21 05:48 views=17109
+@Strategy 2026-12-21 13:03 views=23560
+Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of
+https://x.com/Strategy/status/2134998254186381541
+
+@natbrunell 2026-12-21 05:48 views=17580
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=53175
+@SawyerMerritt 2026-12-21 00:08Z views=53590
 Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
 https://x.com/SawyerMerritt/status/2134803257625067830
 
-@Teslarati 2026-12-21 00:29Z views=8182
+@Teslarati 2026-12-21 00:29Z views=8222
 I made a Fantasy Football @bot today just to see what happens I won my weekly $5 Sunday league with my buddies @bot knows ball https://t.co/6IqPQwf5WS
 https://x.com/Teslarati/status/2134808420507410675
 
-Reply candidates since 2026-12-21 (10):
-@TheBitcoinConf 2026-12-21 13:29 reply_candidate views=2718
-ADAM BACK SAYS HE BELIEVES SATOSHI WILL MOVE HIS #BITCOIN:  "I THINK HE'LL MOVE THEM :) LET'S SEE..." 👀  DO YOU THINK SATOSHI'S COINS WILL MOVE? 🟠
-https://x.com/TheBitcoinConf/status/2135004663103529371
+Reply candidates since 2026-12-21 (12):
+@blocktrainer 2026-12-21 13:07 reply_candidate views=3476
+Strategy hat in der vergangenen Woche weitere 1.500 Bitcoin für 68,3 Mio. $ gekauft, zu 45.551 $ je BTC.  Das Unternehmen emittierte dafür MSTR-Stammaktien für 629,5 Mio. $ – 328,3
+https://x.com/blocktrainer/status/2134999281463665023
 
-@SimplyBitcoin 2026-12-21 12:05 reply_candidate views=2613
+@Strategy 2026-12-21 13:03 reply_candidate views=23560
+Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
+https://x.com/Strategy/status/2134998254186381541
+
+@pete_rizzo_ 2026-12-21 13:02 reply_candidate views=5154
+BREAKING: MICHAEL SAYLOR'S STRATEGY JUST ANNOUNCED THEY BOUGHT 1,500 #BITCOIN WORTH OVER $68,000,000  THE ENTIRE WORLD IS TELLING HIM TO SELL BUT HE WON'T LISTEN  HE JUST CONTINUES
+https://x.com/pete_rizzo_/status/2134997910291194283
+
+@SimplyBitcoin 2026-12-21 12:05 reply_candidate views=2793
 The hardest part of being a Bitcoiner is discovering that most people who ask you about Bitcoin actually only wanted a 30-second answer. 😂
 https://x.com/SimplyBitcoin/status/2134983549799280774
 
-@BitcoinMagazine 2026-12-21 11:57 reply_candidate views=35783
+@BitcoinMagazine 2026-12-21 11:57 reply_candidate views=37643
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
-@BitcoinErrorLog 2026-12-21 10:54 reply_candidate views=538
+@BitcoinErrorLog 2026-12-21 10:54 reply_candidate views=570
 OSSIFICATION is a red herring.  It is too specific to use on every topic like this.  Yes, live software changes over time naturally, but no one is arguing against that. Such issues
 https://x.com/BitcoinErrorLog/status/2134965671385514402
 
-@darosior 2026-12-21 10:20 reply_candidate views=5394
+@darosior 2026-12-21 10:20 reply_candidate views=5856
 The latest talking point of standalone-256k1 advocates really works against their position.  If 256k1 does end up broken, a P2MR output type that obscures how much reliance on 256k
 https://x.com/darosior/status/2134957255317422506
 
-@knutsvanholm 2026-12-21 10:05 reply_candidate views=4027
+@knutsvanholm 2026-12-21 10:05 reply_candidate views=4199
 Satoshi's coins moving would not prove anything other than that they have been moved.
 https://x.com/knutsvanholm/status/2134953460470599698
 
-@Excellion 2026-12-21 09:33 reply_candidate views=42275
+@Excellion 2026-12-21 09:33 reply_candidate views=44732
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@relai_app 2026-12-21 08:08 reply_candidate views=1730
+@relai_app 2026-12-21 08:08 reply_candidate views=1752
 Don't give your bitcoin to banks.
 https://x.com/relai_app/status/2134923973720719775
 
-@giacomozucco 2026-12-21 07:12 reply_candidate views=3580
+@giacomozucco 2026-12-21 07:12 reply_candidate views=3665
 Can I dare to dream that the shitcoin era may finally be mostly behind us?  "Crypto" now finally means discussing security of Bitcoin's signature schemes.  "Token" now finally mean
 https://x.com/giacomozucco/status/2134909930217832732
 
-@natbrunell 2026-12-21 05:48 reply_candidate views=17109
+@natbrunell 2026-12-21 05:48 reply_candidate views=17580
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
-Highlights since 2026-12-21, every original at 8000 views or more (5):
-@BitcoinMagazine 2026-12-21 11:57 views=35783
+Highlights since 2026-12-21, every original at 8000 views or more (7):
+@saylor 2026-12-21 13:03 views=174729
+Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
+https://x.com/saylor/status/2134998301967872127
+
+@Strategy 2026-12-21 13:03 views=23560
+Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
+https://x.com/Strategy/status/2134998254186381541
+
+@BitcoinMagazine 2026-12-21 11:57 views=37643
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
-@Excellion 2026-12-21 09:33 views=42275
+@Excellion 2026-12-21 09:33 views=44732
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@natbrunell 2026-12-21 05:48 views=17109
+@natbrunell 2026-12-21 05:48 views=17580
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
@@ -104,8 +128,12 @@ https://x.com/jackmallers/status/2134855762098749559
 JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says "most crypto tokens were noise and speculation" and puts Bitcoin first on what actually works 👀  "That phase is over."
 https://x.com/BitcoinMagazine/status/2134830488917254368
 
-Breaking since 2026-12-21 (6):
-@BitcoinMagazine 2026-12-21 11:57 views=35783
+Breaking since 2026-12-21 (7):
+@pete_rizzo_ 2026-12-21 13:02 views=5154
+BREAKING: MICHAEL SAYLOR'S STRATEGY JUST ANNOUNCED THEY BOUGHT 1,500 #BITCOIN WORTH OVER $68,000,000  THE ENTIRE WORLD IS TELLING HIM TO SELL BUT HE WON'T LISTEN  HE JUST CONTINUES
+https://x.com/pete_rizzo_/status/2134997910291194283
+
+@BitcoinMagazine 2026-12-21 11:57 views=37643
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
@@ -128,3 +156,25 @@ https://x.com/BitcoinMagazine/status/2134830488917254368
 @pete_rizzo_ 2026-12-21 01:30 views=6792
 JUST IN: NEARLY 1,000 CODERS ARE NOW REVIEWING #BITCOIN'S NEXT POST QUANTUM UPGRADE SHRINCS   AN ANONYMOUS ARMY HAS MADE NEARLY 100,000 PULL REQUESTS AND 200,000 COMMITS   WE ARE M
 https://x.com/pete_rizzo_/status/2134823913783763190
+
+Viral hooks detected:
+
+1. Ein oder zwei Zeilen, Frage am Ende
+Beispiel: https://x.com/100xdump/status/2130302169031254131
+Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
+Wie es funktioniert: Eine Behauptung, dann eine Frage mit zwei Seiten. Keine Liste, kein Bild, kein Link. Der Leser muss sich entscheiden.
+
+2. Foto, Text nur als Rahmen
+Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
+Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https:
+Wie es funktioniert: Das Bild trägt den Post. Der Text nennt nur, was man sehen soll.
+
+3. Mehrere Zeilen, konkrete Frage
+Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
+Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
+Wie es funktioniert: Erst die Lage, dann die Frage. Keine Liste, keine Medien. Am Ende werden ein paar Accounts angesprochen.
+
+4. Kurzer Satz über einem Quote
+Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
+Text: Buy/Work to get Bitcoin
+Wie es funktioniert: Eine Zeile eigene Meinung. Der zitierte Post liefert den Kontext.
