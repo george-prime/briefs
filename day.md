@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-21T11:45:06.168Z
+Updated: 2026-12-21T12:00:04.479Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -17,58 +17,56 @@ Bitcoin viral originals since 2026-12-21, views at least 8000:
 JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says "most crypto tokens were noise and speculation" and puts Bitcoin first on what actually works 👀  "That phase is over."
 https://x.com/BitcoinMagazine/status/2134830488917254368
 
+@Excellion 2026-12-21 09:33 views=27343
+Told you guys, Satoshi isn't going to move them!
+https://x.com/Excellion/status/2134945438826655780
+
 @jackmallers 2026-12-21 03:37 views=26195
 Altcoins were always an arbitrage on Bitcoin's trend, using regulatory and informational gaps to recreate less accountable central banks that print money out of thin air for insiders.  Bitcoin was always the signal. Stay
 https://x.com/jackmallers/status/2134855762098749559
 
-@Excellion 2026-12-21 09:33 views=25277
-Told you guys, Satoshi isn't going to move them!
-https://x.com/Excellion/status/2134945438826655780
-
-@natbrunell 2026-12-21 05:48 views=12804
+@natbrunell 2026-12-21 05:48 views=13268
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=50006
-Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
-https://x.com/SawyerMerritt/status/2134803257625067830
+None.
 
 Reply candidates since 2026-12-21 (7):
-@BitcoinErrorLog 2026-12-21 10:54 reply_candidate views=278
+@BitcoinErrorLog 2026-12-21 10:54 reply_candidate views=324
 OSSIFICATION is a red herring.  It is too specific to use on every topic like this.  Yes, live software changes over time naturally, but no one is arguing against that. Such issues
 https://x.com/BitcoinErrorLog/status/2134965671385514402
 
-@darosior 2026-12-21 10:20 reply_candidate views=2135
+@darosior 2026-12-21 10:20 reply_candidate views=2433
 The latest talking point of standalone-256k1 advocates really works against their position.  If 256k1 does end up broken, a P2MR output type that obscures how much reliance on 256k
 https://x.com/darosior/status/2134957255317422506
 
-@knutsvanholm 2026-12-21 10:05 reply_candidate views=2438
+@knutsvanholm 2026-12-21 10:05 reply_candidate views=2656
 Satoshi's coins moving would not prove anything other than that they have been moved.
 https://x.com/knutsvanholm/status/2134953460470599698
 
-@Excellion 2026-12-21 09:33 reply_candidate views=25277
+@Excellion 2026-12-21 09:33 reply_candidate views=27598
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@relai_app 2026-12-21 08:08 reply_candidate views=1421
+@relai_app 2026-12-21 08:08 reply_candidate views=1470
 Don't give your bitcoin to banks.
 https://x.com/relai_app/status/2134923973720719775
 
-@giacomozucco 2026-12-21 07:12 reply_candidate views=2700
+@giacomozucco 2026-12-21 07:12 reply_candidate views=2789
 Can I dare to dream that the shitcoin era may finally be mostly behind us?  "Crypto" now finally means discussing security of Bitcoin's signature schemes.  "Token" now finally mean
 https://x.com/giacomozucco/status/2134909930217832732
 
-@natbrunell 2026-12-21 05:48 reply_candidate views=12804
+@natbrunell 2026-12-21 05:48 reply_candidate views=13268
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
 Highlights since 2026-12-21, every original at 8000 views or more (4):
-@Excellion 2026-12-21 09:33 views=25277
+@Excellion 2026-12-21 09:33 views=27598
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@natbrunell 2026-12-21 05:48 views=12804
+@natbrunell 2026-12-21 05:48 views=13268
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
