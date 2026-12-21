@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-21 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week. One day is not a trend.
-Updated: 2026-12-21T15:17:52.000Z
+Horizon: Medium term. What has stayed loud this week.
+Updated: 2026-12-21T15:30:10.119Z
 
 Analysis
 Topic
@@ -32,11 +32,11 @@ https://x.com/saylor/status/2134998301967872127
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@Strategy 2026-12-21 13:03 views=47013
+@Strategy 2026-12-21 13:03 views=49369
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of
 https://x.com/Strategy/status/2134998254186381541
 
-@BitcoinMagazine 2026-12-21 11:57 views=43669
+@BitcoinMagazine 2026-12-21 11:57 views=44685
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
@@ -44,7 +44,7 @@ https://x.com/BitcoinMagazine/status/2134981645816185193
 JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says "most crypto tokens were noise and speculation" and puts Bitcoin first on what actually works 👀  "That phase is over."
 https://x.com/BitcoinMagazine/status/2134830488917254368
 
-@BitcoinMagazine 2026-12-21 13:05 views=33256
+@BitcoinMagazine 2026-12-21 13:05 views=35943
 JUST IN: Michael Saylor's Strategy buys 1,500 Bitcoin worth $68.3 million 🚀
 https://x.com/BitcoinMagazine/status/2134998659049857445
 
@@ -60,73 +60,97 @@ https://x.com/natbrunell/status/2134888838225182952
 JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀  "... this tangible progress should gradually remove the quantum risk premium that has weighed on 
 https://x.com/BitcoinMagazine/status/2135008872477962305
 
+@BitBoxSwiss 2026-12-21 13:18 views=8664
+We are currently investigating a potential data breach with our fiat payment provider. With the help of affected people, we were able to narrow down the potential source of a recent phishing email campaign. We found no i
+https://x.com/BitBoxSwiss/status/2135001997031960752
+
+@darosior 2026-12-21 10:20 views=8314
+The latest talking point of standalone-256k1 advocates really works against their position.  If 256k1 does end up broken, a P2MR output type that obscures how much reliance on 256k1 remains does little to address the und
+https://x.com/darosior/status/2134957255317422506
+
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-21 00:08Z views=55645
+@SawyerMerritt 2026-12-21 00:08Z views=55954
 Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
 https://x.com/SawyerMerritt/status/2134803257625067830
 
-@SawyerMerritt 2026-12-21 14:57Z views=13696
+@SawyerMerritt 2026-12-21 14:57Z views=17963
 Tesla has announced that Tesla Assisted Driving (FSD Supervised) has been approved in Switzerland. We're about to get some beautiful FSD scenery from local owners. https://t.co/HLlDWhHHYy
 https://x.com/SawyerMerritt/status/2135027000368624102
 
-Reply candidates since 2026-12-21 (19):
-@SimplyBitcoin 2026-12-21 14:55 reply_candidate views=1334
+@SawyerMerritt 2026-12-21 15:17Z views=10642
+South Korea officials have initiated a full-scale review of Tesla's application for regulatory exemptions to enable FSD (Supervised) feature in the country. The Korea Transportation Safety Authority's Korea Automobile Testing & Research Institute held its first technical review
+https://x.com/SawyerMerritt/status/2135032032862372028
+
+@Teslarati 2026-12-21 00:29Z views=8435
+I made a Fantasy Football @bot today just to see what happens I won my weekly $5 Sunday league with my buddies @bot knows ball https://t.co/6IqPQwf5WS
+https://x.com/Teslarati/status/2134808420507410675
+
+Reply candidates since 2026-12-21 (21):
+@BTCPrague 2026-12-21 15:01 reply_candidate views=304
+Longest night of the year in the Northern Hemisphere. 🌑 Perfect night to sync a new node from scratch. You've got the time.  Tomorrow the days start getting longer. 🧡
+https://x.com/BTCPrague/status/2135027955273269277
+
+@SimplyBitcoin 2026-12-21 14:55 reply_candidate views=1627
 Bitcoin developers are publicly arguing over how to protect your money. Good.  Imagine having this much visibility into the decisions your bank makes about your savings.  Dante exp
 https://x.com/SimplyBitcoin/status/2135026487178772679
 
-@Blockstream 2026-12-21 14:25 reply_candidate views=4630
+@TheBitcoinConf 2026-12-21 14:30 reply_candidate views=3887
+🚨 STRATEGY JUST BOUGHT 1,500 MORE #BITCOIN FOR $68.3 MILLION 🇺🇸  THEY NOW HOLD 855,000 BTC ⚡️
+https://x.com/TheBitcoinConf/status/2135019994354233767
+
+@Blockstream 2026-12-21 14:25 reply_candidate views=5128
 Lending, a DEX, clear signing: much of this year's Simplicity work was demoed on this call.
 https://x.com/Blockstream/status/2135018831646982303
 
-@lopp 2026-12-21 13:51 reply_candidate views=4104
+@lopp 2026-12-21 13:51 reply_candidate views=4407
 Full validation sync of rbitcoin v0.10.3 to block 980,000 took my benchmark machine 14 hours 57 minutes.
 https://x.com/lopp/status/2135010371970982212
 
-@BitBoxSwiss 2026-12-21 13:18 reply_candidate views=7104
+@BitBoxSwiss 2026-12-21 13:18 reply_candidate views=8664
 We are currently investigating a potential data breach with our fiat payment provider. With the help of affected people, we were able to narrow down the potential source of a recen
 https://x.com/BitBoxSwiss/status/2135001997031960752
 
-@Breez_Tech 2026-12-21 13:11 reply_candidate views=732
+@Breez_Tech 2026-12-21 13:11 reply_candidate views=761
 https://x.com/i/article/2134685690608685056
 https://x.com/Breez_Tech/status/2135000226100306069
 
-@blocktrainer 2026-12-21 13:07 reply_candidate views=5268
+@blocktrainer 2026-12-21 13:07 reply_candidate views=5436
 Strategy hat in der vergangenen Woche weitere 1.500 Bitcoin für 68,3 Mio. $ gekauft, zu 45.551 $ je BTC.  Das Unternehmen emittierte dafür MSTR-Stammaktien für 629,5 Mio. $ – 328,3
 https://x.com/blocktrainer/status/2134999281463665023
 
-@BitcoinMagazine 2026-12-21 13:05 reply_candidate views=33807
+@BitcoinMagazine 2026-12-21 13:05 reply_candidate views=35943
 JUST IN: Michael Saylor's Strategy buys 1,500 Bitcoin worth $68.3 million 🚀
 https://x.com/BitcoinMagazine/status/2134998659049857445
 
-@Strategy 2026-12-21 13:03 reply_candidate views=47013
+@Strategy 2026-12-21 13:03 reply_candidate views=49369
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
 https://x.com/Strategy/status/2134998254186381541
 
-@pete_rizzo_ 2026-12-21 13:02 reply_candidate views=7600
+@pete_rizzo_ 2026-12-21 13:02 reply_candidate views=7791
 BREAKING: MICHAEL SAYLOR'S STRATEGY JUST ANNOUNCED THEY BOUGHT 1,500 #BITCOIN WORTH OVER $68,000,000  THE ENTIRE WORLD IS TELLING HIM TO SELL BUT HE WON'T LISTEN  HE JUST CONTINUES
 https://x.com/pete_rizzo_/status/2134997910291194283
 
-@saifedean 2026-12-21 12:25 reply_candidate views=3889
+@saifedean 2026-12-21 12:25 reply_candidate views=3929
 Get top bitcoin books in high quality long-lasting hardcover, audiobook, or ebook with worldwide delivery and seamless checkout via Bitcoin (on-chain & Lightning) or fiat. Enjoy a 
 https://x.com/saifedean/status/2134988546154881431
 
-@SimplyBitcoin 2026-12-21 12:05 reply_candidate views=3406
+@SimplyBitcoin 2026-12-21 12:05 reply_candidate views=3560
 The hardest part of being a Bitcoiner is discovering that most people who ask you about Bitcoin actually only wanted a 30-second answer. 😂
 https://x.com/SimplyBitcoin/status/2134983549799280774
 
-@BitcoinMagazine 2026-12-21 11:57 reply_candidate views=43669
+@BitcoinMagazine 2026-12-21 11:57 reply_candidate views=44685
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
-@BitcoinErrorLog 2026-12-21 10:54 reply_candidate views=772
+@BitcoinErrorLog 2026-12-21 10:54 reply_candidate views=802
 OSSIFICATION is a red herring.  It is too specific to use on every topic like this.  Yes, live software changes over time naturally, but no one is arguing against that. Such issues
 https://x.com/BitcoinErrorLog/status/2134965671385514402
 
-@darosior 2026-12-21 10:20 reply_candidate views=7982
+@darosior 2026-12-21 10:20 reply_candidate views=8314
 The latest talking point of standalone-256k1 advocates really works against their position.  If 256k1 does end up broken, a P2MR output type that obscures how much reliance on 256k
 https://x.com/darosior/status/2134957255317422506
 
-@knutsvanholm 2026-12-21 10:05 reply_candidate views=4897
+@knutsvanholm 2026-12-21 10:05 reply_candidate views=5005
 Satoshi's coins moving would not prove anything other than that they have been moved.
 https://x.com/knutsvanholm/status/2134953460470599698
 
@@ -134,11 +158,11 @@ https://x.com/knutsvanholm/status/2134953460470599698
 Told you guys, Satoshi isn't going to move them!
 https://x.com/Excellion/status/2134945438826655780
 
-@relai_app 2026-12-21 08:08 reply_candidate views=1883
+@relai_app 2026-12-21 08:08 reply_candidate views=1904
 Don't give your bitcoin to banks.
 https://x.com/relai_app/status/2134923973720719775
 
-@giacomozucco 2026-12-21 07:12 reply_candidate views=4073
+@giacomozucco 2026-12-21 07:12 reply_candidate views=4144
 Can I dare to dream that the shitcoin era may finally be mostly behind us?  "Crypto" now finally means discussing security of Bitcoin's signature schemes.  "Token" now finally mean
 https://x.com/giacomozucco/status/2134909930217832732
 
@@ -146,12 +170,16 @@ https://x.com/giacomozucco/status/2134909930217832732
 It was always Bitcoin 🧡
 https://x.com/natbrunell/status/2134888838225182952
 
-Highlights since 2026-12-21, every original at 8000 views or more (9):
+Highlights since 2026-12-21, every original at 8000 views or more (11):
 @BitcoinMagazine 2026-12-21 13:45 views=18874
 JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀  "... this tangible progress should gradually remove the q
 https://x.com/BitcoinMagazine/status/2135008872477962305
 
-@BitcoinMagazine 2026-12-21 13:05 views=33807
+@BitBoxSwiss 2026-12-21 13:18 views=8664
+We are currently investigating a potential data breach with our fiat payment provider. With the help of affected people, we were able to narrow down the potential source of a recen
+https://x.com/BitBoxSwiss/status/2135001997031960752
+
+@BitcoinMagazine 2026-12-21 13:05 views=35943
 JUST IN: Michael Saylor's Strategy buys 1,500 Bitcoin worth $68.3 million 🚀
 https://x.com/BitcoinMagazine/status/2134998659049857445
 
@@ -159,13 +187,17 @@ https://x.com/BitcoinMagazine/status/2134998659049857445
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
 https://x.com/saylor/status/2134998301967872127
 
-@Strategy 2026-12-21 13:03 views=47013
+@Strategy 2026-12-21 13:03 views=49369
 Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires
 https://x.com/Strategy/status/2134998254186381541
 
-@BitcoinMagazine 2026-12-21 11:57 views=43669
+@BitcoinMagazine 2026-12-21 11:57 views=44685
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
+
+@darosior 2026-12-21 10:20 views=8314
+The latest talking point of standalone-256k1 advocates really works against their position.  If 256k1 does end up broken, a P2MR output type that obscures how much reliance on 256k
+https://x.com/darosior/status/2134957255317422506
 
 @Excellion 2026-12-21 09:33 views=57236
 Told you guys, Satoshi isn't going to move them!
@@ -188,15 +220,15 @@ Breaking since 2026-12-21 (9):
 JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 👀  "... this tangible progress should gradually remove the q
 https://x.com/BitcoinMagazine/status/2135008872477962305
 
-@BitcoinMagazine 2026-12-21 13:05 views=33807
+@BitcoinMagazine 2026-12-21 13:05 views=35943
 JUST IN: Michael Saylor's Strategy buys 1,500 Bitcoin worth $68.3 million 🚀
 https://x.com/BitcoinMagazine/status/2134998659049857445
 
-@pete_rizzo_ 2026-12-21 13:02 views=7600
+@pete_rizzo_ 2026-12-21 13:02 views=7791
 BREAKING: MICHAEL SAYLOR'S STRATEGY JUST ANNOUNCED THEY BOUGHT 1,500 #BITCOIN WORTH OVER $68,000,000  THE ENTIRE WORLD IS TELLING HIM TO SELL BUT HE WON'T LISTEN  HE JUST CONTINUES
 https://x.com/pete_rizzo_/status/2134997910291194283
 
-@BitcoinMagazine 2026-12-21 11:57 views=43669
+@BitcoinMagazine 2026-12-21 11:57 views=44685
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
