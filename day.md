@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-21 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-21T06:45:05.373Z
+Updated: 2026-12-21T07:00:05.474Z
 
 Analysis
 Topic
@@ -33,4 +33,6 @@ Altcoins were always an arbitrage on Bitcoin's trend, using regulatory and infor
 https://x.com/jackmallers/status/2134855762098749559
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-21 00:08Z views=43350
+Elon says 𝕏 will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts)
+https://x.com/SawyerMerritt/status/2134803257625067830
