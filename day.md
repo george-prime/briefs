@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T03:00:05.616Z
+Updated: 2026-12-23T03:15:05.977Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -16,9 +16,13 @@ Bitcoin viral originals since 2026-12-23, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-23 01:49Z views=23739
+@SawyerMerritt 2026-12-23 01:49Z views=25324
 Some cool Tesla Robotaxi history
 https://x.com/SawyerMerritt/status/2135553448980382021
+
+@SawyerMerritt 2026-12-23 03:05Z views=10869
+The first customer Tesla Cybercab deliveries for personal use officially begin tomorrow (Dec 23)! https://t.co/4ZhPStvq1a
+https://x.com/SawyerMerritt/status/2135572572276207967
 
 Reply candidates since 2026-12-23 (0):
 None.
