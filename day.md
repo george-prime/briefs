@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T11:30:06.347Z
+Updated: 2026-12-23T11:45:06.216Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -26,44 +26,52 @@ JUST IN: BILLIONAIRE BINANCE FOUNDER CZ JUST SAID #BITCOIN WILL ABSOLUTELY UPGRA
 https://x.com/pete_rizzo_/status/2135537119552819535
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-23 03:58Z views=220504
+@SawyerMerritt 2026-12-23 03:58Z views=227196
 December 22: SpaceX became the first company in history to recover both stages of an orbital rocket. December 23: Tesla will make the world’s first customer deliveries of a fully autonomous car (Cybercab) with no steering wheel or pedals. What did you get done this week? https://t.co/uenyfOhZUo
 https://x.com/SawyerMerritt/status/2135585689379188905
 
-@SawyerMerritt 2026-12-23 03:05Z views=90915
+@SawyerMerritt 2026-12-23 03:05Z views=91760
 The first customer Tesla Cybercab deliveries for personal use officially begin tomorrow (Dec 23)! https://t.co/4ZhPStvq1a
 https://x.com/SawyerMerritt/status/2135572572276207967
 
-@SawyerMerritt 2026-12-23 07:34Z views=41327
+@SawyerMerritt 2026-12-23 07:34Z views=43154
 Tesla FSD V15.1.6 has just started rolling out. Downloading now on my Model Y https://t.co/i64qqXlvR2
 https://x.com/SawyerMerritt/status/2135640090047324255
 
-@SawyerMerritt 2026-12-23 01:49Z views=39537
-Some cool Tesla Robotaxi history
-https://x.com/SawyerMerritt/status/2135553448980382021
-
-@SawyerMerritt 2026-12-23 05:38Z views=39420
+@SawyerMerritt 2026-12-23 05:38Z views=40245
 You can check out Tesla's new Roadster at their Santana Row showroom in California until January 4th. The Cybercab and Tesla's new FSD simulator are also there to check out. The simulator is a Model Y with no roof or doors that you can sit in. The interior screen shows Tesla's
 https://x.com/SawyerMerritt/status/2135610940745777425
 
-@SawyerMerritt 2026-12-23 05:10Z views=37523
+@SawyerMerritt 2026-12-23 01:49Z views=39743
+Some cool Tesla Robotaxi history
+https://x.com/SawyerMerritt/status/2135553448980382021
+
+@SawyerMerritt 2026-12-23 05:10Z views=38428
 Tesla has accused the Manitoba government of “virtue signalling” by excluding Tesla Canada from its electric vehicle rebate program, the company's lawyers argued today. “The driving reason to exclude Tesla Canada was personal animus toward Elon Musk,” Tesla Canada lawyer Michael
 https://x.com/SawyerMerritt/status/2135603823074758712
 
-@Teslarati 2026-12-23 00:58Z views=10290
+@Teslarati 2026-12-23 00:58Z views=10357
 🚨 Tesla is rolling out FSD v15.1.4 to Model Y L!
 https://x.com/Teslarati/status/2135540523083436526
 
-Reply candidates since 2026-12-23 (3):
-@pete_rizzo_ 2026-12-23 10:28 reply_candidate views=5192
+Reply candidates since 2026-12-23 (5):
+@pete_rizzo_ 2026-12-23 10:28 reply_candidate views=5820
 JUST IN: 🇺🇸  $10 TRILLION MORGAN STANLEY JUST SAID QUANTUM “DOESN’T INVALIDATE” THEIR #BITCOIN THESIS  UPGRADES TAKE LONGER BECAUSE BTC IS “VERY DECENTRALIZED” WITH NO CENTRAL AUTH
 https://x.com/pete_rizzo_/status/2135684040921592319
 
-@SimplyBitcoin 2026-12-23 09:41 reply_candidate views=2201
+@fanquake 2026-12-23 10:14 reply_candidate views=898
+> This is unsettling. In the best case, the immediate implications for Bitcoin amount to a total nothingburger. In the worst case, we’re at the beginning of a very steep descent in
+https://x.com/fanquake/status/2135680366719701144
+
+@darosior 2026-12-23 10:00 reply_candidate views=801
+"Ideally, we reduce the proposals to their foundational assumptions, risk judgments, and design principles. From there, I think we’re more likely to punch through the fog and colle
+https://x.com/darosior/status/2135676907383636145
+
+@SimplyBitcoin 2026-12-23 09:41 reply_candidate views=2306
 Buy Bitcoin if you don't trust your government's fiscal policy.
 https://x.com/SimplyBitcoin/status/2135672229346390164
 
-@giacomozucco 2026-12-23 07:51 reply_candidate views=1907
+@giacomozucco 2026-12-23 07:51 reply_candidate views=1961
 Anthropic is so unequivocally, unredeemably, undeniably bad, that even Coinbase seems more Bitcoin-ethos-aligned in comparison.
 https://x.com/giacomozucco/status/2135644490044260732
 
@@ -81,7 +89,7 @@ JUST IN: 🇺🇸 Bipartisan House Financial Services and Intelligence leaders t
 https://x.com/BitcoinMagazine/status/2135531704152666364
 
 Breaking since 2026-12-23 (4):
-@pete_rizzo_ 2026-12-23 10:28 views=5192
+@pete_rizzo_ 2026-12-23 10:28 views=5820
 JUST IN: 🇺🇸  $10 TRILLION MORGAN STANLEY JUST SAID QUANTUM “DOESN’T INVALIDATE” THEIR #BITCOIN THESIS  UPGRADES TAKE LONGER BECAUSE BTC IS “VERY DECENTRALIZED” WITH NO CENTRAL AUTH
 https://x.com/pete_rizzo_/status/2135684040921592319
 
