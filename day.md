@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T07:15:06.498Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-23T07:17:06.504Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -45,10 +45,6 @@ https://x.com/SawyerMerritt/status/2135610940745777425
 @SawyerMerritt 2026-12-23 05:10Z views=23228
 Tesla has accused the Manitoba government of “virtue signalling” by excluding Tesla Canada from its electric vehicle rebate program, the company's lawyers argued today. “The driving reason to exclude Tesla Canada was personal animus toward Elon Musk,” Tesla Canada lawyer Michael
 https://x.com/SawyerMerritt/status/2135603823074758712
-
-@Teslarati 2026-12-23 00:58Z views=8827
-🚨 Tesla is rolling out FSD v15.1.4 to Model Y L!
-https://x.com/Teslarati/status/2135540523083436526
 
 Reply candidates since 2026-12-23 (0):
 None.
