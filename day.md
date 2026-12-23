@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-24 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T23:30:05.860Z
+Updated: 2026-12-23T23:45:05.805Z
 
 Analysis
 Topic
@@ -27,7 +27,7 @@ Bitcoin viral originals since 2026-12-24, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-23 23:18Z views=9816
+@SawyerMerritt 2026-12-23 23:18Z views=17502
 Another Cybercab has been delivered to a normal customer in Austin for personal use! Congrats, Sat!
 https://x.com/SawyerMerritt/status/2135877737017413762
 
