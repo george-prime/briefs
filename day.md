@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T05:45:06.391Z
+Updated: 2026-12-23T06:00:06.205Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -16,23 +16,27 @@ Bitcoin viral originals since 2026-12-23, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-23 03:05Z views=68803
+@SawyerMerritt 2026-12-23 03:05Z views=70562
 The first customer Tesla Cybercab deliveries for personal use officially begin tomorrow (Dec 23)! https://t.co/4ZhPStvq1a
 https://x.com/SawyerMerritt/status/2135572572276207967
 
-@SawyerMerritt 2026-12-23 01:49Z views=33304
-Some cool Tesla Robotaxi history
-https://x.com/SawyerMerritt/status/2135553448980382021
-
-@SawyerMerritt 2026-12-23 03:58Z views=32507
+@SawyerMerritt 2026-12-23 03:58Z views=34162
 December 22: SpaceX became the first company in history to recover both stages of an orbital rocket. December 23: Tesla will make the world’s first customer deliveries of a fully autonomous car (Cybercab) with no steering wheel or pedals. What did you get done this week? https://t.co/uenyfOhZUo
 https://x.com/SawyerMerritt/status/2135585689379188905
 
-@SawyerMerritt 2026-12-23 05:10Z views=12260
+@SawyerMerritt 2026-12-23 01:49Z views=33747
+Some cool Tesla Robotaxi history
+https://x.com/SawyerMerritt/status/2135553448980382021
+
+@SawyerMerritt 2026-12-23 05:10Z views=14552
 Tesla has accused the Manitoba government of “virtue signalling” by excluding Tesla Canada from its electric vehicle rebate program, the company's lawyers argued today. “The driving reason to exclude Tesla Canada was personal animus toward Elon Musk,” Tesla Canada lawyer Michael
 https://x.com/SawyerMerritt/status/2135603823074758712
 
-@Teslarati 2026-12-23 00:58Z views=8002
+@SawyerMerritt 2026-12-23 05:38Z views=11454
+You can check out Tesla's new Roadster at their Santana Row showroom in California until January 4th. The Cybercab and Tesla's new FSD simulator are also there to check out. The simulator is a Model Y with no roof or doors that you can sit in. The interior screen shows Tesla's
+https://x.com/SawyerMerritt/status/2135610940745777425
+
+@Teslarati 2026-12-23 00:58Z views=8163
 🚨 Tesla is rolling out FSD v15.1.4 to Model Y L!
 https://x.com/Teslarati/status/2135540523083436526
 
