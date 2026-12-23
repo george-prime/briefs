@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T08:00:07.115Z
+Updated: 2026-12-23T08:15:05.699Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -26,36 +26,34 @@ JUST IN: BILLIONAIRE BINANCE FOUNDER CZ JUST SAID #BITCOIN WILL ABSOLUTELY UPGRA
 https://x.com/pete_rizzo_/status/2135537119552819535
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-23 03:58Z views=102446
+@SawyerMerritt 2026-12-23 03:58Z views=116904
 December 22: SpaceX became the first company in history to recover both stages of an orbital rocket. December 23: Tesla will make the world’s first customer deliveries of a fully autonomous car (Cybercab) with no steering wheel or pedals. What did you get done this week? https://t.co/uenyfOhZUo
 https://x.com/SawyerMerritt/status/2135585689379188905
 
-@SawyerMerritt 2026-12-23 03:05Z views=80931
+@SawyerMerritt 2026-12-23 03:05Z views=81777
 The first customer Tesla Cybercab deliveries for personal use officially begin tomorrow (Dec 23)! https://t.co/4ZhPStvq1a
 https://x.com/SawyerMerritt/status/2135572572276207967
 
-@SawyerMerritt 2026-12-23 01:49Z views=36800
+@SawyerMerritt 2026-12-23 01:49Z views=37075
 Some cool Tesla Robotaxi history
 https://x.com/SawyerMerritt/status/2135553448980382021
 
-@SawyerMerritt 2026-12-23 05:38Z views=27880
+@SawyerMerritt 2026-12-23 05:38Z views=28921
 You can check out Tesla's new Roadster at their Santana Row showroom in California until January 4th. The Cybercab and Tesla's new FSD simulator are also there to check out. The simulator is a Model Y with no roof or doors that you can sit in. The interior screen shows Tesla's
 https://x.com/SawyerMerritt/status/2135610940745777425
 
-@SawyerMerritt 2026-12-23 05:10Z views=26656
+@SawyerMerritt 2026-12-23 05:10Z views=27646
 Tesla has accused the Manitoba government of “virtue signalling” by excluding Tesla Canada from its electric vehicle rebate program, the company's lawyers argued today. “The driving reason to exclude Tesla Canada was personal animus toward Elon Musk,” Tesla Canada lawyer Michael
 https://x.com/SawyerMerritt/status/2135603823074758712
 
-@SawyerMerritt 2026-12-23 07:34Z views=12330
+@SawyerMerritt 2026-12-23 07:34Z views=16738
 Tesla FSD V15.1.6 has just started rolling out. Downloading now on my Model Y https://t.co/i64qqXlvR2
 https://x.com/SawyerMerritt/status/2135640090047324255
 
-@Teslarati 2026-12-23 00:58Z views=9156
-🚨 Tesla is rolling out FSD v15.1.4 to Model Y L!
-https://x.com/Teslarati/status/2135540523083436526
-
-Reply candidates since 2026-12-23 (0):
-None.
+Reply candidates since 2026-12-23 (1):
+@giacomozucco 2026-12-23 07:51 reply_candidate views=435
+Anthropic is so unequivocally, unredeemably, undeniably bad, that even Coinbase seems more Bitcoin-ethos-aligned in comparison.
+https://x.com/giacomozucco/status/2135644490044260732
 
 Highlights since 2026-12-23, every original at 8000 views or more (3):
 @Blockstream 2026-12-23 01:26 views=9938
