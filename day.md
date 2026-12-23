@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T17:30:05.791Z
+Updated: 2026-12-23T17:45:06.698Z
 
 Analysis
 Topic
@@ -28,7 +28,7 @@ Bitcoin viral originals since 2026-12-23, views at least 8000:
 It was a hard year to own credit. Five of these seven widely traded ETFs lost money, even after counting dividends. Stretch ($STRC) led them all, by an average of 1,200 basis points. https://t.co/uIB5iLX2Uj
 https://x.com/saylor/status/2135742196552990724
 
-@BitcoinMagazine 2026-12-23 12:57 views=51613
+@BitcoinMagazine 2026-12-23 12:57 views=52408
 JUST IN: 🇺🇦 Ukrainian President Volodymyr Zelenskyy signs law to legalize Bitcoin and crypto, allowing citizens to hold Bitcoin without declaring it until they sell 👀
 https://x.com/BitcoinMagazine/status/2135721528453165073
 
@@ -36,11 +36,11 @@ https://x.com/BitcoinMagazine/status/2135721528453165073
 JUST IN: 🇺🇸 Bipartisan House Financial Services and Intelligence leaders tell U.S. financial institutions to accelerate their move to post-quantum cryptography 👀  Bitcoin has a 52% chance of activating a quantum-resistan
 https://x.com/BitcoinMagazine/status/2135531704152666364
 
-@BitcoinMagazine 2026-12-23 14:46 views=27141
+@BitcoinMagazine 2026-12-23 14:46 views=27836
 LIVE: Bitcoin Rips on Anthropic Cryptography News - Spot ETFs Face Record Shorts | BMTV Dec 23, 2026 https://x.com/i/broadcasts/2brjmbnWjZLgXP
 https://x.com/BitcoinMagazine/status/2135748900653051932
 
-@BitcoinMagazine 2026-12-23 16:18 views=23702
+@BitcoinMagazine 2026-12-23 16:18 views=24774
 JUST IN: T. Rowe Price’s Blue Macellari says Bitcoin will solve the quantum risk “faster than pretty much anyone else” 👀  “Once we get past this, I think it’s unprecedented in terms of the setup for growth for Bitcoin.” 
 https://x.com/BitcoinMagazine/status/2135772111008653620
 
@@ -60,15 +60,15 @@ https://x.com/natbrunell/status/2135747933270384969
 JUST IN: 🇺🇸 $10.5 trillion Morgan Stanley says AI and quantum threats do NOT invalidate the investment case for Bitcoin 👀  “Those [quantum computers] don’t exist yet, and that’s still a ways off,” says strategist Felix S
 https://x.com/BitcoinMagazine/status/2135756957021573570
 
-@jackmallers 2026-12-23 15:50 views=13918
-Thank you! We have never shipped like this. We built AI into the core of @Strike, and our output has gone from a scarcity to an abundance.  Despite the bear market, we grew YoY and December will be an all-time high month
-https://x.com/jackmallers/status/2135765037201670633
-
-@APompliano 2026-12-23 16:43 views=13467
+@APompliano 2026-12-23 16:43 views=16505
 Bitcoin. Gold. Productive land.  Protect yourself from the money printer.
 https://x.com/APompliano/status/2135778298492018739
 
-@blocktrainer 2026-12-23 10:59 views=12250
+@jackmallers 2026-12-23 15:50 views=14684
+Thank you! We have never shipped like this. We built AI into the core of @Strike, and our output has gone from a scarcity to an abundance.  Despite the bear market, we grew YoY and December will be an all-time high month
+https://x.com/jackmallers/status/2135765037201670633
+
+@blocktrainer 2026-12-23 10:59 views=12391
 Während die potenzielle Gefahr für Bitcoin durch KI den Kurs belastet, hat sich die Lage im Bankensektor in den vergangenen Tagen weiter zugespitzt:  18.12.: Manager von US-Großbanken vergleichen die Bedrohungslage durch
 https://x.com/blocktrainer/status/2135691722625519896
 
@@ -76,11 +76,11 @@ https://x.com/blocktrainer/status/2135691722625519896
 BREAKING: Tether-backed Utexo is doing the first mainnet issuance of USDT on Bitcoin today 👀  “USDT is coming from Bitcoin testnet to Bitcoin mainnet exactly today.”
 https://x.com/BitcoinMagazine/status/2135786020561899526
 
-@pete_rizzo_ 2026-12-23 10:28 views=11182
+@pete_rizzo_ 2026-12-23 10:28 views=11260
 JUST IN: 🇺🇸  $10 TRILLION MORGAN STANLEY JUST SAID QUANTUM “DOESN’T INVALIDATE” THEIR #BITCOIN THESIS  UPGRADES TAKE LONGER BECAUSE BTC IS “VERY DECENTRALIZED” WITH NO CENTRAL AUTHORITY  THAT’S A FEATURE, NOT A BUG 🔥
 https://x.com/pete_rizzo_/status/2135684040921592319
 
-@pete_rizzo_ 2026-12-23 12:24 views=10733
+@pete_rizzo_ 2026-12-23 12:24 views=10851
 BREAKING: 🇺🇦 PRESIDENT ZELENSKYY JUST SIGNED A LAW LEGALIZING #BITCOIN MARKETS IN UKRAINE  NATION-STATE ADOPTION IS ACCELERATING FASTER THAN EVER  ABSOLUTELY MASSIVE 🚀
 https://x.com/pete_rizzo_/status/2135713030428357020
 
@@ -92,181 +92,189 @@ https://x.com/pete_rizzo_/status/2135737838717255824
 Our CEO @adam3us joined @saifedean on The Bitcoin Standard Podcast to talk about AI, quantum computing and Bitcoin's security.
 https://x.com/Blockstream/status/2135547591027048651
 
+@SimplyBitcoin 2026-12-23 12:03 views=9315
+Your coworker borrowed $400,000 for a house and agreed to pay back $970,000.  Everybody shook his hand. The bank gave him a pen.  He thinks Bitcoin is risky.
+https://x.com/SimplyBitcoin/status/2135707916506198496
+
 @pete_rizzo_ 2026-12-23 00:45 views=9207
 JUST IN: BILLIONAIRE BINANCE FOUNDER CZ JUST SAID #BITCOIN WILL ABSOLUTELY UPGRADE FOR QUANTUM  “IF QUANTUM IS GOING TO CRACK BTC NEXT MONTH, I GUARANTEE WE WILL UPGRADE IT THIS MONTH”  “IT’S NOT A QUESTION”  THE SMARTES
 https://x.com/pete_rizzo_/status/2135537119552819535
 
-@SimplyBitcoin 2026-12-23 12:03 views=9133
-Your coworker borrowed $400,000 for a house and agreed to pay back $970,000.  Everybody shook his hand. The bank gave him a pen.  He thinks Bitcoin is risky.
-https://x.com/SimplyBitcoin/status/2135707916506198496
-
-@Strategy 2026-12-23 15:56 views=8262
+@Strategy 2026-12-23 15:56 views=8689
 Stretch buybacks support a clear objective: high yield, low volatility and deep liquidity. $MSTR $STRC
 https://x.com/Strategy/status/2135766439143281080
 
-@blocktrainer 2026-12-23 12:53 views=8074
+@blocktrainer 2026-12-23 12:53 views=8527
 Das KI-Unternehmen @AnthropicAI beschäftigt sich mit dem Bitcoin-Upgrade. 👀  Dabei werden Herausforderungen aufgezeigt, aber auch konkrete Verbesserungsvorschläge geliefert. 🔥  Was bedeutet das für $BTC? 📈🤔  Neues @YouTu
 https://x.com/blocktrainer/status/2135720366425223377
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-23 07:34Z views=87757
+@SawyerMerritt 2026-12-23 07:34Z views=88480
 Tesla FSD V15.1.6 has just started rolling out. Downloading now on my Model Y https://t.co/i64qqXlvR2
 https://x.com/SawyerMerritt/status/2135640090047324255
 
-@SawyerMerritt 2026-12-23 05:38Z views=61509
-You can check out Tesla's new Roadster at their Santana Row showroom in California until January 4th. The Cybercab and Tesla's new FSD simulator are also there to check out. The simulator is a Model Y with no roof or doors that you can sit in. The interior screen shows Tesla's
-https://x.com/SawyerMerritt/status/2135610940745777425
-
-@SawyerMerritt 2026-12-23 15:24Z views=60305
-The Cybercabs being delivered to customers today in Austin will drive themselves unoccupied directly from Tesla's factory to the customers.
-https://x.com/SawyerMerritt/status/2135758430681849948
-
-@SawyerMerritt 2026-12-23 15:11Z views=57172
-Tesla registered a record 416 Cybercabs for its Robotaxi fleet in Texas this morning. Tesla has now registered a total of 2,862 Cybercab and Model Y robotaxis to date in the state, with 74% being Cybercabs. This is the largest single-day increase in Cybercab registrations ever. https://t.co/Qb3AXH9P4i
-https://x.com/SawyerMerritt/status/2135755066468700433
-
-@SawyerMerritt 2026-12-23 16:59Z views=38339
+@SawyerMerritt 2026-12-23 16:59Z views=74666
 BREAKING: Tesla has just officially begun delivering Cybercabs to customers in Austin, marking the world’s first deliveries of fully autonomous cars with no steering wheels or pedals for personal use! • Cybercab price: $29,990 • $299/month autonomy subscription required. The
 https://x.com/SawyerMerritt/status/2135782468422980040
 
-@SawyerMerritt 2026-12-23 15:36Z views=23437
+@SawyerMerritt 2026-12-23 15:24Z views=62788
+The Cybercabs being delivered to customers today in Austin will drive themselves unoccupied directly from Tesla's factory to the customers.
+https://x.com/SawyerMerritt/status/2135758430681849948
+
+@SawyerMerritt 2026-12-23 05:38Z views=61892
+You can check out Tesla's new Roadster at their Santana Row showroom in California until January 4th. The Cybercab and Tesla's new FSD simulator are also there to check out. The simulator is a Model Y with no roof or doors that you can sit in. The interior screen shows Tesla's
+https://x.com/SawyerMerritt/status/2135610940745777425
+
+@SawyerMerritt 2026-12-23 15:11Z views=59918
+Tesla registered a record 416 Cybercabs for its Robotaxi fleet in Texas this morning. Tesla has now registered a total of 2,862 Cybercab and Model Y robotaxis to date in the state, with 74% being Cybercabs. This is the largest single-day increase in Cybercab registrations ever. https://t.co/Qb3AXH9P4i
+https://x.com/SawyerMerritt/status/2135755066468700433
+
+@SawyerMerritt 2026-12-23 15:36Z views=24475
 Tesla is about to cross 3,500 registered Robotaxis to date across Texas and Florida, up 400% from the beginning of this quarter. That's half the size of Waymo's entire U.S. fleet. Today, Tesla had its biggest new Robotaxi registration day ever with 416 Cybercabs added. https://t.co/PxbGqxpNVx
 https://x.com/SawyerMerritt/status/2135761450157154356
 
-@SawyerMerritt 2026-12-23 17:04Z views=15431
+@SawyerMerritt 2026-12-23 17:04Z views=22350
 This is how you manually drive your personally owned Cybercab. It’s essentially an on-screen joystick. You can go left, right, forward and reverse. It moves the car at a couple of miles per hour. Not intended for use on public roads.
 https://x.com/SawyerMerritt/status/2135783721580302813
 
-@Teslarati 2026-12-23 09:15Z views=9496
+@SawyerMerritt 2026-12-23 17:25Z views=14219
+Marques got the gold clippers ready for his gold Cybercab delivery next week 😂
+https://x.com/SawyerMerritt/status/2135788991488364705
+
+@Teslarati 2026-12-23 09:15Z views=9547
 Woke up to Tesla FSD v15.1.6 incoming… https://t.co/7P4MiXTJhx
 https://x.com/Teslarati/status/2135665676933353590
 
-Reply candidates since 2026-12-23 (32):
-@MartyBent 2026-12-23 16:50 reply_candidate views=1376
+Reply candidates since 2026-12-23 (33):
+@TheBlueMatt 2026-12-23 16:59 reply_candidate views=2210
+Worth a read for everyone, imo.
+https://x.com/TheBlueMatt/status/2135782420817580426
+
+@MartyBent 2026-12-23 16:50 reply_candidate views=1560
 This show is dangerous for our democracy.
 https://x.com/MartyBent/status/2135780128957559034
 
-@NikoJilch 2026-12-23 16:45 reply_candidate views=562
+@NikoJilch 2026-12-23 16:45 reply_candidate views=777
 Q4 2026 war eine Katastrophe – kommt es noch dicker? 📉  Ich habe mich spontan mit @MarkValek von Incrementum vor die Kamera gesetzt, um die Lage bei Bitcoin, die Makro-Charts und d
 https://x.com/NikoJilch/status/2135778785077203166
 
-@APompliano 2026-12-23 16:43 reply_candidate views=13467
+@APompliano 2026-12-23 16:43 reply_candidate views=16505
 Bitcoin. Gold. Productive land.  Protect yourself from the money printer.
 https://x.com/APompliano/status/2135778298492018739
 
-@TFTC21 2026-12-23 16:39 reply_candidate views=2439
+@TFTC21 2026-12-23 16:39 reply_candidate views=2695
 🔴 LIVE: Are Bitcoin Holders Selling or Just Moving Coins? Rabbit Hole Recap w/ @MartyBent & @tpacchia https://x.com/i/broadcasts/2dKMzoXMLZOLWy
 https://x.com/TFTC21/status/2135777284401344644
 
-@SimplyBitcoin 2026-12-23 16:28 reply_candidate views=2068
+@SimplyBitcoin 2026-12-23 16:28 reply_candidate views=2283
 The IMF says Bitcoin doesn't qualify as money because nobody owes it to you.  Apparently, owning your money outright is a problem.  Dante takes the IMF's own argument and makes the
 https://x.com/SimplyBitcoin/status/2135774606480805951
 
-@stutxo 2026-12-23 16:20 reply_candidate views=270
+@stutxo 2026-12-23 16:20 reply_candidate views=292
 😶‍🌫️🔮  https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/1
 https://x.com/stutxo/status/2135772476265074827
 
-@BitcoinMagazine 2026-12-23 16:18 reply_candidate views=23702
+@BitcoinMagazine 2026-12-23 16:18 reply_candidate views=24774
 JUST IN: T. Rowe Price’s Blue Macellari says Bitcoin will solve the quantum risk “faster than pretty much anyone else” 👀  “Once we get past this, I think it’s unprecedented in term
 https://x.com/BitcoinMagazine/status/2135772111008653620
 
-@jimmysong 2026-12-23 16:12 reply_candidate views=2275
+@jimmysong 2026-12-23 16:12 reply_candidate views=2419
 The biggest systemic threat to Bitcoin has always been, and probably always will be governments.
 https://x.com/jimmysong/status/2135770520444711146
 
-@BitBoxSwiss 2026-12-23 15:57 reply_candidate views=2012
+@BitBoxSwiss 2026-12-23 15:57 reply_candidate views=2144
 1/ The problem with post-quantum signatures is that they are too big for Bitcoin.  But there's a solution, SHIRNCS!  Let's explore how they could solve this problem.  A thread 🧵👇
 https://x.com/BitBoxSwiss/status/2135766664306213148
 
-@Strategy 2026-12-23 15:56 reply_candidate views=8262
+@Strategy 2026-12-23 15:56 reply_candidate views=8689
 Stretch buybacks support a clear objective: high yield, low volatility and deep liquidity. $MSTR $STRC
 https://x.com/Strategy/status/2135766439143281080
 
-@jackmallers 2026-12-23 15:50 reply_candidate views=13918
+@jackmallers 2026-12-23 15:50 reply_candidate views=14684
 Thank you! We have never shipped like this. We built AI into the core of @Strike, and our output has gone from a scarcity to an abundance.  Despite the bear market, we grew YoY and
 https://x.com/jackmallers/status/2135765037201670633
 
-@TheBitcoinConf 2026-12-23 15:43 reply_candidate views=4443
+@TheBitcoinConf 2026-12-23 15:43 reply_candidate views=4556
 $2.05T MORGAN STANLEY SAYS QUANTUM RISK DOES NOT INVALIDATE #BITCOIN AND CRYPTO ⚡   THEY KNOW POST-QUANTUM WORK IS ALREADY UNDERWAY! 👀 👏
 https://x.com/TheBitcoinConf/status/2135763348709101877
 
-@Blockstream 2026-12-23 15:41 reply_candidate views=3918
+@Blockstream 2026-12-23 15:41 reply_candidate views=4699
 SHRINCS, a proposal to harden Bitcoin against quantum and AI threats, works best when your wallet keeps count.  @n1ckler, Director of @blksresearch, on how a hardware wallet makes 
 https://x.com/Blockstream/status/2135762842217304073
 
-@TFTC21 2026-12-23 15:01 reply_candidate views=1426
+@TFTC21 2026-12-23 15:01 reply_candidate views=1446
 Dhaval Joshi says gold is the old, established insurer and bitcoin is the new kid on the block: scared money runs to the tried and tested, brave money diversifies into the new one 
 https://x.com/TFTC21/status/2135752603891794318
 
-@BitcoinMagazine 2026-12-23 14:46 reply_candidate views=27209
+@BitcoinMagazine 2026-12-23 14:46 reply_candidate views=27836
 LIVE: Bitcoin Rips on Anthropic Cryptography News - Spot ETFs Face Record Shorts | BMTV Dec 23, 2026 https://x.com/i/broadcasts/2brjmbnWjZLgXP
 https://x.com/BitcoinMagazine/status/2135748900653051932
 
-@giacomozucco 2026-12-23 14:38 reply_candidate views=1316
+@giacomozucco 2026-12-23 14:38 reply_candidate views=1396
 Bravissima Daniela. Sfida la legge del trilemma tra brevità, accuratezza e semplicità terminologica.
 https://x.com/giacomozucco/status/2135746845376667740
 
-@SimplyBitcoin 2026-12-23 14:00 reply_candidate views=2364
+@SimplyBitcoin 2026-12-23 14:00 reply_candidate views=2398
 ATTENTION: 🚨 Bitcoin Policy UK CEO @DecentraSuze warns that the more financial data governments collect, the greater the risk of data leaks exposing crypto holders to criminals and
 https://x.com/SimplyBitcoin/status/2135737189162193289
 
-@relai_app 2026-12-23 13:41 reply_candidate views=4039
+@relai_app 2026-12-23 13:41 reply_candidate views=4628
 There's been lots of fear and panic lately about AI breaking Bitcoin.  So @julian_liniger sat down with probably the most qualified person to debunk the quantum FUD, @adam3us from 
 https://x.com/relai_app/status/2135732517726757166
 
-@compass_mining 2026-12-23 13:31 reply_candidate views=525
+@compass_mining 2026-12-23 13:31 reply_candidate views=532
 Good morning, miners! BTC is near $47.2K, and hashprice is around $22.15 per PH/s per day before costs.  A price bounce is welcome. The better test: which rigs still cover power an
 https://x.com/compass_mining/status/2135729935205446051
 
-@Breez_Tech 2026-12-23 13:06 reply_candidate views=1354
+@Breez_Tech 2026-12-23 13:06 reply_candidate views=1373
 2026 is nearly over 🤯  Here's a recap of another BIG year for builders.  Highlights include:  🔥 - New features like Passkey Login, Stable Balance, USDT & USDC, and more 📈 - 14x new
 https://x.com/Breez_Tech/status/2135723790306787722
 
-@BitcoinMagazine 2026-12-23 12:57 reply_candidate views=51613
+@BitcoinMagazine 2026-12-23 12:57 reply_candidate views=52408
 JUST IN: 🇺🇦 Ukrainian President Volodymyr Zelenskyy signs law to legalize Bitcoin and crypto, allowing citizens to hold Bitcoin without declaring it until they sell 👀
 https://x.com/BitcoinMagazine/status/2135721528453165073
 
-@blocktrainer 2026-12-23 12:53 reply_candidate views=8074
+@blocktrainer 2026-12-23 12:53 reply_candidate views=8527
 Das KI-Unternehmen @AnthropicAI beschäftigt sich mit dem Bitcoin-Upgrade. 👀  Dabei werden Herausforderungen aufgezeigt, aber auch konkrete Verbesserungsvorschläge geliefert. 🔥  Was
 https://x.com/blocktrainer/status/2135720366425223377
 
-@TFTC21 2026-12-23 12:50 reply_candidate views=2226
+@TFTC21 2026-12-23 12:50 reply_candidate views=2265
 Ukraine will tax bitcoin profits at 23% under a law @ZelenskyyUa signed today. Ukrainians who bought before it takes effect can pay 10% instead, charged on the full sale and not ju
 https://x.com/TFTC21/status/2135719712357032089
 
-@pete_rizzo_ 2026-12-23 12:24 reply_candidate views=10733
+@pete_rizzo_ 2026-12-23 12:24 reply_candidate views=10851
 BREAKING: 🇺🇦 PRESIDENT ZELENSKYY JUST SIGNED A LAW LEGALIZING #BITCOIN MARKETS IN UKRAINE  NATION-STATE ADOPTION IS ACCELERATING FASTER THAN EVER  ABSOLUTELY MASSIVE 🚀
 https://x.com/pete_rizzo_/status/2135713030428357020
 
-@SimplyBitcoin 2026-12-23 12:03 reply_candidate views=9133
+@SimplyBitcoin 2026-12-23 12:03 reply_candidate views=9315
 Your coworker borrowed $400,000 for a house and agreed to pay back $970,000.  Everybody shook his hand. The bank gave him a pen.  He thinks Bitcoin is risky.
 https://x.com/SimplyBitcoin/status/2135707916506198496
 
-@blocktrainer 2026-12-23 10:59 reply_candidate views=12250
+@blocktrainer 2026-12-23 10:59 reply_candidate views=12391
 Während die potenzielle Gefahr für Bitcoin durch KI den Kurs belastet, hat sich die Lage im Bankensektor in den vergangenen Tagen weiter zugespitzt:  18.12.: Manager von US-Großban
 https://x.com/blocktrainer/status/2135691722625519896
 
-@NikoJilch 2026-12-23 10:49 reply_candidate views=1526
+@NikoJilch 2026-12-23 10:49 reply_candidate views=1539
 Bitcoin ist durch KI in Gefahr!?
 https://x.com/NikoJilch/status/2135689345189187824
 
-@pete_rizzo_ 2026-12-23 10:28 reply_candidate views=11182
+@pete_rizzo_ 2026-12-23 10:28 reply_candidate views=11260
 JUST IN: 🇺🇸  $10 TRILLION MORGAN STANLEY JUST SAID QUANTUM “DOESN’T INVALIDATE” THEIR #BITCOIN THESIS  UPGRADES TAKE LONGER BECAUSE BTC IS “VERY DECENTRALIZED” WITH NO CENTRAL AUTH
 https://x.com/pete_rizzo_/status/2135684040921592319
 
-@fanquake 2026-12-23 10:14 reply_candidate views=5404
+@fanquake 2026-12-23 10:14 reply_candidate views=5498
 > This is unsettling. In the best case, the immediate implications for Bitcoin amount to a total nothingburger. In the worst case, we’re at the beginning of a very steep descent in
 https://x.com/fanquake/status/2135680366719701144
 
-@darosior 2026-12-23 10:00 reply_candidate views=1936
+@darosior 2026-12-23 10:00 reply_candidate views=1956
 "Ideally, we reduce the proposals to their foundational assumptions, risk judgments, and design principles. From there, I think we’re more likely to punch through the fog and colle
 https://x.com/darosior/status/2135676907383636145
 
-@SimplyBitcoin 2026-12-23 09:41 reply_candidate views=3928
+@SimplyBitcoin 2026-12-23 09:41 reply_candidate views=3952
 Buy Bitcoin if you don't trust your government's fiscal policy.
 https://x.com/SimplyBitcoin/status/2135672229346390164
 
-@giacomozucco 2026-12-23 07:51 reply_candidate views=3301
+@giacomozucco 2026-12-23 07:51 reply_candidate views=3324
 Anthropic is so unequivocally, unredeemably, undeniably bad, that even Coinbase seems more Bitcoin-ethos-aligned in comparison.
 https://x.com/giacomozucco/status/2135644490044260732
 
@@ -275,19 +283,19 @@ Highlights since 2026-12-23, every original at 8000 views or more (21):
 BREAKING: Tether-backed Utexo is doing the first mainnet issuance of USDT on Bitcoin today 👀  “USDT is coming from Bitcoin testnet to Bitcoin mainnet exactly today.”
 https://x.com/BitcoinMagazine/status/2135786020561899526
 
-@APompliano 2026-12-23 16:43 views=13467
+@APompliano 2026-12-23 16:43 views=16505
 Bitcoin. Gold. Productive land.  Protect yourself from the money printer.
 https://x.com/APompliano/status/2135778298492018739
 
-@BitcoinMagazine 2026-12-23 16:18 views=23702
+@BitcoinMagazine 2026-12-23 16:18 views=24774
 JUST IN: T. Rowe Price’s Blue Macellari says Bitcoin will solve the quantum risk “faster than pretty much anyone else” 👀  “Once we get past this, I think it’s unprecedented in term
 https://x.com/BitcoinMagazine/status/2135772111008653620
 
-@Strategy 2026-12-23 15:56 views=8262
+@Strategy 2026-12-23 15:56 views=8689
 Stretch buybacks support a clear objective: high yield, low volatility and deep liquidity. $MSTR $STRC
 https://x.com/Strategy/status/2135766439143281080
 
-@jackmallers 2026-12-23 15:50 views=13918
+@jackmallers 2026-12-23 15:50 views=14684
 Thank you! We have never shipped like this. We built AI into the core of @Strike, and our output has gone from a scarcity to an abundance.  Despite the bear market, we grew YoY and
 https://x.com/jackmallers/status/2135765037201670633
 
@@ -295,7 +303,7 @@ https://x.com/jackmallers/status/2135765037201670633
 JUST IN: 🇺🇸 $10.5 trillion Morgan Stanley says AI and quantum threats do NOT invalidate the investment case for Bitcoin 👀  “Those [quantum computers] don’t exist yet, and that’s st
 https://x.com/BitcoinMagazine/status/2135756957021573570
 
-@BitcoinMagazine 2026-12-23 14:46 views=27209
+@BitcoinMagazine 2026-12-23 14:46 views=27836
 LIVE: Bitcoin Rips on Anthropic Cryptography News - Spot ETFs Face Record Shorts | BMTV Dec 23, 2026 https://x.com/i/broadcasts/2brjmbnWjZLgXP
 https://x.com/BitcoinMagazine/status/2135748900653051932
 
@@ -315,11 +323,11 @@ https://x.com/pete_rizzo_/status/2135737838717255824
 JUST IN: 🇨🇳 China is moving to ban Bitcoin mining AGAIN, this time targeting rig manufacturing, repair shops, and mining pools 👀  Public comment runs through Jan. 21, 2027.
 https://x.com/BitcoinMagazine/status/2135737530289103260
 
-@BitcoinMagazine 2026-12-23 12:57 views=51613
+@BitcoinMagazine 2026-12-23 12:57 views=52408
 JUST IN: 🇺🇦 Ukrainian President Volodymyr Zelenskyy signs law to legalize Bitcoin and crypto, allowing citizens to hold Bitcoin without declaring it until they sell 👀
 https://x.com/BitcoinMagazine/status/2135721528453165073
 
-@blocktrainer 2026-12-23 12:53 views=8074
+@blocktrainer 2026-12-23 12:53 views=8527
 Das KI-Unternehmen @AnthropicAI beschäftigt sich mit dem Bitcoin-Upgrade. 👀  Dabei werden Herausforderungen aufgezeigt, aber auch konkrete Verbesserungsvorschläge geliefert. 🔥  Was
 https://x.com/blocktrainer/status/2135720366425223377
 
@@ -327,19 +335,19 @@ https://x.com/blocktrainer/status/2135720366425223377
 Governments telling citizens to keep emergency cash at home over cyberattack fears:  🇨🇦 Canada 🇪🇺 European Central Bank 🇵🇱 Poland 🇳🇿 New Zealand 🇵🇹 Portugal 🇬🇧 United Kingdom 🇹🇭 Th
 https://x.com/BitcoinMagazine/status/2135714374429954441
 
-@pete_rizzo_ 2026-12-23 12:24 views=10733
+@pete_rizzo_ 2026-12-23 12:24 views=10851
 BREAKING: 🇺🇦 PRESIDENT ZELENSKYY JUST SIGNED A LAW LEGALIZING #BITCOIN MARKETS IN UKRAINE  NATION-STATE ADOPTION IS ACCELERATING FASTER THAN EVER  ABSOLUTELY MASSIVE 🚀
 https://x.com/pete_rizzo_/status/2135713030428357020
 
-@SimplyBitcoin 2026-12-23 12:03 views=9133
+@SimplyBitcoin 2026-12-23 12:03 views=9315
 Your coworker borrowed $400,000 for a house and agreed to pay back $970,000.  Everybody shook his hand. The bank gave him a pen.  He thinks Bitcoin is risky.
 https://x.com/SimplyBitcoin/status/2135707916506198496
 
-@blocktrainer 2026-12-23 10:59 views=12250
+@blocktrainer 2026-12-23 10:59 views=12391
 Während die potenzielle Gefahr für Bitcoin durch KI den Kurs belastet, hat sich die Lage im Bankensektor in den vergangenen Tagen weiter zugespitzt:  18.12.: Manager von US-Großban
 https://x.com/blocktrainer/status/2135691722625519896
 
-@pete_rizzo_ 2026-12-23 10:28 views=11182
+@pete_rizzo_ 2026-12-23 10:28 views=11260
 JUST IN: 🇺🇸  $10 TRILLION MORGAN STANLEY JUST SAID QUANTUM “DOESN’T INVALIDATE” THEIR #BITCOIN THESIS  UPGRADES TAKE LONGER BECAUSE BTC IS “VERY DECENTRALIZED” WITH NO CENTRAL AUTH
 https://x.com/pete_rizzo_/status/2135684040921592319
 
@@ -360,7 +368,7 @@ Breaking since 2026-12-23 (14):
 BREAKING: Tether-backed Utexo is doing the first mainnet issuance of USDT on Bitcoin today 👀  “USDT is coming from Bitcoin testnet to Bitcoin mainnet exactly today.”
 https://x.com/BitcoinMagazine/status/2135786020561899526
 
-@BitcoinMagazine 2026-12-23 16:18 views=23702
+@BitcoinMagazine 2026-12-23 16:18 views=24774
 JUST IN: T. Rowe Price’s Blue Macellari says Bitcoin will solve the quantum risk “faster than pretty much anyone else” 👀  “Once we get past this, I think it’s unprecedented in term
 https://x.com/BitcoinMagazine/status/2135772111008653620
 
@@ -384,19 +392,19 @@ https://x.com/pete_rizzo_/status/2135737583225229656
 JUST IN: 🇨🇳 China is moving to ban Bitcoin mining AGAIN, this time targeting rig manufacturing, repair shops, and mining pools 👀  Public comment runs through Jan. 21, 2027.
 https://x.com/BitcoinMagazine/status/2135737530289103260
 
-@relai_app 2026-12-23 13:41 views=4039
+@relai_app 2026-12-23 13:41 views=4628
 There's been lots of fear and panic lately about AI breaking Bitcoin.  So @julian_liniger sat down with probably the most qualified person to debunk the quantum FUD, @adam3us from 
 https://x.com/relai_app/status/2135732517726757166
 
-@BitcoinMagazine 2026-12-23 12:57 views=51613
+@BitcoinMagazine 2026-12-23 12:57 views=52408
 JUST IN: 🇺🇦 Ukrainian President Volodymyr Zelenskyy signs law to legalize Bitcoin and crypto, allowing citizens to hold Bitcoin without declaring it until they sell 👀
 https://x.com/BitcoinMagazine/status/2135721528453165073
 
-@pete_rizzo_ 2026-12-23 12:24 views=10733
+@pete_rizzo_ 2026-12-23 12:24 views=10851
 BREAKING: 🇺🇦 PRESIDENT ZELENSKYY JUST SIGNED A LAW LEGALIZING #BITCOIN MARKETS IN UKRAINE  NATION-STATE ADOPTION IS ACCELERATING FASTER THAN EVER  ABSOLUTELY MASSIVE 🚀
 https://x.com/pete_rizzo_/status/2135713030428357020
 
-@pete_rizzo_ 2026-12-23 10:28 views=11182
+@pete_rizzo_ 2026-12-23 10:28 views=11260
 JUST IN: 🇺🇸  $10 TRILLION MORGAN STANLEY JUST SAID QUANTUM “DOESN’T INVALIDATE” THEIR #BITCOIN THESIS  UPGRADES TAKE LONGER BECAUSE BTC IS “VERY DECENTRALIZED” WITH NO CENTRAL AUTH
 https://x.com/pete_rizzo_/status/2135684040921592319
 
