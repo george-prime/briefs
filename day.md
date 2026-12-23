@@ -1,15 +1,26 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T15:15:04.500Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-23T15:16:06.099Z
 
 Analysis
-Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
-Bitcoin: Bitcoin Magazine (43,015 views, 01:57) reports Coinbase CEO Brian Armstrong said "most crypto tokens were noise and speculation," put Bitcoin first on what actually works, and said "That phase is over." Jack Mallers (26,195 views, 03:37) says non-Bitcoin tokens were an arbitrage on Bitcoin's trend, using regulatory and informational gaps to recreate less accountable central banks that print money out of thin air for insiders, and that Bitcoin was the signal. Both claims are reported, not verified.
-Tesla: Sawyer Merritt (43,815 views, 00:08Z) reports Elon says X will add an option to keep engagement metrics visible on the main feed (likes, replies and reposts). No vehicle, energy, or market claim in that post. Reported, not verified.
-What lasts: Two Bitcoin posts, about two hours apart, carry the same reported split: Bitcoin as the signal, other tokens as the fade. That is the line in circulation now.
-What is noise: Neither Bitcoin post is a checked transcript, a proof, a price, or a new rule. The X metrics note is a feed option, not a Tesla operating update.
-Open questions: Is there an Armstrong source beyond the magazine post? Is Mallers closing a phase or restating a view? Does the metrics option appear in the next hours, and does it change how these posts are read?
+Topic
+Next few hours only. Posts cluster on quantum talk, a reported Ukraine law, a reported China mining move, and claimed Tesla Cybercab deliveries. Claims are reported, not verified.
+
+Bitcoin
+Posts say Zelenskyy signed a law to legalize Bitcoin and crypto, so citizens can hold Bitcoin without declaring it until they sell. Another post says bitcoin profits are taxed at 23%, or 10% for earlier buyers, on the full sale. China is reported moving to ban mining again, aimed at rig manufacturing, repair shops, and pools, with public comment through Jan. 21, 2027. Quantum posts conflict. House leaders are reported telling banks to speed post-quantum cryptography, with a cut-off line that Bitcoin has a 52% chance of activating a quantum resistant path. Morgan Stanley is reported saying quantum does not invalidate its Bitcoin thesis because upgrades are slower with no central authority. CZ is reported saying Bitcoin will upgrade in time. Schwab is reported saying a modern wallet is already quantum proof. Adam Back is on a podcast on AI, quantum, and Bitcoin security. Separate posts link AI fear to price pressure and list governments telling people to keep emergency cash over cyberattack fears.
+
+Tesla
+Separate from Bitcoin. Posts say first customer Cybercab deliveries, a car with no steering wheel or pedals, begin Dec. 23. FSD V15.1.6 is reported rolling out. A Roadster is on view at Santana Row through Jan. 4, with Cybercab and an FSD simulator. Tesla lawyers are reported accusing Manitoba of dropping Tesla Canada from an EV rebate out of animus toward Elon Musk.
+
+What lasts
+If the text matches the posts, Ukraine changes holding and tax rules. China is a comment process on hardware and pools, not a finished ban. Quantum is a coordination issue, not a same-day event. Cybercab either reaches a customer today or the claim is public and checkable.
+
+What is noise
+Hype lines, dip-buying posts, mortgage memes, and fights over who already called Bitcoin quantum proof. Vague Robotaxi history does not matter in the next hours.
+
+Open questions
+Did the Ukraine law take effect today, and do the 23% and 10% figures match the text? What was cut off after the 52% line? Is the China item only a draft? Have any Cybercab customer deliveries happened?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-23, views at least 8000:
