@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-24 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T23:00:06.256Z
+Updated: 2026-12-23T23:15:05.875Z
 
 Analysis
 Topic
