@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T09:00:04.340Z
+Updated: 2026-12-23T09:15:06.059Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -26,14 +26,36 @@ JUST IN: BILLIONAIRE BINANCE FOUNDER CZ JUST SAID #BITCOIN WILL ABSOLUTELY UPGRA
 https://x.com/pete_rizzo_/status/2135537119552819535
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-23 03:58Z views=158224
+December 22: SpaceX became the first company in history to recover both stages of an orbital rocket. December 23: Tesla will make the world’s first customer deliveries of a fully autonomous car (Cybercab) with no steering wheel or pedals. What did you get done this week? https://t.co/uenyfOhZUo
+https://x.com/SawyerMerritt/status/2135585689379188905
 
-Reply candidates since 2026-12-23 (2):
-@BTCPrague 2026-12-23 08:16 reply_candidate views=318
-Bitcoin isn't just numbers on a screen. It runs on real machines and real energy.  Now the BTC Prague community can mine together. ⛏️
-https://x.com/BTCPrague/status/2135650621399151073
+@SawyerMerritt 2026-12-23 03:05Z views=84671
+The first customer Tesla Cybercab deliveries for personal use officially begin tomorrow (Dec 23)! https://t.co/4ZhPStvq1a
+https://x.com/SawyerMerritt/status/2135572572276207967
 
-@giacomozucco 2026-12-23 07:51 reply_candidate views=960
+@SawyerMerritt 2026-12-23 01:49Z views=37927
+Some cool Tesla Robotaxi history
+https://x.com/SawyerMerritt/status/2135553448980382021
+
+@SawyerMerritt 2026-12-23 05:38Z views=32430
+You can check out Tesla's new Roadster at their Santana Row showroom in California until January 4th. The Cybercab and Tesla's new FSD simulator are also there to check out. The simulator is a Model Y with no roof or doors that you can sit in. The interior screen shows Tesla's
+https://x.com/SawyerMerritt/status/2135610940745777425
+
+@SawyerMerritt 2026-12-23 05:10Z views=30683
+Tesla has accused the Manitoba government of “virtue signalling” by excluding Tesla Canada from its electric vehicle rebate program, the company's lawyers argued today. “The driving reason to exclude Tesla Canada was personal animus toward Elon Musk,” Tesla Canada lawyer Michael
+https://x.com/SawyerMerritt/status/2135603823074758712
+
+@SawyerMerritt 2026-12-23 07:34Z views=27293
+Tesla FSD V15.1.6 has just started rolling out. Downloading now on my Model Y https://t.co/i64qqXlvR2
+https://x.com/SawyerMerritt/status/2135640090047324255
+
+@Teslarati 2026-12-23 00:58Z views=9577
+🚨 Tesla is rolling out FSD v15.1.4 to Model Y L!
+https://x.com/Teslarati/status/2135540523083436526
+
+Reply candidates since 2026-12-23 (1):
+@giacomozucco 2026-12-23 07:51 reply_candidate views=1124
 Anthropic is so unequivocally, unredeemably, undeniably bad, that even Coinbase seems more Bitcoin-ethos-aligned in comparison.
 https://x.com/giacomozucco/status/2135644490044260732
 
@@ -50,7 +72,11 @@ https://x.com/pete_rizzo_/status/2135537119552819535
 JUST IN: 🇺🇸 Bipartisan House Financial Services and Intelligence leaders tell U.S. financial institutions to accelerate their move to post-quantum cryptography 👀  Bitcoin has a 52%
 https://x.com/BitcoinMagazine/status/2135531704152666364
 
-Breaking since 2026-12-23 (2):
+Breaking since 2026-12-23 (3):
+@pete_rizzo_ 2026-12-23 08:31 views=3685
+JUST IN: CYPHERPUNK LEGEND ADAM BACK JUST SAID HE IS BUYING THE #BITCOIN DIP  "I'M STACKING THIS BTC PRICE LEVEL AS FAST AS I CAN"  HE KNOWS WHAT'S COMING 🚀
+https://x.com/pete_rizzo_/status/2135654394935021923
+
 @pete_rizzo_ 2026-12-23 00:45 views=9207
 JUST IN: BILLIONAIRE BINANCE FOUNDER CZ JUST SAID #BITCOIN WILL ABSOLUTELY UPGRADE FOR QUANTUM  “IF QUANTUM IS GOING TO CRACK BTC NEXT MONTH, I GUARANTEE WE WILL UPGRADE IT THIS MO
 https://x.com/pete_rizzo_/status/2135537119552819535
