@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-23 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-23T06:15:04.815Z
+Updated: 2026-12-23T06:30:06.533Z
 
 Analysis
 Topic: Next hours only. Three posts from 2026-12-21. No prices in the source. Bitcoin and Tesla stay separate.
@@ -13,44 +13,78 @@ Open questions: Is there an Armstrong source beyond the magazine post? Is Maller
 
 Viral posts:
 Bitcoin viral originals since 2026-12-23, views at least 8000:
+@BitcoinMagazine 2026-12-23 00:23 views=42134
+JUST IN: 🇺🇸 Bipartisan House Financial Services and Intelligence leaders tell U.S. financial institutions to accelerate their move to post-quantum cryptography 👀  Bitcoin has a 52% chance of activating a quantum-resistan
+https://x.com/BitcoinMagazine/status/2135531704152666364
+
 @pete_rizzo_ 2026-12-23 00:45 views=9207
 JUST IN: BILLIONAIRE BINANCE FOUNDER CZ JUST SAID #BITCOIN WILL ABSOLUTELY UPGRADE FOR QUANTUM  “IF QUANTUM IS GOING TO CRACK BTC NEXT MONTH, I GUARANTEE WE WILL UPGRADE IT THIS MONTH”  “IT’S NOT A QUESTION”  THE SMARTES
 https://x.com/pete_rizzo_/status/2135537119552819535
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-23 03:05Z views=72299
+@SawyerMerritt 2026-12-23 03:05Z views=73584
 The first customer Tesla Cybercab deliveries for personal use officially begin tomorrow (Dec 23)! https://t.co/4ZhPStvq1a
 https://x.com/SawyerMerritt/status/2135572572276207967
 
-@SawyerMerritt 2026-12-23 03:58Z views=35567
+@SawyerMerritt 2026-12-23 03:58Z views=36769
 December 22: SpaceX became the first company in history to recover both stages of an orbital rocket. December 23: Tesla will make the world’s first customer deliveries of a fully autonomous car (Cybercab) with no steering wheel or pedals. What did you get done this week? https://t.co/uenyfOhZUo
 https://x.com/SawyerMerritt/status/2135585689379188905
 
-@SawyerMerritt 2026-12-23 01:49Z views=34181
+@SawyerMerritt 2026-12-23 01:49Z views=34608
 Some cool Tesla Robotaxi history
 https://x.com/SawyerMerritt/status/2135553448980382021
 
-@SawyerMerritt 2026-12-23 05:10Z views=16961
+@SawyerMerritt 2026-12-23 05:10Z views=18800
 Tesla has accused the Manitoba government of “virtue signalling” by excluding Tesla Canada from its electric vehicle rebate program, the company's lawyers argued today. “The driving reason to exclude Tesla Canada was personal animus toward Elon Musk,” Tesla Canada lawyer Michael
 https://x.com/SawyerMerritt/status/2135603823074758712
 
-@SawyerMerritt 2026-12-23 05:38Z views=15231
+@SawyerMerritt 2026-12-23 05:38Z views=18033
 You can check out Tesla's new Roadster at their Santana Row showroom in California until January 4th. The Cybercab and Tesla's new FSD simulator are also there to check out. The simulator is a Model Y with no roof or doors that you can sit in. The interior screen shows Tesla's
 https://x.com/SawyerMerritt/status/2135610940745777425
 
-@Teslarati 2026-12-23 00:58Z views=8312
+@Teslarati 2026-12-23 00:58Z views=8438
 🚨 Tesla is rolling out FSD v15.1.4 to Model Y L!
 https://x.com/Teslarati/status/2135540523083436526
 
 Reply candidates since 2026-12-23 (0):
 None.
 
-Highlights since 2026-12-23, every original at 8000 views or more (1):
+Highlights since 2026-12-23, every original at 8000 views or more (2):
 @pete_rizzo_ 2026-12-23 00:45 views=9207
 JUST IN: BILLIONAIRE BINANCE FOUNDER CZ JUST SAID #BITCOIN WILL ABSOLUTELY UPGRADE FOR QUANTUM  “IF QUANTUM IS GOING TO CRACK BTC NEXT MONTH, I GUARANTEE WE WILL UPGRADE IT THIS MO
 https://x.com/pete_rizzo_/status/2135537119552819535
 
-Breaking since 2026-12-23 (1):
+@BitcoinMagazine 2026-12-23 00:23 views=42134
+JUST IN: 🇺🇸 Bipartisan House Financial Services and Intelligence leaders tell U.S. financial institutions to accelerate their move to post-quantum cryptography 👀  Bitcoin has a 52%
+https://x.com/BitcoinMagazine/status/2135531704152666364
+
+Breaking since 2026-12-23 (2):
 @pete_rizzo_ 2026-12-23 00:45 views=9207
 JUST IN: BILLIONAIRE BINANCE FOUNDER CZ JUST SAID #BITCOIN WILL ABSOLUTELY UPGRADE FOR QUANTUM  “IF QUANTUM IS GOING TO CRACK BTC NEXT MONTH, I GUARANTEE WE WILL UPGRADE IT THIS MO
 https://x.com/pete_rizzo_/status/2135537119552819535
+
+@BitcoinMagazine 2026-12-23 00:23 views=42134
+JUST IN: 🇺🇸 Bipartisan House Financial Services and Intelligence leaders tell U.S. financial institutions to accelerate their move to post-quantum cryptography 👀  Bitcoin has a 52%
+https://x.com/BitcoinMagazine/status/2135531704152666364
+
+Viral hooks detected:
+
+1. Ein oder zwei Zeilen, Frage am Ende
+Beispiel: https://x.com/100xdump/status/2130302169031254131
+Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
+Wie es funktioniert: Eine Behauptung, dann eine Frage mit zwei Seiten. Keine Liste, kein Bild, kein Link. Der Leser muss sich entscheiden.
+
+2. Foto, Text nur als Rahmen
+Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
+Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https:
+Wie es funktioniert: Das Bild trägt den Post. Der Text nennt nur, was man sehen soll.
+
+3. Mehrere Zeilen, konkrete Frage
+Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
+Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
+Wie es funktioniert: Erst die Lage, dann die Frage. Keine Liste, keine Medien. Am Ende werden ein paar Accounts angesprochen.
+
+4. Kurzer Satz über einem Quote
+Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
+Text: Buy/Work to get Bitcoin
+Wie es funktioniert: Eine Zeile eigene Meinung. Der zitierte Post liefert den Kontext.
