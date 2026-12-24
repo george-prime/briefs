@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-24 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-24T04:45:06.081Z
+Updated: 2026-12-24T05:00:06.000Z
 
 Analysis
 Topic
@@ -27,31 +27,31 @@ Bitcoin viral originals since 2026-12-24, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-23 23:49Z views=112923
+@SawyerMerritt 2026-12-23 23:49Z views=116284
 Oct 2024: "Tesla will not deliver a Cybercab for under $30k before the end of 2026." Dec 2026: "Well sure, Tesla delivered some Cybercabs for $29,990, but they weren’t to "normal" customers." Deliveries happened. To normal customers. Y'all were wrong. Deal with it 😂
 https://x.com/SawyerMerritt/status/2135885506563252345
 
-@SawyerMerritt 2026-12-23 23:51Z views=97442
+@SawyerMerritt 2026-12-23 23:51Z views=99974
 Tesla has introduced an Aero Cargo Box in the U.S. for $1,250 for the Model Y and Model Y L. "The box's bottom curvature aligns perfectly to the shape of the Model Y keeping the car's airflow undisturbed, minimizing wind noise and range impact. Designed to fit securely on the https://t.co/6KVRUzqENI
 https://x.com/SawyerMerritt/status/2135886146265604236
 
-@SawyerMerritt 2026-12-23 23:18Z views=57657
+@SawyerMerritt 2026-12-23 23:18Z views=58884
 Another Cybercab has been delivered to a normal customer in Austin for personal use! Congrats, Sat!
 https://x.com/SawyerMerritt/status/2135877737017413762
 
-@SawyerMerritt 2026-12-24 00:41Z views=49964
+@SawyerMerritt 2026-12-24 00:41Z views=51208
 The Cybercab's official EPA range is 279 miles from a 47.6 kWh battery. It also has 60% US/Canadian parts content, which I think makes it the most American-made fully autonomous car. Also the most efficient car in the world. https://t.co/hntQNnwTyN
 https://x.com/SawyerMerritt/status/2135898731710972158
 
-@SawyerMerritt 2026-12-24 00:13Z views=49247
+@SawyerMerritt 2026-12-24 00:13Z views=50339
 Here's what Tesla's new Reality View looks like on the Cybercab's 21" screen https://t.co/XBNkc6rUvW
 https://x.com/SawyerMerritt/status/2135891646932041880
 
-@SawyerMerritt 2026-12-24 00:12Z views=29716
+@SawyerMerritt 2026-12-24 00:12Z views=30273
 85 new Tesla Semi trucks spotted in Nevada, a new record. https://t.co/oXCZjVmYhI
 https://x.com/SawyerMerritt/status/2135891249471090720
 
-@SawyerMerritt 2026-12-24 03:40Z views=19743
+@SawyerMerritt 2026-12-24 03:40Z views=21592
 Construction progressing nicely at the site for Tesla's upcoming $10 billion solar factory in Texas, which will produce 100GW/year. Combined, the buildings will be 15 million sqft. Construction is expected to finish in 2028, with commercial operations starting in early 2029. https://t.co/pGrZNHNClQ
 https://x.com/SawyerMerritt/status/2135943611309240743
 
