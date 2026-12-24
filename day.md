@@ -1,26 +1,15 @@
 Day Brief
 Window start: 2026-12-24 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-24T07:15:04.218Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-24T07:15:44.158Z
 
 Analysis
-Topic
-Next few hours only. Posts cluster on quantum talk, a reported Ukraine law, a reported China mining move, and claimed Tesla Cybercab deliveries. Claims are reported, not verified.
-
-Bitcoin
-Posts say Zelenskyy signed a law to legalize Bitcoin and crypto, so citizens can hold Bitcoin without declaring it until they sell. Another post says bitcoin profits are taxed at 23%, or 10% for earlier buyers, on the full sale. China is reported moving to ban mining again, aimed at rig manufacturing, repair shops, and pools, with public comment through Jan. 21, 2027. Quantum posts conflict. House leaders are reported telling banks to speed post-quantum cryptography, with a cut-off line that Bitcoin has a 52% chance of activating a quantum resistant path. Morgan Stanley is reported saying quantum does not invalidate its Bitcoin thesis because upgrades are slower with no central authority. CZ is reported saying Bitcoin will upgrade in time. Schwab is reported saying a modern wallet is already quantum proof. Adam Back is on a podcast on AI, quantum, and Bitcoin security. Separate posts link AI fear to price pressure and list governments telling people to keep emergency cash over cyberattack fears.
-
-Tesla
-Separate from Bitcoin. Posts say first customer Cybercab deliveries, a car with no steering wheel or pedals, begin Dec. 23. FSD V15.1.6 is reported rolling out. A Roadster is on view at Santana Row through Jan. 4, with Cybercab and an FSD simulator. Tesla lawyers are reported accusing Manitoba of dropping Tesla Canada from an EV rebate out of animus toward Elon Musk.
-
-What lasts
-If the text matches the posts, Ukraine changes holding and tax rules. China is a comment process on hardware and pools, not a finished ban. Quantum is a coordination issue, not a same-day event. Cybercab either reaches a customer today or the claim is public and checkable.
-
-What is noise
-Hype lines, dip-buying posts, mortgage memes, and fights over who already called Bitcoin quantum proof. Vague Robotaxi history does not matter in the next hours.
-
-Open questions
-Did the Ukraine law take effect today, and do the 23% and 10% figures match the text? What was cut off after the 52% line? Is the China item only a draft? Have any Cybercab customer deliveries happened?
+Topic: Next few hours. No Bitcoin viral original in the supplied set. Tesla is a same-night cluster from @SawyerMerritt on Cybercab deliveries, plus product notes.
+Bitcoin: None at 8000+ views since 2026-12-24. Only reply candidate: @pete_rizzo_ at 2759 views, an El Salvador Christmas tree post calling it BTC country. Reported image post, not a price or policy event.
+Tesla: All from @SawyerMerritt, reported not verified. Loudest post (141791 views) says an Oct 2024 line that Tesla would not deliver a Cybercab under $30k before end of 2026 was wrong, and that some went out at $29,990 to normal customers. He also says another Cybercab went to a normal customer in Austin for personal use (Congrats, Sat). Separate posts: Aero Cargo Box at $1,250 for Model Y and Model Y L; official EPA range 279 miles from a 47.6 kWh battery, 60% US/Canadian parts, which he thinks makes it the most American-made fully autonomous car and the most efficient car in the world; Reality View on the 21 inch screen; 85 Semi trucks spotted in Nevada, called a new record.
+What lasts: Whether a primary source confirms a normal-customer Cybercab handoff and the $29,990 figure. Until then it is one account's claim.
+What is noise: The Christmas tree reply. Victory tone. Cargo box, screen clip, and Semi spot count do not change the next hours.
+Open questions: Is normal customer and $29,990 in a Tesla record, or only in his posts? Does any Bitcoin original clear 8000 views before the next brief?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-24, views at least 8000:
