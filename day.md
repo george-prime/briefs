@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-24 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-24T10:00:05.238Z
+Updated: 2026-12-24T10:15:06.048Z
 
 Analysis
 Topic: Next few hours. No Bitcoin viral original in the supplied set. Tesla is a same-night cluster from @SawyerMerritt on Cybercab deliveries, plus product notes.
@@ -18,52 +18,52 @@ BREAKING: 🇺🇸 Gemini announces 99.87% of its Bitcoin and UTXO assets are no
 https://x.com/BitcoinMagazine/status/2135920194526515375
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-24 03:40Z views=502802
+@SawyerMerritt 2026-12-24 03:40Z views=549049
 Construction progressing nicely at the site for Tesla's upcoming $10 billion solar factory in Texas, which will produce 100GW/year. Combined, the buildings will be 15 million sqft. Construction is expected to finish in 2028, with commercial operations starting in early 2029. https://t.co/pGrZNHNClQ
 https://x.com/SawyerMerritt/status/2135943611309240743
 
-@SawyerMerritt 2026-12-23 23:49Z views=161406
+@SawyerMerritt 2026-12-23 23:49Z views=162784
 Oct 2024: "Tesla will not deliver a Cybercab for under $30k before the end of 2026." Dec 2026: "Well sure, Tesla delivered some Cybercabs for $29,990, but they weren’t to "normal" customers." Deliveries happened. To normal customers. Y'all were wrong. Deal with it 😂
 https://x.com/SawyerMerritt/status/2135885506563252345
 
-@SawyerMerritt 2026-12-23 23:51Z views=128121
+@SawyerMerritt 2026-12-23 23:51Z views=128983
 Tesla has introduced an Aero Cargo Box in the U.S. for $1,250 for the Model Y and Model Y L. "The box's bottom curvature aligns perfectly to the shape of the Model Y keeping the car's airflow undisturbed, minimizing wind noise and range impact. Designed to fit securely on the https://t.co/6KVRUzqENI
 https://x.com/SawyerMerritt/status/2135886146265604236
 
-@SawyerMerritt 2026-12-23 23:18Z views=72596
+@SawyerMerritt 2026-12-23 23:18Z views=73069
 Another Cybercab has been delivered to a normal customer in Austin for personal use! Congrats, Sat!
 https://x.com/SawyerMerritt/status/2135877737017413762
 
-@SawyerMerritt 2026-12-24 00:41Z views=64075
+@SawyerMerritt 2026-12-24 00:41Z views=64565
 The Cybercab's official EPA range is 279 miles from a 47.6 kWh battery. It also has 60% US/Canadian parts content, which I think makes it the most American-made fully autonomous car. Also the most efficient car in the world. https://t.co/hntQNnwTyN
 https://x.com/SawyerMerritt/status/2135898731710972158
 
-@SawyerMerritt 2026-12-24 00:13Z views=62259
+@SawyerMerritt 2026-12-24 00:13Z views=62623
 Here's what Tesla's new Reality View looks like on the Cybercab's 21" screen https://t.co/XBNkc6rUvW
 https://x.com/SawyerMerritt/status/2135891646932041880
 
-@SawyerMerritt 2026-12-24 00:12Z views=37977
+@SawyerMerritt 2026-12-24 00:12Z views=38249
 85 new Tesla Semi trucks spotted in Nevada, a new record. https://t.co/oXCZjVmYhI
 https://x.com/SawyerMerritt/status/2135891249471090720
 
-@SawyerMerritt 2026-12-24 07:52Z views=16208
+@SawyerMerritt 2026-12-24 07:52Z views=17076
 Elon on Tesla’s upcoming $10B solar factory:
 https://x.com/SawyerMerritt/status/2136007022671704260
 
 Reply candidates since 2026-12-24 (4):
-@pete_rizzo_ 2026-12-24 09:01 reply_candidate views=3808
+@pete_rizzo_ 2026-12-24 09:01 reply_candidate views=4310
 🎄 MEXICAN BILLIONAIRE RICARDO SALINAS GIVING THE BEST EVER CHRISTMAS ADVICE:  “INVEST IN #BITCOIN”  “STAY AWAY FROM FIAT MONEY”  “IT’S MADE OF PAPER AND LIES”  HE’S ABSOLUTELY RIGH
 https://x.com/pete_rizzo_/status/2136024330488475657
 
-@relai_app 2026-12-24 08:08 reply_candidate views=757
+@relai_app 2026-12-24 08:08 reply_candidate views=805
 How to protect yourself from Bitcoin crashes:  Think in Bitcoin  1 BTC = 1 BTC
 https://x.com/relai_app/status/2136011096255308218
 
-@BTCPrague 2026-12-24 08:00 reply_candidate views=517
+@BTCPrague 2026-12-24 08:00 reply_candidate views=532
 Somewhere, a node has been running quietly in a closet for years.  Respect to whoever set it up. 🧡
 https://x.com/BTCPrague/status/2136009100374806552
 
-@pete_rizzo_ 2026-12-24 06:30 reply_candidate views=7495
+@pete_rizzo_ 2026-12-24 06:30 reply_candidate views=7942
 🇸🇻 EL SALVADOR DISPLAYING A #BITCOIN CHRISTMAS TREE FOR ALL CITIZENS TO SEE  THIS IS BTC COUNTRY   LOVE TO SEE IT 🎄🧡
 https://x.com/pete_rizzo_/status/2135986328978514000
 
