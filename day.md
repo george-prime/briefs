@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-25 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-25T10:45:05.541Z
+Updated: 2026-12-25T11:00:05.982Z
 
 Analysis
 Topic: Next few hours on 2026-12-25. Supplied posts only.
@@ -13,28 +13,36 @@ Open questions: Does any Bitcoin original clear 8000 views later today? Is the G
 
 Viral posts:
 Bitcoin viral originals since 2026-12-25, views at least 8000:
-None.
+@pete_rizzo_ 2026-12-25 06:35 views=10815
+THE SAMOURAI #BITCOIN DEVELOPERS SPENDING THEIR LAST CHRISTMAS WITH THEIR FAMILIES  TODAY, THEY’RE LOCKED IN JAIL   ALL FOR WRITING FREE SOFTWARE   LIKE, IF YOU WANT THEM TO BE FREED IMMEDIATELY 👏
+https://x.com/pete_rizzo_/status/2136349975487320266
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-25 05:15Z views=540783
+@Tesla 2026-12-25 05:15Z views=553868
 🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄
 https://x.com/Tesla/status/2136329850806055144
 
-Reply candidates since 2026-12-25 (3):
-@relai_app 2026-12-25 08:08 reply_candidate views=732
+Reply candidates since 2026-12-25 (4):
+@niftynei 2026-12-25 10:42 reply_candidate views=161
+Frohe Weihnachten, merry christmas, everyone!  it was such enormous gift to be able to spend time with so many of you in 2026   hope Santa brings you that softfork you’ve been drea
+https://x.com/niftynei/status/2136412352366969037
+
+@relai_app 2026-12-25 08:08 reply_candidate views=752
 Friday market update:  1 BTC = 1 BTC
 https://x.com/relai_app/status/2136373497395916920
 
-@BTCPrague 2026-12-25 07:01 reply_candidate views=645
+@BTCPrague 2026-12-25 07:01 reply_candidate views=655
 Somebody is reading the Bitcoin whitepaper for the first time today.  Nine pages. Welcome. 🙏🧡
 https://x.com/BTCPrague/status/2136356524326899922
 
-@getAlby 2026-12-25 06:03 reply_candidate views=519
+@getAlby 2026-12-25 06:03 reply_candidate views=538
 So much positive feedback on Goldfish these past days. Thank you, it means a lot to us!   The prompt @georgje mentions has your own AI agent check the code: https://goldfish.getalb
 https://x.com/getAlby/status/2136341958541111730
 
-Highlights since 2026-12-25, every original at 8000 views or more (0):
-None.
+Highlights since 2026-12-25, every original at 8000 views or more (1):
+@pete_rizzo_ 2026-12-25 06:35 views=10815
+THE SAMOURAI #BITCOIN DEVELOPERS SPENDING THEIR LAST CHRISTMAS WITH THEIR FAMILIES  TODAY, THEY’RE LOCKED IN JAIL   ALL FOR WRITING FREE SOFTWARE   LIKE, IF YOU WANT THEM TO BE FRE
+https://x.com/pete_rizzo_/status/2136349975487320266
 
 Breaking since 2026-12-25 (0):
 None.
