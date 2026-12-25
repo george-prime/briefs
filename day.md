@@ -1,15 +1,21 @@
 Day Brief
 Window start: 2026-12-25 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-25T15:15:05.317Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-25T15:16:35.206Z
 
 Analysis
-Topic: Next few hours on 2026-12-25. Supplied posts only.
-Bitcoin: No viral originals at or above 8000 views. Highlights: none. Breaking: none.
-Tesla: Kept separate. @Tesla at 05:15Z, 320024 views, posted a Christmas greeting from Tesla. No price, product, or timeline claim in that post.
-What lasts: No new Bitcoin fact in this window. The Tesla post is a holiday note with wide reach, not an operating update.
-What is noise: Treating the greeting as news. One reply candidate, @getAlby at 06:03Z, 322 views, reports positive feedback on Goldfish and says a prompt @georgje mentions has an AI agent check the code. The supplied link is cut off. That claim is not verified here.
-Open questions: Does any Bitcoin original clear 8000 views later today? Is the Goldfish note worth a reply given the view count and incomplete link?
+Topic
+Christmas Day supply is thin. One Bitcoin post is above 8000 views. Tesla is a greeting. Breaking count is zero.
+Bitcoin
+@pete_rizzo_ (10815 views) says Samourai Bitcoin developers are spending their last Christmas with their families, and that today they are locked in jail for writing free software. He asks for likes if you want them freed immediately. That is his claim, not a verified update. Lower posts: @SimplyBitcoin says somebody is buying every Bitcoin you panic sell and has a nicer boat (3198 views), and reports Ricardo Salinas saying stay away from fiat money, naming the dollar, euro, yen, and peso (4573 views). @niftynei posts a Christmas note and hopes for a softfork (948 views). @BTCPrague says somebody is reading the whitepaper for the first time (830 views). @relai_app says 1 BTC = 1 BTC (1105 views). @getAlby thanks people for Goldfish feedback and says a prompt @georgje mentions has an AI agent check the code (799 views).
+Tesla
+@SawyerMerritt (23325 views) posted Merry Christmas and a link. Supplied text has no Tesla product, delivery, or market claim.
+What lasts
+Only the jail and free software claim has Bitcoin reach in this set. It is the item to watch for replies in the next hours. The claim is not verified here.
+What is noise
+Holiday lines, the boat line, 1 BTC = 1 BTC, the whitepaper welcome, the softfork wish, Goldfish thanks, and the Tesla Christmas post. None add a fact for the next hours.
+Open questions
+Posts do not name the developers, the charge, the court, or a date. No price and no protocol event in the supply. No Tesla operating item in the supply.
 
 Viral posts:
 Bitcoin viral originals since 2026-12-25, views at least 8000:
@@ -18,7 +24,9 @@ THE SAMOURAI #BITCOIN DEVELOPERS SPENDING THEIR LAST CHRISTMAS WITH THEIR FAMILI
 https://x.com/pete_rizzo_/status/2136349975487320266
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-25 14:13Z views=23325
+Merry Christmas! 🎄🎁 https://t.co/zwSoM63i96
+https://x.com/SawyerMerritt/status/2136465472250138779
 
 Reply candidates since 2026-12-25 (6):
 @SimplyBitcoin 2026-12-25 12:03 reply_candidate views=3198
