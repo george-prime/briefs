@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-25 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-25T18:15:05.794Z
+Updated: 2026-12-25T18:30:06.641Z
 
 Analysis
 Topic
@@ -19,11 +19,11 @@ Posts do not name the developers, the charge, the court, or a date. No price and
 
 Viral posts:
 Bitcoin viral originals since 2026-12-25, views at least 8000:
-@BitcoinMagazine 2026-12-25 14:21 views=40808
+@BitcoinMagazine 2026-12-25 14:21 views=42529
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄
 https://x.com/BitcoinMagazine/status/2136467423343608135
 
-@BitcoinMagazine 2026-12-25 16:30 views=27524
+@BitcoinMagazine 2026-12-25 16:30 views=28450
 Bitcoin Christmas in El Salvador (2024) 🇸🇻
 https://x.com/BitcoinMagazine/status/2136499713025446117
 
@@ -36,77 +36,77 @@ GIANT #BITCOIN LOGO PROJECTED ONTO THE EU CENTRAL BANK  FIX THE MONEY, FIX THE W
 https://x.com/pete_rizzo_/status/2136463222861414747
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-25 05:15Z views=937427
+@Tesla 2026-12-25 05:15Z views=945307
 🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄
 https://x.com/Tesla/status/2136329850806055144
 
-@SawyerMerritt 2026-12-25 14:13Z views=43738
+@SawyerMerritt 2026-12-25 14:13Z views=44839
 Merry Christmas! 🎄🎁 https://t.co/zwSoM63i96
 https://x.com/SawyerMerritt/status/2136465472250138779
 
-@TeslaNerdDE 2026-12-25 13:25Z views=10468
+@TeslaNerdDE 2026-12-25 13:25Z views=11194
 Das ist jetzt nicht euer Ernst, oder @tagesschau? 😳 Zeigt uns doch bitte mal einen Mercedes Kunden, der genauso teilautonom durch europäische Städte fährt. Wir warten … 😂🤷🏽‍♂️ Liebe Grüße aus der Zukunft 🙋🏽‍♂️ https://t.co/Bd1nAHEz19
 https://x.com/TeslaNerdDE/status/2136453316502818995
 
 Reply candidates since 2026-12-25 (13):
-@jimmysong 2026-12-25 17:25 reply_candidate views=2170
+@jimmysong 2026-12-25 17:25 reply_candidate views=2597
 What if PQ outputs are a dud? That is, the AI scare turns out to be a nothingburger, most people don't end up using them. A soft fork creates a lot of work for all the wallet devel
 https://x.com/jimmysong/status/2136513779143688416
 
-@BitcoinMagazine 2026-12-25 16:30 reply_candidate views=27635
+@BitcoinMagazine 2026-12-25 16:30 reply_candidate views=28550
 Bitcoin Christmas in El Salvador (2024) 🇸🇻
 https://x.com/BitcoinMagazine/status/2136499713025446117
 
-@SimplyBitcoin 2026-12-25 16:14 reply_candidate views=2689
+@SimplyBitcoin 2026-12-25 16:14 reply_candidate views=2804
 DEVELOPING: China is moving to ban the manufacturing, sale, storage and repair of Bitcoin mining equipment.  Despite banning Bitcoin mining in 2021, China still accounts for nearly
 https://x.com/SimplyBitcoin/status/2136495792273932583
 
-@benthecarman 2026-12-25 16:07 reply_candidate views=2604
+@benthecarman 2026-12-25 16:07 reply_candidate views=2793
 Merry Christmas everyone 🎄  Was bored in the car with no one to argue about consensus changes with so I built a game where we can all finally fight it out.  https://wayvhash.benthe
 https://x.com/benthecarman/status/2136493923963199745
 
-@CashuBTC 2026-12-25 15:30 reply_candidate views=1207
+@CashuBTC 2026-12-25 15:30 reply_candidate views=1232
 2026 is wrapping up, so we're looking back.  From now until the end of the year, we'll share a Cashu highlight every day.  Let's go! 👇
 https://x.com/CashuBTC/status/2136484612310437941
 
-@TFTC21 2026-12-25 14:49 reply_candidate views=2131
+@TFTC21 2026-12-25 14:49 reply_candidate views=2178
 It would take six more days like Christmas Eve to get spot bitcoin ETFs back to even for December.  They took in $282 million Thursday and ended the week up $7.6 million, but they'
 https://x.com/TFTC21/status/2136474297690382593
 
-@BitcoinMagazine 2026-12-25 14:21 reply_candidate views=40808
+@BitcoinMagazine 2026-12-25 14:21 reply_candidate views=42529
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄
 https://x.com/BitcoinMagazine/status/2136467423343608135
 
-@SimplyBitcoin 2026-12-25 12:03 reply_candidate views=4007
+@SimplyBitcoin 2026-12-25 12:03 reply_candidate views=4049
 Somebody is buying every Bitcoin you panic sell.  He has a much nicer boat than you and he'd like you to keep going.
 https://x.com/SimplyBitcoin/status/2136432767634194892
 
-@SimplyBitcoin 2026-12-25 12:00 reply_candidate views=6259
+@SimplyBitcoin 2026-12-25 12:00 reply_candidate views=6383
 🇲🇽 Mexican Billionaire Ricardo Salinas says, "Stay away from Fiat money."  "The Dollar, Euro, Yen or Peso, they're all the same story. It's fake money made of paper and lies."  "Th
 https://x.com/SimplyBitcoin/status/2136431783726153804
 
-@niftynei 2026-12-25 10:42 reply_candidate views=1259
+@niftynei 2026-12-25 10:42 reply_candidate views=1271
 Frohe Weihnachten, merry christmas, everyone!  it was such enormous gift to be able to spend time with so many of you in 2026   hope Santa brings you that softfork you’ve been drea
 https://x.com/niftynei/status/2136412352366969037
 
-@relai_app 2026-12-25 08:08 reply_candidate views=1407
+@relai_app 2026-12-25 08:08 reply_candidate views=1418
 Friday market update:  1 BTC = 1 BTC
 https://x.com/relai_app/status/2136373497395916920
 
-@BTCPrague 2026-12-25 07:01 reply_candidate views=891
+@BTCPrague 2026-12-25 07:01 reply_candidate views=895
 Somebody is reading the Bitcoin whitepaper for the first time today.  Nine pages. Welcome. 🙏🧡
 https://x.com/BTCPrague/status/2136356524326899922
 
-@getAlby 2026-12-25 06:03 reply_candidate views=986
+@getAlby 2026-12-25 06:03 reply_candidate views=994
 So much positive feedback on Goldfish these past days. Thank you, it means a lot to us!   The prompt @georgje mentions has your own AI agent check the code: https://goldfish.getalb
 https://x.com/getAlby/status/2136341958541111730
 
 Highlights since 2026-12-25, every original at 8000 views or more (4):
-@BitcoinMagazine 2026-12-25 16:30 views=27635
+@BitcoinMagazine 2026-12-25 16:30 views=28550
 Bitcoin Christmas in El Salvador (2024) 🇸🇻
 https://x.com/BitcoinMagazine/status/2136499713025446117
 
-@BitcoinMagazine 2026-12-25 14:21 views=40808
+@BitcoinMagazine 2026-12-25 14:21 views=42529
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄
 https://x.com/BitcoinMagazine/status/2136467423343608135
 
@@ -127,7 +127,7 @@ https://x.com/pete_rizzo_/status/2136495274956595568
 JUST IN: Coinbase confirms corporate funds were stolen through a now-patched deposit processing bug.  On-chain analysts flagged roughly $80 MILLION in suspicious withdrawals.  Coin
 https://x.com/SimplyBitcoin/status/2136476235622765040
 
-@BitcoinMagazine 2026-12-25 14:21 views=40808
+@BitcoinMagazine 2026-12-25 14:21 views=42529
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄
 https://x.com/BitcoinMagazine/status/2136467423343608135
 
