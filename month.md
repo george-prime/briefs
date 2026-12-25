@@ -106,7 +106,8 @@ Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our 
 https://x.com/Strategy/status/2132461243634008159
 
 @BitcoinMagazine 2026-12-14 11:51 views=191231
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours now."
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours now."
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @natbrunell 2026-12-22 14:29 views=187539
@@ -242,7 +243,10 @@ JUST IN: Binance founder CZ sold $2 billion in USD1 stablecoin "to make investme
 https://x.com/BitcoinMagazine/status/2133568858136940893
 
 @BitcoinMagazine 2026-12-20 20:06 views=120058
-JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insurance  "There is no reason to rush post-qu
+JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements
+• No hard forks
+• No forcing anyone to move coins
+• Upgrades as insurance  "There is no reason to rush post-qu
 https://x.com/BitcoinMagazine/status/2134742161702949027
 
 @BitcoinMagazine 2026-12-22 13:17 views=119084
@@ -1284,7 +1288,9 @@ Das Team von @BitBoxSwiss untersucht gerade ein potenzielles Datenleck bei einem
 https://x.com/blocktrainer/status/2135029973551391148
 
 @bitrefill 2026-12-21 15:06 reply_candidate views=7162
-Could you live a week on Internet Money? Prove it.  Build a Bitrefill wishlist under $100 that gets you through the week, and post a screenshot below.  Every day until Christmas we
+Could you live a week on Internet Money? Prove it. 
+Build a Bitrefill wishlist under $100 that gets you through the week, and post a screenshot below. 
+Every day until Christmas we
 https://x.com/bitrefill/status/2135029118244659676
 
 @BTCPrague 2026-12-21 15:01 reply_candidate views=803
@@ -1380,7 +1386,10 @@ JUST IN: Adam Back says he thinks Satoshi Nakamoto will move his Bitcoin followi
 https://x.com/SimplyBitcoin/status/2134742998046962063
 
 @BitcoinMagazine 2026-12-20 20:06 reply_candidate views=120058
-JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insura
+JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements
+• No hard forks
+• No forcing anyone to move coins
+• Upgrades as insura
 https://x.com/BitcoinMagazine/status/2134742161702949027
 
 @pete_rizzo_ 2026-12-20 19:20 reply_candidate views=32848
@@ -2512,7 +2521,8 @@ Less to trust. 🐟  Goldfish is an open-source bitcoin signer from Alby, built 
 https://x.com/getAlby/status/2132838342198710744
 
 @CashuBTC 2026-12-15 14:00 reply_candidate views=3329
-🦊  Foxy: A Cashu ecash wallet for iOS that reaches the mint through its own Tor.
+🦊
+ Foxy: A Cashu ecash wallet for iOS that reaches the mint through its own Tor.
 https://x.com/CashuBTC/status/2132838095070597294
 
 @callebtc 2026-12-15 13:58 reply_candidate views=9657
@@ -2804,7 +2814,8 @@ David Chaum (@chaumdotcom), who invented ecash, released a post-quantum tool for
 https://x.com/TFTC21/status/2132445727938736471
 
 @BitcoinMagazine 2026-12-14 11:51 reply_candidate views=191231
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @knutsvanholm 2026-12-14 11:46 reply_candidate views=2652
@@ -5589,7 +5600,10 @@ JUST IN: Adam Back says he thinks Satoshi Nakamoto will move his Bitcoin followi
 https://x.com/SimplyBitcoin/status/2134742998046962063
 
 @BitcoinMagazine 2026-12-20 20:06 views=120058
-JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insura
+JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements
+• No hard forks
+• No forcing anyone to move coins
+• Upgrades as insura
 https://x.com/BitcoinMagazine/status/2134742161702949027
 
 @pete_rizzo_ 2026-12-20 19:20 views=32848
@@ -6557,7 +6571,8 @@ David Chaum (@chaumdotcom), who invented ecash, released a post-quantum tool for
 https://x.com/TFTC21/status/2132445727938736471
 
 @BitcoinMagazine 2026-12-14 11:51 views=191231
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @blocktrainer 2026-12-14 11:20 views=9600
@@ -8462,7 +8477,10 @@ JUST IN: Adam Back says he thinks Satoshi Nakamoto will move his Bitcoin followi
 https://x.com/SimplyBitcoin/status/2134742998046962063
 
 @BitcoinMagazine 2026-12-20 20:06 views=120058
-JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements • No hard forks • No forcing anyone to move coins • Upgrades as insura
+JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade:  • Options, not requirements
+• No hard forks
+• No forcing anyone to move coins
+• Upgrades as insura
 https://x.com/BitcoinMagazine/status/2134742161702949027
 
 @BitcoinMagazine 2026-12-20 19:08 views=709408
@@ -8850,7 +8868,8 @@ BREAKING: MICHAEL SAYLOR'S STRATEGY JUST ANNOUNCED THEY BOUGHT 500 #BITCOIN WORT
 https://x.com/pete_rizzo_/status/2132459628743069797
 
 @BitcoinMagazine 2026-12-14 11:51 views=191231
-JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀  "Bitcoiners, it's yours
+JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum "shadow key" with no fork 👀 
+"Bitcoiners, it's yours
 https://x.com/BitcoinMagazine/status/2132443342571270239
 
 @BitcoinMagazine 2026-12-14 10:50 views=76502
@@ -9512,25 +9531,3 @@ https://x.com/pete_rizzo_/status/2129018131477872838
 @SimplyBitcoin 2026-12-05 00:30 views=4033
 JUST IN: 🚨 Tucker Carlson asks Irish journalist Chay Bowes how European Union sanctions cut his family off from the banking system, making the case for why Bitcoin is necessary.  "
 https://x.com/SimplyBitcoin/status/2129010546871779791
-
-Viral hooks detected:
-
-1. Ein oder zwei Zeilen, Frage am Ende
-Beispiel: https://x.com/100xdump/status/2130302169031254131
-Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
-Wie es funktioniert: Eine Behauptung, dann eine Frage mit zwei Seiten. Keine Liste, kein Bild, kein Link. Der Leser muss sich entscheiden.
-
-2. Foto, Text nur als Rahmen
-Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
-Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https:
-Wie es funktioniert: Das Bild trägt den Post. Der Text nennt nur, was man sehen soll.
-
-3. Mehrere Zeilen, konkrete Frage
-Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
-Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
-Wie es funktioniert: Erst die Lage, dann die Frage. Keine Liste, keine Medien. Am Ende werden ein paar Accounts angesprochen.
-
-4. Kurzer Satz über einem Quote
-Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
-Text: Buy/Work to get Bitcoin
-Wie es funktioniert: Eine Zeile eigene Meinung. Der zitierte Post liefert den Kontext.
