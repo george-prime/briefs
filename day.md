@@ -1,15 +1,15 @@
 Day Brief
 Window start: 2026-12-25 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-25T07:15:06.968Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-25T07:15:42.138Z
 
 Analysis
-Topic: Next few hours. No Bitcoin viral original in the supplied set. Tesla is a same-night cluster from @SawyerMerritt on Cybercab deliveries, plus product notes.
-Bitcoin: None at 8000+ views since 2026-12-24. Only reply candidate: @pete_rizzo_ at 2759 views, an El Salvador Christmas tree post calling it BTC country. Reported image post, not a price or policy event.
-Tesla: All from @SawyerMerritt, reported not verified. Loudest post (141791 views) says an Oct 2024 line that Tesla would not deliver a Cybercab under $30k before end of 2026 was wrong, and that some went out at $29,990 to normal customers. He also says another Cybercab went to a normal customer in Austin for personal use (Congrats, Sat). Separate posts: Aero Cargo Box at $1,250 for Model Y and Model Y L; official EPA range 279 miles from a 47.6 kWh battery, 60% US/Canadian parts, which he thinks makes it the most American-made fully autonomous car and the most efficient car in the world; Reality View on the 21 inch screen; 85 Semi trucks spotted in Nevada, called a new record.
-What lasts: Whether a primary source confirms a normal-customer Cybercab handoff and the $29,990 figure. Until then it is one account's claim.
-What is noise: The Christmas tree reply. Victory tone. Cargo box, screen clip, and Semi spot count do not change the next hours.
-Open questions: Is normal customer and $29,990 in a Tesla record, or only in his posts? Does any Bitcoin original clear 8000 views before the next brief?
+Topic: Next few hours on 2026-12-25. Supplied posts only.
+Bitcoin: No viral originals at or above 8000 views. Highlights: none. Breaking: none.
+Tesla: Kept separate. @Tesla at 05:15Z, 320024 views, posted a Christmas greeting from Tesla. No price, product, or timeline claim in that post.
+What lasts: No new Bitcoin fact in this window. The Tesla post is a holiday note with wide reach, not an operating update.
+What is noise: Treating the greeting as news. One reply candidate, @getAlby at 06:03Z, 322 views, reports positive feedback on Goldfish and says a prompt @georgje mentions has an AI agent check the code. The supplied link is cut off. That claim is not verified here.
+Open questions: Does any Bitcoin original clear 8000 views later today? Is the Goldfish note worth a reply given the view count and incomplete link?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-25, views at least 8000:
