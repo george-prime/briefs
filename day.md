@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-25 Europe/Zurich
-Horizon: Short term. What matters in the next hours. Ignore last month.
-Updated: 2026-12-25T15:16:35.206Z
+Horizon: Short term. What matters in the next hours.
+Updated: 2026-12-25T15:30:05.233Z
 
 Analysis
 Topic
@@ -24,32 +24,30 @@ THE SAMOURAI #BITCOIN DEVELOPERS SPENDING THEIR LAST CHRISTMAS WITH THEIR FAMILI
 https://x.com/pete_rizzo_/status/2136349975487320266
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-25 14:13Z views=23325
-Merry Christmas! 🎄🎁 https://t.co/zwSoM63i96
-https://x.com/SawyerMerritt/status/2136465472250138779
+None.
 
 Reply candidates since 2026-12-25 (6):
-@SimplyBitcoin 2026-12-25 12:03 reply_candidate views=3198
+@SimplyBitcoin 2026-12-25 12:03 reply_candidate views=3256
 Somebody is buying every Bitcoin you panic sell.  He has a much nicer boat than you and he'd like you to keep going.
 https://x.com/SimplyBitcoin/status/2136432767634194892
 
-@SimplyBitcoin 2026-12-25 12:00 reply_candidate views=4573
+@SimplyBitcoin 2026-12-25 12:00 reply_candidate views=4761
 🇲🇽 Mexican Billionaire Ricardo Salinas says, "Stay away from Fiat money."  "The Dollar, Euro, Yen or Peso, they're all the same story. It's fake money made of paper and lies."  "Th
 https://x.com/SimplyBitcoin/status/2136431783726153804
 
-@niftynei 2026-12-25 10:42 reply_candidate views=948
+@niftynei 2026-12-25 10:42 reply_candidate views=997
 Frohe Weihnachten, merry christmas, everyone!  it was such enormous gift to be able to spend time with so many of you in 2026   hope Santa brings you that softfork you’ve been drea
 https://x.com/niftynei/status/2136412352366969037
 
-@relai_app 2026-12-25 08:08 reply_candidate views=1105
+@relai_app 2026-12-25 08:08 reply_candidate views=1125
 Friday market update:  1 BTC = 1 BTC
 https://x.com/relai_app/status/2136373497395916920
 
-@BTCPrague 2026-12-25 07:01 reply_candidate views=830
+@BTCPrague 2026-12-25 07:01 reply_candidate views=835
 Somebody is reading the Bitcoin whitepaper for the first time today.  Nine pages. Welcome. 🙏🧡
 https://x.com/BTCPrague/status/2136356524326899922
 
-@getAlby 2026-12-25 06:03 reply_candidate views=799
+@getAlby 2026-12-25 06:03 reply_candidate views=817
 So much positive feedback on Goldfish these past days. Thank you, it means a lot to us!   The prompt @georgje mentions has your own AI agent check the code: https://goldfish.getalb
 https://x.com/getAlby/status/2136341958541111730
 
