@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-25 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-25T04:00:05.647Z
+Updated: 2026-12-25T04:15:07.979Z
 
 Analysis
 Topic: Next few hours. No Bitcoin viral original in the supplied set. Tesla is a same-night cluster from @SawyerMerritt on Cybercab deliveries, plus product notes.
