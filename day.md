@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-26 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-26T06:00:05.893Z
+Updated: 2026-12-26T06:15:06.432Z
 
 Analysis
 Topic
@@ -22,15 +22,15 @@ Bitcoin viral originals since 2026-12-26, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-26 01:52Z views=289527
+@SawyerMerritt 2026-12-26 01:52Z views=298994
 Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y. This version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward. https://t.co/70fjwVaweI
 https://x.com/SawyerMerritt/status/2136641370169417827
 
-@Teslarati 2026-12-26 02:58Z views=246090
+@Teslarati 2026-12-26 02:58Z views=255098
 🚨 Tesla Full Self-Driving v15.2 Tap to Go feature: -Use Reality View and Tap a Spot -Wait for Spot to be Confirmed -Tap Hologram to change orientation Awesome job @TeslaSI!! https://t.co/Yd5KVqlUhk
 https://x.com/Teslarati/status/2136657752382489005
 
-@SawyerMerritt 2026-12-26 01:55Z views=86299
+@SawyerMerritt 2026-12-26 01:55Z views=89330
 Oh cool, Tesla FSD V15.2 lets you ask Grok to "Start Self-Driving" or adjust your speed profile using just your voice. Grok can also now change your navigation route: you can say "take the Page Mill exit" or "stay on Main Street," add a stop, or update your destination. https://t.co/DeLvWXwsLr
 https://x.com/SawyerMerritt/status/2136641930968941027
 
