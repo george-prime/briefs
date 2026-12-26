@@ -1,21 +1,22 @@
 Day Brief
 Window start: 2026-12-26 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-26T07:15:04.415Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-26T07:16:12.839Z
 
 Analysis
 Topic
-Christmas Day supply is thin. One Bitcoin post is above 8000 views. Tesla is a greeting. Breaking count is zero.
+Next hours only. One Bitcoin claim and two Tesla FSD posts from 26 Dec 2026. No breaking items. No reply candidates.
 Bitcoin
-@pete_rizzo_ (10815 views) says Samourai Bitcoin developers are spending their last Christmas with their families, and that today they are locked in jail for writing free software. He asks for likes if you want them freed immediately. That is his claim, not a verified update. Lower posts: @SimplyBitcoin says somebody is buying every Bitcoin you panic sell and has a nicer boat (3198 views), and reports Ricardo Salinas saying stay away from fiat money, naming the dollar, euro, yen, and peso (4573 views). @niftynei posts a Christmas note and hopes for a softfork (948 views). @BTCPrague says somebody is reading the whitepaper for the first time (830 views). @relai_app says 1 BTC = 1 BTC (1105 views). @getAlby thanks people for Goldfish feedback and says a prompt @georgje mentions has an AI agent check the code (799 views).
+@pete_rizzo_ at 00:51, 9690 views, claims the biggest banks recommend holding up to 4% of a portfolio in Bitcoin. Figures in the post: BlackRock 2%, Morgan Stanley 4%, Merrill Lynch 4%, Bank of America 4%. The post also says Wall Street is telling you the dip is temporary. Reported, not verified. No price is given.
 Tesla
-@SawyerMerritt (23325 views) posted Merry Christmas and a link. Supplied text has no Tesla product, delivery, or market claim.
+@SawyerMerritt at 01:52Z, 330487 views, says FSD V15.2 is starting to roll out and he is downloading it on his Model Y. He says this version lets you tap the screen to tell FSD where to park, where to pull over, or to exit a garage, and choose whether the car backs into a spot or pulls in forward.
+At 01:55Z, 98000 views, he says V15.2 lets you ask Grok by voice to start self-driving or adjust the speed profile. He says Grok can change the route, with examples take the Page Mill exit or stay on Main Street, plus add a stop or update the destination. Reported, not verified.
 What lasts
-Only the jail and free software claim has Bitcoin reach in this set. It is the item to watch for replies in the next hours. The claim is not verified here.
+The FSD posts name specific controls and draw far more views. Those claims can be checked on a car in the next hours. The bank percentages are one secondary post with no source in the supplied text.
 What is noise
-Holiday lines, the boat line, 1 BTC = 1 BTC, the whitepaper welcome, the softfork wish, Goldfish thanks, and the Tesla Christmas post. None add a fact for the next hours.
+The claim that Wall Street is telling you a dip is temporary. No price, filing, or reply thread is in this set. The Bitcoin post is only just above 8000 views.
 Open questions
-Posts do not name the developers, the charge, the court, or a date. No price and no protocol event in the supply. No Tesla operating item in the supply.
+Are the 2% and 4% figures current official guidance? Is V15.2 a wide rollout or one early download? Has Tesla confirmed the Grok voice commands in the second post?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-26, views at least 8000:
