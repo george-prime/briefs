@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-26 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-26T08:45:06.462Z
+Updated: 2026-12-26T09:00:05.481Z
 
 Analysis
 Topic
@@ -25,28 +25,28 @@ THE BIGGEST BANKS ON EARTH ARE RECOMMENDING YOU HOLD UP TO 4% OF YOUR PORTFOLIO 
 https://x.com/pete_rizzo_/status/2136625840461148451
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-26 01:52Z views=369406
+@SawyerMerritt 2026-12-26 01:52Z views=375378
 Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y. This version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward. https://t.co/70fjwVaweI
 https://x.com/SawyerMerritt/status/2136641370169417827
 
-@Teslarati 2026-12-26 02:58Z views=327922
-🚨 Tesla Full Self-Driving v15.2 Tap to Go feature: -Use Reality View and Tap a Spot -Wait for Spot to be Confirmed -Tap Hologram to change orientation Awesome job @TeslaSI!! https://t.co/Yd5KVqlUhk
-https://x.com/Teslarati/status/2136657752382489005
-
-@SawyerMerritt 2026-12-26 01:55Z views=106940
+@SawyerMerritt 2026-12-26 01:55Z views=108080
 Oh cool, Tesla FSD V15.2 lets you ask Grok to "Start Self-Driving" or adjust your speed profile using just your voice. Grok can also now change your navigation route: you can say "take the Page Mill exit" or "stay on Main Street," add a stop, or update your destination. https://t.co/DeLvWXwsLr
 https://x.com/SawyerMerritt/status/2136641930968941027
 
-@SawyerMerritt 2026-12-26 08:03Z views=19641
+@SawyerMerritt 2026-12-26 08:03Z views=24576
 Here it is! I just told Tesla's FSD V15.2 where to park by tapping on a spot in Reality View. You can choose whether you back in or pull in forward. Here's what it's like to use: https://t.co/KZyUK1rARK
 https://x.com/SawyerMerritt/status/2136734718343397384
 
-Reply candidates since 2026-12-26 (2):
-@BTCPrague 2026-12-26 07:00 reply_candidate views=463
+Reply candidates since 2026-12-26 (3):
+@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=1812
+🇨🇦 CANADA NEEDS BITCOIN
+https://x.com/SimplyBitcoin/status/2136733764139270570
+
+@BTCPrague 2026-12-26 07:00 reply_candidate views=488
 Bitcoin has no headquarters, no CEO, no office.  Just a lot of people in a lot of places. 👌
 https://x.com/BTCPrague/status/2136718869284737505
 
-@SimplyBitcoin 2026-12-26 06:30 reply_candidate views=3718
+@SimplyBitcoin 2026-12-26 06:30 reply_candidate views=3990
 WHITNEY WEBB: "If Digital ID does not succeed and people do not comply, it will fail."  "It is the cornerstone of the entire UN Agenda 2030. Without it, the programmable, surveilla
 https://x.com/SimplyBitcoin/status/2136711106366419436
 
