@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-26 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-26T13:30:06.446Z
+Updated: 2026-12-26T13:45:04.455Z
 
 Analysis
 Topic
@@ -20,15 +20,15 @@ Are the 2% and 4% figures current official guidance? Is V15.2 a wide rollout or 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-26, views at least 8000:
-@saifedean 2026-12-26 09:17 views=30146
+@saifedean 2026-12-26 09:17 views=34685
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@pete_rizzo_ 2026-12-26 08:32 views=13283
+@pete_rizzo_ 2026-12-26 08:32 views=13895
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 views=12532
+@SimplyBitcoin 2026-12-26 08:00 views=13655
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
@@ -37,57 +37,55 @@ THE BIGGEST BANKS ON EARTH ARE RECOMMENDING YOU HOLD UP TO 4% OF YOUR PORTFOLIO 
 https://x.com/pete_rizzo_/status/2136625840461148451
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Teslarati 2026-12-26 02:58Z views=413001
-🚨 Tesla Full Self-Driving v15.2 Tap to Go feature: -Use Reality View and Tap a Spot -Wait for Spot to be Confirmed -Tap Hologram to change orientation Awesome job @TeslaSI!! https://t.co/Yd5KVqlUhk
-https://x.com/Teslarati/status/2136657752382489005
+None.
 
-@Teslarati 2026-12-26 02:45Z views=8817
-🚨 Tesla is adding more Navigation controls with Grok to FSD You can now start FSD with Grok and adjust certain navigation directions This comes with v2026.44.25.15 https://t.co/OAtLsrnxLd
-https://x.com/Teslarati/status/2136654681023901744
+Reply candidates since 2026-12-26 (9):
+@pete_rizzo_ 2026-12-26 13:10 reply_candidate views=3778
+JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOC
+https://x.com/pete_rizzo_/status/2136811768617775555
 
-@Teslarati 2026-12-26 02:22Z views=8063
-🚨 Tesla Full Self-Driving v15.2! Manual parking spot selection and orientation incoming!!! https://t.co/ClljH7bLjI
-https://x.com/Teslarati/status/2136648938501591269
+@stutxo 2026-12-26 12:45 reply_candidate views=368
+mfw
+https://x.com/stutxo/status/2136805477052993788
 
-Reply candidates since 2026-12-26 (7):
-@SimplyBitcoin 2026-12-26 12:00 reply_candidate views=2584
+@SimplyBitcoin 2026-12-26 12:00 reply_candidate views=2732
 MICHAEL SAYLOR: "Bitcoin is secure, and we can all sleep peacefully at night."  "  If we pointed the entire energy output of civilization at one of Satoshi's keys, the Sun would bu
 https://x.com/SimplyBitcoin/status/2136794174494314834
 
-@SimplyBitcoin 2026-12-26 11:00 reply_candidate views=3522
+@SimplyBitcoin 2026-12-26 11:00 reply_candidate views=3723
 "In cash, we don't know who is using a $100 bill today."  "The key difference with the CBDC is the Central Bank will have absolute control on the rules and regulations that will de
 https://x.com/SimplyBitcoin/status/2136779064849617159
 
-@saifedean 2026-12-26 09:17 reply_candidate views=30146
+@saifedean 2026-12-26 09:17 reply_candidate views=34685
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@pete_rizzo_ 2026-12-26 08:32 reply_candidate views=13283
+@pete_rizzo_ 2026-12-26 08:32 reply_candidate views=13895
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=12532
+@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=13655
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
-@BTCPrague 2026-12-26 07:00 reply_candidate views=757
+@BTCPrague 2026-12-26 07:00 reply_candidate views=765
 Bitcoin has no headquarters, no CEO, no office.  Just a lot of people in a lot of places. 👌
 https://x.com/BTCPrague/status/2136718869284737505
 
-@SimplyBitcoin 2026-12-26 06:30 reply_candidate views=7107
+@SimplyBitcoin 2026-12-26 06:30 reply_candidate views=7282
 WHITNEY WEBB: "If Digital ID does not succeed and people do not comply, it will fail."  "It is the cornerstone of the entire UN Agenda 2030. Without it, the programmable, surveilla
 https://x.com/SimplyBitcoin/status/2136711106366419436
 
 Highlights since 2026-12-26, every original at 8000 views or more (4):
-@saifedean 2026-12-26 09:17 views=30146
+@saifedean 2026-12-26 09:17 views=34685
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@pete_rizzo_ 2026-12-26 08:32 views=13283
+@pete_rizzo_ 2026-12-26 08:32 views=13895
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 views=12532
+@SimplyBitcoin 2026-12-26 08:00 views=13655
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
@@ -95,8 +93,10 @@ https://x.com/SimplyBitcoin/status/2136733764139270570
 THE BIGGEST BANKS ON EARTH ARE RECOMMENDING YOU HOLD UP TO 4% OF YOUR PORTFOLIO IN #BITCOIN  ⚡ BLACKROCK: 2%  ⚡ MORGAN STANLEY: 4%  ⚡ MERRILL LYNCH: 4%  ⚡ BANK OF AMERICA: 4%  WALL
 https://x.com/pete_rizzo_/status/2136625840461148451
 
-Breaking since 2026-12-26 (0):
-None.
+Breaking since 2026-12-26 (1):
+@pete_rizzo_ 2026-12-26 13:10 views=3778
+JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOC
+https://x.com/pete_rizzo_/status/2136811768617775555
 
 Viral hooks detected:
 
