@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-26 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-26T17:00:06.515Z
+Updated: 2026-12-26T17:15:05.708Z
 
 Analysis
 Topic
@@ -20,27 +20,27 @@ Are the 2% and 4% figures current official guidance? Is V15.2 a wide rollout or 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-26, views at least 8000:
-@saifedean 2026-12-26 09:17 views=72088
+@saifedean 2026-12-26 09:17 views=74751
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@BitcoinMagazine 2026-12-26 13:15 views=40855
+@BitcoinMagazine 2026-12-26 13:15 views=41663
 Banks are closed this weekend.       #Bitcoin never closes.
 https://x.com/BitcoinMagazine/status/2136813156802654317
 
-@SimplyBitcoin 2026-12-26 08:00 views=33490
+@SimplyBitcoin 2026-12-26 08:00 views=34864
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
-@pete_rizzo_ 2026-12-26 08:32 views=19743
+@pete_rizzo_ 2026-12-26 08:32 views=20141
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@Strategy 2026-12-26 14:06 views=15232
+@Strategy 2026-12-26 14:06 views=15524
 Clean water required the microscope. Perfect money required semiconductors, the internet, and cryptography. $BTC
 https://x.com/Strategy/status/2136826089079026156
 
-@pete_rizzo_ 2026-12-26 13:10 views=14746
+@pete_rizzo_ 2026-12-26 13:10 views=15454
 JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOCKCHAIN  TRILLIONS IN USDT TRANSACTIONS A
 https://x.com/pete_rizzo_/status/2136811768617775555
 
@@ -48,130 +48,138 @@ https://x.com/pete_rizzo_/status/2136811768617775555
 THE BIGGEST BANKS ON EARTH ARE RECOMMENDING YOU HOLD UP TO 4% OF YOUR PORTFOLIO IN #BITCOIN  ⚡ BLACKROCK: 2%  ⚡ MORGAN STANLEY: 4%  ⚡ MERRILL LYNCH: 4%  ⚡ BANK OF AMERICA: 4%  WALL STREET IS TELLING YOU  DIP IS TEMPORARY
 https://x.com/pete_rizzo_/status/2136625840461148451
 
-@SimplyBitcoin 2026-12-26 06:30 views=9283
+@SimplyBitcoin 2026-12-26 06:30 views=9393
 WHITNEY WEBB: "If Digital ID does not succeed and people do not comply, it will fail."  "It is the cornerstone of the entire UN Agenda 2030. Without it, the programmable, surveillable money won't work... What they want t
 https://x.com/SimplyBitcoin/status/2136711106366419436
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-26 01:52Z views=495536
-Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y. This version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward. https://t.co/70fjwVaweI
-https://x.com/SawyerMerritt/status/2136641370169417827
-
-@SawyerMerritt 2026-12-26 09:42Z views=493528
+@SawyerMerritt 2026-12-26 09:42Z views=503061
 Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more. V15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only. https://t.co/dbvQjo0R9G
 https://x.com/SawyerMerritt/status/2136759466611589575
 
-@Teslarati 2026-12-26 02:58Z views=474003
+@SawyerMerritt 2026-12-26 01:52Z views=497858
+Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y. This version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward. https://t.co/70fjwVaweI
+https://x.com/SawyerMerritt/status/2136641370169417827
+
+@Teslarati 2026-12-26 02:58Z views=476865
 🚨 Tesla Full Self-Driving v15.2 Tap to Go feature: -Use Reality View and Tap a Spot -Wait for Spot to be Confirmed -Tap Hologram to change orientation Awesome job @TeslaSI!! https://t.co/Yd5KVqlUhk
 https://x.com/Teslarati/status/2136657752382489005
 
-@SawyerMerritt 2026-12-26 01:55Z views=136148
+@SawyerMerritt 2026-12-26 01:55Z views=136893
 Oh cool, Tesla FSD V15.2 lets you ask Grok to "Start Self-Driving" or adjust your speed profile using just your voice. Grok can also now change your navigation route: you can say "take the Page Mill exit" or "stay on Main Street," add a stop, or update your destination. https://t.co/DeLvWXwsLr
 https://x.com/SawyerMerritt/status/2136641930968941027
 
-@SawyerMerritt 2026-12-26 09:52Z views=131847
+@SawyerMerritt 2026-12-26 09:52Z views=136161
 Tesla FSD V15.2 will now let you choose if your car backs in or pulls in forward into your home garage. You just tap the holographic car to flip its orientation. https://t.co/MQhcZLrPgK
 https://x.com/SawyerMerritt/status/2136762145354207513
 
-@SawyerMerritt 2026-12-26 08:03Z views=107400
+@SawyerMerritt 2026-12-26 08:03Z views=109441
 Here it is! I just told Tesla's FSD V15.2 where to park by tapping on a spot in Reality View. You can choose whether you back in or pull in forward. Here's what it's like to use: https://t.co/KZyUK1rARK
 https://x.com/SawyerMerritt/status/2136734718343397384
 
-@SawyerMerritt 2026-12-26 09:47Z views=101255
+@SawyerMerritt 2026-12-26 09:47Z views=104287
 You can now literally talk to your @Tesla like a chauffeur with FSD V15.2. You can now say things like “Hey Grok, take the next left” or “Hey Grok, take the next exit.” You can control the car through voice only. See below: https://t.co/5aghIMIIjT
 https://x.com/SawyerMerritt/status/2136760751905763489
 
-@SawyerMerritt 2026-12-26 16:23Z views=20183
+@SawyerMerritt 2026-12-26 16:23Z views=24381
 Tesla has ended its $5 per ride Cybercab promotional launch pricing in Miami.
 https://x.com/SawyerMerritt/status/2136860428152311922
 
-@Teslarati 2026-12-26 02:45Z views=9910
+@Tesla 2026-12-26 17:11Z views=23260
+KITT is real
+https://x.com/Tesla/status/2136872665910743428
+
+@Teslarati 2026-12-26 02:45Z views=9965
 🚨 Tesla is adding more Navigation controls with Grok to FSD You can now start FSD with Grok and adjust certain navigation directions This comes with v2026.44.25.15 https://t.co/OAtLsrnxLd
 https://x.com/Teslarati/status/2136654681023901744
 
-@Teslarati 2026-12-26 02:22Z views=9060
+@Teslarati 2026-12-26 02:22Z views=9106
 🚨 Tesla Full Self-Driving v15.2! Manual parking spot selection and orientation incoming!!! https://t.co/ClljH7bLjI
 https://x.com/Teslarati/status/2136648938501591269
 
+@TeslaNerdDE 2026-12-26 08:17Z views=8016
+🇩🇪🇪🇺 Enge Straßen in Stuttgarts Weinbergen 🔥 Ich habe mittlerweile schon mehrere Situationen erlebt, in denen mein Tesla mit TAD den Abstand zu den Objekten um ihn herum besser eingeschätzt hat als ich selbst. Und das alles OHNE LiDAR oder Radar. Kameras only! 🤯 Diese https://t.co/VchxQMuHzF
+https://x.com/TeslaNerdDE/status/2136738181550624883
+
 Reply candidates since 2026-12-26 (13):
-@CashuBTC 2026-12-26 15:00 reply_candidate views=512
+@CashuBTC 2026-12-26 15:00 reply_candidate views=562
 Day 2 of Cashu Wrapped 2026 is about the spec.  It grew by five NUTs this year, from Bech32m payment requests to on-chain payments.
 https://x.com/CashuBTC/status/2136839468149530819
 
-@Strategy 2026-12-26 14:06 reply_candidate views=15232
+@Strategy 2026-12-26 14:06 reply_candidate views=15524
 Clean water required the microscope. Perfect money required semiconductors, the internet, and cryptography. $BTC
 https://x.com/Strategy/status/2136826089079026156
 
-@TFTC21 2026-12-26 13:18 reply_candidate views=2465
+@TFTC21 2026-12-26 13:18 reply_candidate views=2514
 France's public debt grew by about €407 million a day from July through September, and now sits at a record €3.63 trillion.  That's 119.6% of GDP, and the government's own budget p
 https://x.com/TFTC21/status/2136813987731833017
 
-@BitcoinMagazine 2026-12-26 13:15 reply_candidate views=40855
+@BitcoinMagazine 2026-12-26 13:15 reply_candidate views=41663
 Banks are closed this weekend.       #Bitcoin never closes.
 https://x.com/BitcoinMagazine/status/2136813156802654317
 
-@pete_rizzo_ 2026-12-26 13:10 reply_candidate views=14746
+@pete_rizzo_ 2026-12-26 13:10 reply_candidate views=15454
 JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOC
 https://x.com/pete_rizzo_/status/2136811768617775555
 
-@stutxo 2026-12-26 12:45 reply_candidate views=861
+@stutxo 2026-12-26 12:45 reply_candidate views=875
 mfw
 https://x.com/stutxo/status/2136805477052993788
 
-@SimplyBitcoin 2026-12-26 12:00 reply_candidate views=4341
+@SimplyBitcoin 2026-12-26 12:00 reply_candidate views=4427
 MICHAEL SAYLOR: "Bitcoin is secure, and we can all sleep peacefully at night."  "  If we pointed the entire energy output of civilization at one of Satoshi's keys, the Sun would bu
 https://x.com/SimplyBitcoin/status/2136794174494314834
 
-@SimplyBitcoin 2026-12-26 11:00 reply_candidate views=5671
+@SimplyBitcoin 2026-12-26 11:00 reply_candidate views=5743
 "In cash, we don't know who is using a $100 bill today."  "The key difference with the CBDC is the Central Bank will have absolute control on the rules and regulations that will de
 https://x.com/SimplyBitcoin/status/2136779064849617159
 
-@saifedean 2026-12-26 09:17 reply_candidate views=72088
+@saifedean 2026-12-26 09:17 reply_candidate views=74751
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@pete_rizzo_ 2026-12-26 08:32 reply_candidate views=19743
+@pete_rizzo_ 2026-12-26 08:32 reply_candidate views=20141
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=33490
+@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=34864
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
-@BTCPrague 2026-12-26 07:00 reply_candidate views=855
+@BTCPrague 2026-12-26 07:00 reply_candidate views=859
 Bitcoin has no headquarters, no CEO, no office.  Just a lot of people in a lot of places. 👌
 https://x.com/BTCPrague/status/2136718869284737505
 
-@SimplyBitcoin 2026-12-26 06:30 reply_candidate views=9283
+@SimplyBitcoin 2026-12-26 06:30 reply_candidate views=9393
 WHITNEY WEBB: "If Digital ID does not succeed and people do not comply, it will fail."  "It is the cornerstone of the entire UN Agenda 2030. Without it, the programmable, surveilla
 https://x.com/SimplyBitcoin/status/2136711106366419436
 
 Highlights since 2026-12-26, every original at 8000 views or more (8):
-@Strategy 2026-12-26 14:06 views=15232
+@Strategy 2026-12-26 14:06 views=15524
 Clean water required the microscope. Perfect money required semiconductors, the internet, and cryptography. $BTC
 https://x.com/Strategy/status/2136826089079026156
 
-@BitcoinMagazine 2026-12-26 13:15 views=40855
+@BitcoinMagazine 2026-12-26 13:15 views=41663
 Banks are closed this weekend.       #Bitcoin never closes.
 https://x.com/BitcoinMagazine/status/2136813156802654317
 
-@pete_rizzo_ 2026-12-26 13:10 views=14746
+@pete_rizzo_ 2026-12-26 13:10 views=15454
 JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOC
 https://x.com/pete_rizzo_/status/2136811768617775555
 
-@saifedean 2026-12-26 09:17 views=72088
+@saifedean 2026-12-26 09:17 views=74751
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@pete_rizzo_ 2026-12-26 08:32 views=19743
+@pete_rizzo_ 2026-12-26 08:32 views=20141
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 views=33490
+@SimplyBitcoin 2026-12-26 08:00 views=34864
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
-@SimplyBitcoin 2026-12-26 06:30 views=9283
+@SimplyBitcoin 2026-12-26 06:30 views=9393
 WHITNEY WEBB: "If Digital ID does not succeed and people do not comply, it will fail."  "It is the cornerstone of the entire UN Agenda 2030. Without it, the programmable, surveilla
 https://x.com/SimplyBitcoin/status/2136711106366419436
 
@@ -180,7 +188,7 @@ THE BIGGEST BANKS ON EARTH ARE RECOMMENDING YOU HOLD UP TO 4% OF YOUR PORTFOLIO 
 https://x.com/pete_rizzo_/status/2136625840461148451
 
 Breaking since 2026-12-26 (1):
-@pete_rizzo_ 2026-12-26 13:10 views=14746
+@pete_rizzo_ 2026-12-26 13:10 views=15454
 JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOC
 https://x.com/pete_rizzo_/status/2136811768617775555
 
