@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-26 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-26T13:00:06.297Z
+Updated: 2026-12-26T13:15:06.605Z
 
 Analysis
 Topic
@@ -20,15 +20,15 @@ Are the 2% and 4% figures current official guidance? Is V15.2 a wide rollout or 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-26, views at least 8000:
-@saifedean 2026-12-26 09:17 views=20957
+@saifedean 2026-12-26 09:17 views=25318
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@pete_rizzo_ 2026-12-26 08:32 views=11890
+@pete_rizzo_ 2026-12-26 08:32 views=12647
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 views=11001
+@SimplyBitcoin 2026-12-26 08:00 views=11684
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
@@ -37,73 +37,73 @@ THE BIGGEST BANKS ON EARTH ARE RECOMMENDING YOU HOLD UP TO 4% OF YOUR PORTFOLIO 
 https://x.com/pete_rizzo_/status/2136625840461148451
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-26 01:52Z views=439820
+@SawyerMerritt 2026-12-26 01:52Z views=444093
 Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y. This version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward. https://t.co/70fjwVaweI
 https://x.com/SawyerMerritt/status/2136641370169417827
 
-@Teslarati 2026-12-26 02:58Z views=403877
+@Teslarati 2026-12-26 02:58Z views=408322
 🚨 Tesla Full Self-Driving v15.2 Tap to Go feature: -Use Reality View and Tap a Spot -Wait for Spot to be Confirmed -Tap Hologram to change orientation Awesome job @TeslaSI!! https://t.co/Yd5KVqlUhk
 https://x.com/Teslarati/status/2136657752382489005
 
-@SawyerMerritt 2026-12-26 09:42Z views=255943
+@SawyerMerritt 2026-12-26 09:42Z views=273417
 Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more. V15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only. https://t.co/dbvQjo0R9G
 https://x.com/SawyerMerritt/status/2136759466611589575
 
-@SawyerMerritt 2026-12-26 01:55Z views=121996
+@SawyerMerritt 2026-12-26 01:55Z views=123032
 Oh cool, Tesla FSD V15.2 lets you ask Grok to "Start Self-Driving" or adjust your speed profile using just your voice. Grok can also now change your navigation route: you can say "take the Page Mill exit" or "stay on Main Street," add a stop, or update your destination. https://t.co/DeLvWXwsLr
 https://x.com/SawyerMerritt/status/2136641930968941027
 
-@SawyerMerritt 2026-12-26 08:03Z views=64328
+@SawyerMerritt 2026-12-26 08:03Z views=66938
 Here it is! I just told Tesla's FSD V15.2 where to park by tapping on a spot in Reality View. You can choose whether you back in or pull in forward. Here's what it's like to use: https://t.co/KZyUK1rARK
 https://x.com/SawyerMerritt/status/2136734718343397384
 
-@SawyerMerritt 2026-12-26 09:52Z views=51217
+@SawyerMerritt 2026-12-26 09:52Z views=55431
 Tesla FSD V15.2 will now let you choose if your car backs in or pulls in forward into your home garage. You just tap the holographic car to flip its orientation. https://t.co/MQhcZLrPgK
 https://x.com/SawyerMerritt/status/2136762145354207513
 
-@SawyerMerritt 2026-12-26 09:47Z views=36755
+@SawyerMerritt 2026-12-26 09:47Z views=40131
 You can now literally talk to your @Tesla like a chauffeur with FSD V15.2. You can now say things like “Hey Grok, take the next left” or “Hey Grok, take the next exit.” You can control the car through voice only. See below: https://t.co/5aghIMIIjT
 https://x.com/SawyerMerritt/status/2136760751905763489
 
-@Teslarati 2026-12-26 02:45Z views=8622
+@Teslarati 2026-12-26 02:45Z views=8729
 🚨 Tesla is adding more Navigation controls with Grok to FSD You can now start FSD with Grok and adjust certain navigation directions This comes with v2026.44.25.15 https://t.co/OAtLsrnxLd
 https://x.com/Teslarati/status/2136654681023901744
 
 Reply candidates since 2026-12-26 (6):
-@SimplyBitcoin 2026-12-26 11:00 reply_candidate views=2934
+@SimplyBitcoin 2026-12-26 11:00 reply_candidate views=3225
 "In cash, we don't know who is using a $100 bill today."  "The key difference with the CBDC is the Central Bank will have absolute control on the rules and regulations that will de
 https://x.com/SimplyBitcoin/status/2136779064849617159
 
-@saifedean 2026-12-26 09:17 reply_candidate views=20957
+@saifedean 2026-12-26 09:17 reply_candidate views=25318
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@pete_rizzo_ 2026-12-26 08:32 reply_candidate views=11890
+@pete_rizzo_ 2026-12-26 08:32 reply_candidate views=12647
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=11001
+@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=11684
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
-@BTCPrague 2026-12-26 07:00 reply_candidate views=740
+@BTCPrague 2026-12-26 07:00 reply_candidate views=748
 Bitcoin has no headquarters, no CEO, no office.  Just a lot of people in a lot of places. 👌
 https://x.com/BTCPrague/status/2136718869284737505
 
-@SimplyBitcoin 2026-12-26 06:30 reply_candidate views=6733
+@SimplyBitcoin 2026-12-26 06:30 reply_candidate views=6912
 WHITNEY WEBB: "If Digital ID does not succeed and people do not comply, it will fail."  "It is the cornerstone of the entire UN Agenda 2030. Without it, the programmable, surveilla
 https://x.com/SimplyBitcoin/status/2136711106366419436
 
 Highlights since 2026-12-26, every original at 8000 views or more (4):
-@saifedean 2026-12-26 09:17 views=20957
+@saifedean 2026-12-26 09:17 views=25318
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
-@pete_rizzo_ 2026-12-26 08:32 views=11890
+@pete_rizzo_ 2026-12-26 08:32 views=12647
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 views=11001
+@SimplyBitcoin 2026-12-26 08:00 views=11684
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
