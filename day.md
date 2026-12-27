@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-27 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-27T06:30:06.519Z
+Updated: 2026-12-27T06:45:04.677Z
 
 Analysis
 Topic
@@ -20,25 +20,35 @@ Are the 2% and 4% figures current official guidance? Is V15.2 a wide rollout or 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-27, views at least 8000:
-None.
+@pete_rizzo_ 2026-12-27 03:30 views=13386
+🇺🇸 THE U.S. MILITARY REVEALS IT IS RUNNING A #BITCOIN NODE  ADMIRAL PAPARO TOLD CONGRESS: “THIS PROTOCOL IS HERE TO STAY”  THE MOST GEOPOLITICALLY IMPORTANT ASSET OF THE CENTURY 🚀
+https://x.com/pete_rizzo_/status/2137028195891499036
+
+@blocktrainer 2026-12-27 00:45 views=8557
+Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jconorgrogan geknackt! 🔓  Er hätte den echten Namen von Satoshi verraten können. 👀  Doch die Ergebnisse zeigen, dass der BTC-Erfinder auf wirklic
+https://x.com/blocktrainer/status/2136986837575143442
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-27 01:14Z views=37377
+@SawyerMerritt 2026-12-27 01:14Z views=37853
 More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
 https://x.com/SawyerMerritt/status/2136994025341362669
-
-@Teslarati 2026-12-27 01:06Z views=10597
-Awesome to hear that Tesla will improve the distance at which your vehicle’s hologram appears. It will hopefully be able to predict orientation as well (easily the best feature is having this option now). I slow-mo’d the video from last night and it looks like in this instance I https://t.co/gFxKzarXQO
-https://x.com/Teslarati/status/2136992009877356765
 
 Reply candidates since 2026-12-27 (0):
 None.
 
-Highlights since 2026-12-27, every original at 8000 views or more (0):
-None.
+Highlights since 2026-12-27, every original at 8000 views or more (2):
+@pete_rizzo_ 2026-12-27 03:30 views=13386
+🇺🇸 THE U.S. MILITARY REVEALS IT IS RUNNING A #BITCOIN NODE  ADMIRAL PAPARO TOLD CONGRESS: “THIS PROTOCOL IS HERE TO STAY”  THE MOST GEOPOLITICALLY IMPORTANT ASSET OF THE CENTURY 🚀
+https://x.com/pete_rizzo_/status/2137028195891499036
 
-Breaking since 2026-12-27 (0):
-None.
+@blocktrainer 2026-12-27 00:45 views=8557
+Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jconorgrogan geknackt! 🔓  Er hätte den echten Namen von Satoshi verraten können. 👀  Doch die Ergebnisse z
+https://x.com/blocktrainer/status/2136986837575143442
+
+Breaking since 2026-12-27 (1):
+@pete_rizzo_ 2026-12-27 00:50 views=7072
+JUST IN: OVER $1 BILLION IN DORMANT #BITCOIN HAS MOVED TO QUANTUM SAFE ADDRESSES THIS DECEMBER   THAT'S OVER 33,000 BTC   BTC IS MOVING TO UPGRADE AT WARP SPEED  QUANTUM FUD IS DEA
+https://x.com/pete_rizzo_/status/2136987928765296986
 
 Viral hooks detected:
 
