@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-27 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-27T13:45:05.931Z
+Updated: 2026-12-27T14:00:06.458Z
 
 Analysis
 Topic
@@ -26,7 +26,7 @@ Bitcoin viral originals since 2026-12-27, views at least 8000:
 🇺🇸 THE U.S. MILITARY REVEALS IT IS RUNNING A #BITCOIN NODE  ADMIRAL PAPARO TOLD CONGRESS: “THIS PROTOCOL IS HERE TO STAY”  THE MOST GEOPOLITICALLY IMPORTANT ASSET OF THE CENTURY 🚀
 https://x.com/pete_rizzo_/status/2137028195891499036
 
-@pete_rizzo_ 2026-12-27 07:30 views=9675
+@pete_rizzo_ 2026-12-27 07:30 views=9901
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
@@ -35,37 +35,49 @@ Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jcono
 https://x.com/blocktrainer/status/2136986837575143442
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-27 01:14Z views=46971
+@SawyerMerritt 2026-12-27 01:14Z views=47306
 More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
 https://x.com/SawyerMerritt/status/2136994025341362669
 
-@Teslarati 2026-12-27 01:06Z views=16153
+@Teslarati 2026-12-27 01:06Z views=16415
 Awesome to hear that Tesla will improve the distance at which your vehicle’s hologram appears. It will hopefully be able to predict orientation as well (easily the best feature is having this option now). I slow-mo’d the video from last night and it looks like in this instance I https://t.co/gFxKzarXQO
 https://x.com/Teslarati/status/2136992009877356765
 
-@DriveTeslaca 2026-12-26 23:12Z views=10612
+@DriveTeslaca 2026-12-26 23:12Z views=11406
 Tesla prepares to launch UK household electricity plans ahead of March deadline https://t.co/xncBB2j7aJ
 https://x.com/DriveTeslaca/status/2136963341310677310
 
-Reply candidates since 2026-12-27 (4):
-@TFTC21 2026-12-27 11:53 reply_candidate views=4809
+Reply candidates since 2026-12-27 (7):
+@pete_rizzo_ 2026-12-27 13:10 reply_candidate views=4028
+BREAKING: $1 BILLION STRIVE JUST ANNOUNCED IT IS BUYING EVEN MORE #BITCOIN   50,000 BTC IS NEXT   BOTTOM IS IN 🚀
+https://x.com/pete_rizzo_/status/2137174357227294932
+
+@blocktrainer 2026-12-27 12:28 reply_candidate views=5571
+Ein digitaler Fingerabdruck im Bitcoin-Whitepaper hätte Satoshi Nakamotos echten Namen verraten können. 👀  Dieser wurde jetzt nach 18 Jahren geknackt, doch was kam dadurch wirklich
+https://x.com/blocktrainer/status/2137163745449115880
+
+@RobinSeyr 2026-12-27 11:54 reply_candidate views=842
+I opened a Mining Pool @bitcoinistapp and we’re in the TOP 10💪🏻  Let’s Get to the TOP 5!  You can start Mining for free for the first 14 days, and we might just hit a block in our 
+https://x.com/RobinSeyr/status/2137155052049453089
+
+@TFTC21 2026-12-27 11:53 reply_candidate views=5859
 Withdraw bitcoin to your own wallet and the exchange has to report the total to the tax office, under rules 79 countries and territories have now committed to.  The first 46 are du
 https://x.com/TFTC21/status/2137154971510480965
 
-@giacomozucco 2026-12-27 11:10 reply_candidate views=1393
+@giacomozucco 2026-12-27 11:10 reply_candidate views=1461
 This, of course.
 https://x.com/giacomozucco/status/2137143995272708438
 
-@TFTC21 2026-12-27 10:15 reply_candidate views=1989
+@TFTC21 2026-12-27 10:15 reply_candidate views=2064
 If you bought crypto stocks instead of bitcoin this year, you took on a pile of company risk and got roughly the same beating. The 20 biggest US-listed names were headed for a medi
 https://x.com/TFTC21/status/2137130223619424763
 
-@pete_rizzo_ 2026-12-27 07:30 reply_candidate views=9675
+@pete_rizzo_ 2026-12-27 07:30 reply_candidate views=9901
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
 Highlights since 2026-12-27, every original at 8000 views or more (3):
-@pete_rizzo_ 2026-12-27 07:30 views=9675
+@pete_rizzo_ 2026-12-27 07:30 views=9901
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
@@ -77,7 +89,33 @@ https://x.com/pete_rizzo_/status/2137028195891499036
 Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jconorgrogan geknackt! 🔓  Er hätte den echten Namen von Satoshi verraten können. 👀  Doch die Ergebnisse z
 https://x.com/blocktrainer/status/2136986837575143442
 
-Breaking since 2026-12-27 (1):
+Breaking since 2026-12-27 (2):
+@pete_rizzo_ 2026-12-27 13:10 views=4028
+BREAKING: $1 BILLION STRIVE JUST ANNOUNCED IT IS BUYING EVEN MORE #BITCOIN   50,000 BTC IS NEXT   BOTTOM IS IN 🚀
+https://x.com/pete_rizzo_/status/2137174357227294932
+
 @pete_rizzo_ 2026-12-27 00:50 views=7072
 JUST IN: OVER $1 BILLION IN DORMANT #BITCOIN HAS MOVED TO QUANTUM SAFE ADDRESSES THIS DECEMBER   THAT'S OVER 33,000 BTC   BTC IS MOVING TO UPGRADE AT WARP SPEED  QUANTUM FUD IS DEA
 https://x.com/pete_rizzo_/status/2136987928765296986
+
+Viral hooks detected:
+
+1. Ein oder zwei Zeilen, Frage am Ende
+Beispiel: https://x.com/100xdump/status/2130302169031254131
+Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
+Wie es funktioniert: Eine Behauptung, dann eine Frage mit zwei Seiten. Keine Liste, kein Bild, kein Link. Der Leser muss sich entscheiden.
+
+2. Foto, Text nur als Rahmen
+Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
+Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https:
+Wie es funktioniert: Das Bild trägt den Post. Der Text nennt nur, was man sehen soll.
+
+3. Mehrere Zeilen, konkrete Frage
+Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
+Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
+Wie es funktioniert: Erst die Lage, dann die Frage. Keine Liste, keine Medien. Am Ende werden ein paar Accounts angesprochen.
+
+4. Kurzer Satz über einem Quote
+Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
+Text: Buy/Work to get Bitcoin
+Wie es funktioniert: Eine Zeile eigene Meinung. Der zitierte Post liefert den Kontext.
