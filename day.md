@@ -1,22 +1,24 @@
 Day Brief
 Window start: 2026-12-27 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-27T07:15:05.434Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-27T07:16:30.177Z
 
 Analysis
 Topic
-Next hours only. One Bitcoin claim and two Tesla FSD posts from 26 Dec 2026. No breaking items. No reply candidates.
+Next hours. Bitcoin posts on the table: a military node claim, a dormant coin move claim, and a cut off Satoshi fingerprint post. Tesla notes stay separate.
 Bitcoin
-@pete_rizzo_ at 00:51, 9690 views, claims the biggest banks recommend holding up to 4% of a portfolio in Bitcoin. Figures in the post: BlackRock 2%, Morgan Stanley 4%, Merrill Lynch 4%, Bank of America 4%. The post also says Wall Street is telling you the dip is temporary. Reported, not verified. No price is given.
+@pete_rizzo_ 03:30, 13,386 views, reports the U.S. military is running a Bitcoin node and that Admiral Paparo told Congress this protocol is here to stay. The post calls it the most geopolitically important asset of the century. Not verified here.
+Same account 00:50, 7,072 views: over $1 billion in dormant bitcoin, over 33,000 BTC, moved to quantum safe addresses this December, and Bitcoin is moving to upgrade at warp speed. The quantum FUD line is cut off. Those figures are the post's claim, not checked.
+@blocktrainer 00:45, 8,557 views: a digital fingerprint in the Bitcoin whitepaper was cracked after 18 years by @jconorgrogan and could have revealed Satoshi's real name, but the results show the BTC inventor, then the text ends.
 Tesla
-@SawyerMerritt at 01:52Z, 330487 views, says FSD V15.2 is starting to roll out and he is downloading it on his Model Y. He says this version lets you tap the screen to tell FSD where to park, where to pull over, or to exit a garage, and choose whether the car backs into a spot or pulls in forward.
-At 01:55Z, 98000 views, he says V15.2 lets you ask Grok by voice to start self-driving or adjust the speed profile. He says Grok can change the route, with examples take the Page Mill exit or stay on Main Street, plus add a stop or update the destination. Reported, not verified.
+@SawyerMerritt 01:14Z, 38,711 views: more FSD Tap to Go and vehicle parking orientation improvements coming.
+@Teslarati 01:06Z, 11,371 views: good to hear Tesla will improve the distance at which the vehicle hologram appears, and hopefully it can predict orientation. Poster looked at last night's video in slow motion. Not Bitcoin.
 What lasts
-The FSD posts name specific controls and draw far more views. Those claims can be checked on a car in the next hours. The bank percentages are one secondary post with no source in the supplied text.
+A military node, if later shown to be real, outlasts the hour. A counted move of dormant coins to quantum safe addresses would too. Neither is shown in these posts.
 What is noise
-The claim that Wall Street is telling you a dip is temporary. No price, filing, or reply thread is in this set. The Bitcoin post is only just above 8000 views.
+Century ranking, warp speed, and a cut off FUD line. The Satoshi post teases a name and does not give one in the supplied text.
 Open questions
-Are the 2% and 4% figures current official guidance? Is V15.2 a wide rollout or one early download? Has Tesla confirmed the Grok voice commands in the second post?
+Did Paparo say that to Congress, and is a military node running? Who counts the 33,000 BTC and which addresses? What does the full fingerprint post conclude?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-27, views at least 8000:
@@ -29,7 +31,13 @@ Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jcono
 https://x.com/blocktrainer/status/2136986837575143442
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-27 01:14Z views=38711
+More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
+https://x.com/SawyerMerritt/status/2136994025341362669
+
+@Teslarati 2026-12-27 01:06Z views=11371
+Awesome to hear that Tesla will improve the distance at which your vehicle’s hologram appears. It will hopefully be able to predict orientation as well (easily the best feature is having this option now). I slow-mo’d the video from last night and it looks like in this instance I https://t.co/gFxKzarXQO
+https://x.com/Teslarati/status/2136992009877356765
 
 Reply candidates since 2026-12-27 (0):
 None.
