@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-27 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-27T15:45:06.195Z
+Updated: 2026-12-27T16:00:06.641Z
 
 Analysis
 Topic
@@ -22,7 +22,7 @@ Did Paparo say that to Congress, and is a military node running? Who counts the 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-27, views at least 8000:
-@BitcoinMagazine 2026-12-27 13:19 views=35080
+@BitcoinMagazine 2026-12-27 13:19 views=36600
 JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀    "One last dot for 2026." 🚀
 https://x.com/BitcoinMagazine/status/2137176567105131007
 
@@ -30,15 +30,15 @@ https://x.com/BitcoinMagazine/status/2137176567105131007
 🇺🇸 THE U.S. MILITARY REVEALS IT IS RUNNING A #BITCOIN NODE  ADMIRAL PAPARO TOLD CONGRESS: “THIS PROTOCOL IS HERE TO STAY”  THE MOST GEOPOLITICALLY IMPORTANT ASSET OF THE CENTURY 🚀
 https://x.com/pete_rizzo_/status/2137028195891499036
 
-@TFTC21 2026-12-27 11:53 views=12294
+@TFTC21 2026-12-27 11:53 views=13209
 Withdraw bitcoin to your own wallet and the exchange has to report the total to the tax office, under rules 79 countries and territories have now committed to.  The first 46 are due to start swapping that data by 2027, t
 https://x.com/TFTC21/status/2137154971510480965
 
-@pete_rizzo_ 2026-12-27 07:30 views=12002
+@pete_rizzo_ 2026-12-27 07:30 views=12242
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
-@blocktrainer 2026-12-27 12:28 views=8802
+@blocktrainer 2026-12-27 12:28 views=9161
 Ein digitaler Fingerabdruck im Bitcoin-Whitepaper hätte Satoshi Nakamotos echten Namen verraten können. 👀  Dieser wurde jetzt nach 18 Jahren geknackt, doch was kam dadurch wirklich ans Licht? 🤔  Heute um 20:15 Uhr live a
 https://x.com/blocktrainer/status/2137163745449115880
 
@@ -46,74 +46,82 @@ https://x.com/blocktrainer/status/2137163745449115880
 Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jconorgrogan geknackt! 🔓  Er hätte den echten Namen von Satoshi verraten können. 👀  Doch die Ergebnisse zeigen, dass der BTC-Erfinder auf wirklic
 https://x.com/blocktrainer/status/2136986837575143442
 
+@pete_rizzo_ 2026-12-27 13:10 views=8053
+BREAKING: $1 BILLION STRIVE JUST ANNOUNCED IT IS BUYING EVEN MORE #BITCOIN   50,000 BTC IS NEXT   BOTTOM IS IN 🚀
+https://x.com/pete_rizzo_/status/2137174357227294932
+
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-27 01:14Z views=49494
+@SawyerMerritt 2026-12-27 01:14Z views=49848
 More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
 https://x.com/SawyerMerritt/status/2136994025341362669
 
-@Teslarati 2026-12-27 01:06Z views=18482
+@Teslarati 2026-12-27 01:06Z views=18769
 Awesome to hear that Tesla will improve the distance at which your vehicle’s hologram appears. It will hopefully be able to predict orientation as well (easily the best feature is having this option now). I slow-mo’d the video from last night and it looks like in this instance I https://t.co/gFxKzarXQO
 https://x.com/Teslarati/status/2136992009877356765
 
-@DriveTeslaca 2026-12-26 23:12Z views=14823
+@DriveTeslaca 2026-12-26 23:12Z views=15255
 Tesla prepares to launch UK household electricity plans ahead of March deadline https://t.co/xncBB2j7aJ
 https://x.com/DriveTeslaca/status/2136963341310677310
 
 Reply candidates since 2026-12-27 (10):
-@BTCPrague 2026-12-27 15:01 reply_candidate views=298
+@BTCPrague 2026-12-27 15:01 reply_candidate views=334
 Bitcoin obituaries on record: 567. 73 of them from this year alone.  And here we are, still arguing about node settings over Christmas leftovers. 🧡
 https://x.com/BTCPrague/status/2137202112027062387
 
-@TFTC21 2026-12-27 14:28 reply_candidate views=2518
+@TFTC21 2026-12-27 14:28 reply_candidate views=2761
 Pulling a curve out of an AI's posterior is not "proven and known" security, Greg Maxwell says of a new 512-bit curve pitched for Bitcoin.  He'd run today's curve alongside P-521, 
 https://x.com/TFTC21/status/2137193899596673109
 
-@BitcoinMagazine 2026-12-27 13:19 reply_candidate views=35269
+@BitcoinMagazine 2026-12-27 13:19 reply_candidate views=36600
 JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀    "One last dot for 2026." 🚀
 https://x.com/BitcoinMagazine/status/2137176567105131007
 
-@pete_rizzo_ 2026-12-27 13:10 reply_candidate views=7797
+@pete_rizzo_ 2026-12-27 13:10 reply_candidate views=8053
 BREAKING: $1 BILLION STRIVE JUST ANNOUNCED IT IS BUYING EVEN MORE #BITCOIN   50,000 BTC IS NEXT   BOTTOM IS IN 🚀
 https://x.com/pete_rizzo_/status/2137174357227294932
 
-@blocktrainer 2026-12-27 12:28 reply_candidate views=8802
+@blocktrainer 2026-12-27 12:28 reply_candidate views=9161
 Ein digitaler Fingerabdruck im Bitcoin-Whitepaper hätte Satoshi Nakamotos echten Namen verraten können. 👀  Dieser wurde jetzt nach 18 Jahren geknackt, doch was kam dadurch wirklich
 https://x.com/blocktrainer/status/2137163745449115880
 
-@RobinSeyr 2026-12-27 11:54 reply_candidate views=1018
+@RobinSeyr 2026-12-27 11:54 reply_candidate views=1032
 I opened a Mining Pool @bitcoinistapp and we’re in the TOP 10💪🏻  Let’s Get to the TOP 5!  You can start Mining for free for the first 14 days, and we might just hit a block in our 
 https://x.com/RobinSeyr/status/2137155052049453089
 
-@TFTC21 2026-12-27 11:53 reply_candidate views=12294
+@TFTC21 2026-12-27 11:53 reply_candidate views=13209
 Withdraw bitcoin to your own wallet and the exchange has to report the total to the tax office, under rules 79 countries and territories have now committed to.  The first 46 are du
 https://x.com/TFTC21/status/2137154971510480965
 
-@giacomozucco 2026-12-27 11:10 reply_candidate views=1949
+@giacomozucco 2026-12-27 11:10 reply_candidate views=2003
 This, of course.
 https://x.com/giacomozucco/status/2137143995272708438
 
-@TFTC21 2026-12-27 10:15 reply_candidate views=2525
+@TFTC21 2026-12-27 10:15 reply_candidate views=2581
 If you bought crypto stocks instead of bitcoin this year, you took on a pile of company risk and got roughly the same beating. The 20 biggest US-listed names were headed for a medi
 https://x.com/TFTC21/status/2137130223619424763
 
-@pete_rizzo_ 2026-12-27 07:30 reply_candidate views=12002
+@pete_rizzo_ 2026-12-27 07:30 reply_candidate views=12242
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
-Highlights since 2026-12-27, every original at 8000 views or more (6):
-@BitcoinMagazine 2026-12-27 13:19 views=35269
+Highlights since 2026-12-27, every original at 8000 views or more (7):
+@BitcoinMagazine 2026-12-27 13:19 views=36600
 JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀    "One last dot for 2026." 🚀
 https://x.com/BitcoinMagazine/status/2137176567105131007
 
-@blocktrainer 2026-12-27 12:28 views=8802
+@pete_rizzo_ 2026-12-27 13:10 views=8053
+BREAKING: $1 BILLION STRIVE JUST ANNOUNCED IT IS BUYING EVEN MORE #BITCOIN   50,000 BTC IS NEXT   BOTTOM IS IN 🚀
+https://x.com/pete_rizzo_/status/2137174357227294932
+
+@blocktrainer 2026-12-27 12:28 views=9161
 Ein digitaler Fingerabdruck im Bitcoin-Whitepaper hätte Satoshi Nakamotos echten Namen verraten können. 👀  Dieser wurde jetzt nach 18 Jahren geknackt, doch was kam dadurch wirklich
 https://x.com/blocktrainer/status/2137163745449115880
 
-@TFTC21 2026-12-27 11:53 views=12294
+@TFTC21 2026-12-27 11:53 views=13209
 Withdraw bitcoin to your own wallet and the exchange has to report the total to the tax office, under rules 79 countries and territories have now committed to.  The first 46 are du
 https://x.com/TFTC21/status/2137154971510480965
 
-@pete_rizzo_ 2026-12-27 07:30 views=12002
+@pete_rizzo_ 2026-12-27 07:30 views=12242
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
@@ -126,11 +134,11 @@ Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jcono
 https://x.com/blocktrainer/status/2136986837575143442
 
 Breaking since 2026-12-27 (3):
-@BitcoinMagazine 2026-12-27 13:19 views=35269
+@BitcoinMagazine 2026-12-27 13:19 views=36600
 JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀    "One last dot for 2026." 🚀
 https://x.com/BitcoinMagazine/status/2137176567105131007
 
-@pete_rizzo_ 2026-12-27 13:10 views=7797
+@pete_rizzo_ 2026-12-27 13:10 views=8053
 BREAKING: $1 BILLION STRIVE JUST ANNOUNCED IT IS BUYING EVEN MORE #BITCOIN   50,000 BTC IS NEXT   BOTTOM IS IN 🚀
 https://x.com/pete_rizzo_/status/2137174357227294932
 
