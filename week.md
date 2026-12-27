@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-21 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week. One day is not a trend.
-Updated: 2026-12-27T07:18:33.465Z
+Horizon: Medium term. What has stayed loud this week.
+Updated: 2026-12-27T07:30:10.356Z
 
 Analysis
 Topic
@@ -40,7 +40,7 @@ https://x.com/saylor/status/2136099041830445493
 Point every watt humanity produces at one of Satoshi's keys and the best known classical attack would still need about 20 billion years. The Sun has about 5 billion left. Classical computers are not strong enough, not sm
 https://x.com/saylor/status/2135080794108420303
 
-@BitcoinMagazine 2026-12-24 16:53 views=192131
+@BitcoinMagazine 2026-12-24 16:53 views=192196
 JUST IN: World's largest crypto exchange Binance moved 506,428 Bitcoin to new addresses with hidden public keys, per CryptoQuant 👀
 https://x.com/BitcoinMagazine/status/2136143123189264814
 
@@ -60,13 +60,13 @@ https://x.com/saylor/status/2134998301967872127
 JUST IN: ORANGE JUICE founder Lyn Alden pushes back on freezing Satoshi's coins, comparing abandoned legacy Bitcoin to "lost gold at the bottom of the ocean" 👀  "You don't want to have the precedent of freezing coins."
 https://x.com/BitcoinMagazine/status/2135448881903063496
 
+@saifedean 2026-12-26 09:17 views=139168
+Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
+https://x.com/saifedean/status/2136753310535225613
+
 @BitcoinMagazine 2026-12-21 16:00 views=139059
 JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀  CSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏
 https://x.com/BitcoinMagazine/status/2135042852736365054
-
-@saifedean 2026-12-26 09:17 views=138600
-Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
-https://x.com/saifedean/status/2136753310535225613
 
 @BitcoinMagazine 2026-12-23 12:57 views=135330
 JUST IN: 🇺🇦 Ukrainian President Volodymyr Zelenskyy signs law to legalize Bitcoin and crypto, allowing citizens to hold Bitcoin without declaring it until they sell 👀
@@ -92,7 +92,7 @@ https://x.com/APompliano/status/2135778298492018739
 NEW: 🇺🇸 U.S. Treasury Department bought back $6 billion in longer-term debt AGAIN yesterday 👀            Buy Bitcoin 🚀
 https://x.com/BitcoinMagazine/status/2135827847423930776
 
-@BitcoinMagazine 2026-12-24 12:31 views=100030
+@BitcoinMagazine 2026-12-24 12:31 views=100043
 JUST IN: 🇷🇺 Russia's largest bank Sberbank officially launches Bitcoin trading in its banking app 👀  Over 40,000 wallet applications are already in, with Android and web live now 🚀
 https://x.com/BitcoinMagazine/status/2136077204262211844
 
@@ -100,15 +100,15 @@ https://x.com/BitcoinMagazine/status/2136077204262211844
 JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀  5.61 million BTC (27.9% of supply) remains exposed.
 https://x.com/BitcoinMagazine/status/2134981645816185193
 
-@BitcoinMagazine 2026-12-25 14:21 views=94079
+@BitcoinMagazine 2026-12-25 14:21 views=94104
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄
 https://x.com/BitcoinMagazine/status/2136467423343608135
 
-@BitcoinMagazine 2026-12-26 13:15 views=91140
+@BitcoinMagazine 2026-12-26 13:15 views=91504
 Banks are closed this weekend.       #Bitcoin never closes.
 https://x.com/BitcoinMagazine/status/2136813156802654317
 
-@BitcoinMagazine 2026-12-25 16:30 views=87323
+@BitcoinMagazine 2026-12-25 16:30 views=87361
 Bitcoin Christmas in El Salvador (2024) 🇸🇻
 https://x.com/BitcoinMagazine/status/2136499713025446117
 
@@ -124,7 +124,7 @@ https://x.com/BitcoinMagazine/status/2134998659049857445
 Stretch is the most liquid income-bearing preferred stock in the US, powered by Bitcoin. $MSTR $STRC
 https://x.com/Strategy/status/2135080166896329043
 
-@Strategy 2026-12-26 14:06 views=76131
+@Strategy 2026-12-26 14:06 views=76459
 Clean water required the microscope. Perfect money required semiconductors, the internet, and cryptography. $BTC
 https://x.com/Strategy/status/2136826089079026156
 
@@ -152,7 +152,7 @@ https://x.com/BitcoinMagazine/status/2135106655776104525
 JUST IN: 🇺🇸 GIANT EXCHANGE COINBASE JUST SAID A QUANTUM COMPUTER WOULD STILL NEED TO BE PLANET-SIZED TO CRACK A SINGLE #BITCOIN KEY  “CRYPTO ISN’T BROKEN. WE’RE TAKING PRECAUTIONS EARLY”  THE INDUSTRY IS LOCKED IN  BULLI
 https://x.com/pete_rizzo_/status/2135807767319597492
 
-@pete_rizzo_ 2026-12-24 06:30 views=63908
+@pete_rizzo_ 2026-12-24 06:30 views=63909
 🇸🇻 EL SALVADOR DISPLAYING A #BITCOIN CHRISTMAS TREE FOR ALL CITIZENS TO SEE  THIS IS BTC COUNTRY   LOVE TO SEE IT 🎄🧡
 https://x.com/pete_rizzo_/status/2135986328978514000
 
@@ -164,7 +164,7 @@ https://x.com/phongle/status/2135463762824249817
 🇺🇸 24 U.S. LAWMAKERS NOW SUPPORT A PLAN TO BUY 1 MILLION #BITCOIN   REPUBLICANS AND DEMOCRATS ARE IN  AMERICA WANTS 5% OF ALL BTC   2027 - THE YEAR BTC GOES BIPARTISAN 🔥
 https://x.com/pete_rizzo_/status/2135445359006457974
 
-@SimplyBitcoin 2026-12-26 08:00 views=58405
+@SimplyBitcoin 2026-12-26 08:00 views=58544
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
@@ -224,11 +224,11 @@ https://x.com/RobinSeyr/status/2135105895675965731
 Stretch buybacks support a clear objective: high yield, low volatility and deep liquidity. $MSTR $STRC
 https://x.com/Strategy/status/2135766439143281080
 
-@pete_rizzo_ 2026-12-26 13:10 views=34669
+@pete_rizzo_ 2026-12-26 13:10 views=34916
 JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOCKCHAIN  TRILLIONS IN USDT TRANSACTIONS A
 https://x.com/pete_rizzo_/status/2136811768617775555
 
-@Strategy 2026-12-24 16:28 views=34300
+@Strategy 2026-12-24 16:28 views=34306
 We monetize Bitcoin’s unrealized gains through the capital markets. $STRC investors receive tax-deferred dividend income, while $MSTR investors gain amplified $BTC exposure.
 https://x.com/Strategy/status/2136137023161610263
 
@@ -292,7 +292,7 @@ https://x.com/jamesob/status/2135088375778717773
 Bitcoin checks who signed and when. Simplicity can also check where the money goes and how much.  Simplicity Unchained brings those rules to Bitcoin today: an open-source co-signer that signs only when your spending rule
 https://x.com/Blockstream/status/2135293051082055775
 
-@pete_rizzo_ 2026-12-24 12:41 views=21229
+@pete_rizzo_ 2026-12-24 12:41 views=21230
 BREAKING: 🇷🇺 RUSSIA'S LARGEST BANK SBERBANK JUST ANNOUNCED YOU CAN NOW BUY AND SELL #BITCOIN DIRECTLY INSIDE ITS APP  OVER 110 MILLION PEOPLE NOW HAVE INSTANT ACCESS TO BTC  THIS IS ABSOLUTELY MASSIVE 🔥
 https://x.com/pete_rizzo_/status/2136079846346567782
 
@@ -316,7 +316,7 @@ https://x.com/BitcoinMagazine/status/2135008872477962305
 .@callebtc (@CashuBTC) in the working group as well
 https://x.com/jamesob/status/2135370809023852698
 
-@blocktrainer 2026-12-24 10:28 views=18028
+@blocktrainer 2026-12-24 10:28 views=18032
 China nimmt jetzt auch Bitcoin-Mining-Hardware ins Visier! 🇨🇳👀  Mehr als fünf Jahre nach dem Mining-Verbot soll dieses nun auf die ASIC-Herstellung ausgeweitet werden. 🚫  Welche Folgen hätte das für die globale Bitcoin-M
 https://x.com/blocktrainer/status/2136046372835017066
 
@@ -332,7 +332,7 @@ https://x.com/darosior/status/2134957255317422506
 hashstone is the more principled and less opinionated approach.   the bitcoin protocol should aim to be neutral and allow wallet users and developers to make their own decisions.   it's also the path of least resistance.
 https://x.com/callebtc/status/2135418466169397396
 
-@pete_rizzo_ 2026-12-24 19:19 views=17639
+@pete_rizzo_ 2026-12-24 19:19 views=17642
 🇺🇸 WALL STREET GIANT WELLS FARGO DISCLOSED IT HOLDS OVER $2,350,000,000 WORTH OF #BITCOIN ETF THIS YEAR  ONE OF AMERICA’S LARGEST BANKS MORE THAN DOUBLED ITS BTC EXPOSURE  THEY KEEP STACKING WHILE OTHERS PANIC  BULLISH 🚀
 https://x.com/pete_rizzo_/status/2136180074478993906
 
@@ -412,7 +412,7 @@ https://x.com/pete_rizzo_/status/2134997910291194283
 NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀  "It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do"
 https://x.com/BitcoinMagazine/status/2135060193742626853
 
-@lopp 2026-12-24 12:22 views=13060
+@lopp 2026-12-24 12:22 views=13064
 🎄Merry Christmas Eve🎁 Today I'm publishing a new page on my Bitcoin Resources site with 500+ links to meatspace meetups! https://www.lopp.net/bitcoin-information/events.html
 https://x.com/lopp/status/2136075102014054467
 
@@ -420,7 +420,7 @@ https://x.com/lopp/status/2136075102014054467
 WHITNEY WEBB: "If Digital ID does not succeed and people do not comply, it will fail."  "It is the cornerstone of the entire UN Agenda 2030. Without it, the programmable, surveillable money won't work... What they want t
 https://x.com/SimplyBitcoin/status/2136711106366419436
 
-@SimplyBitcoin 2026-12-24 21:12 views=12572
+@SimplyBitcoin 2026-12-24 21:12 views=12574
 A RUMOR KNOCKED $5,000 OFF BITCOIN IN ABOUT 30 MINUTES  The claim was that AI had cracked the math protecting your coins. Nobody had.  Sophi gets into who sold, who bought, and the 3 groups set up to come out of this on 
 https://x.com/SimplyBitcoin/status/2136208534610035141
 
@@ -468,11 +468,11 @@ https://x.com/TheBitcoinConf/status/2136099591795921029
 The biggest systemic threat to Bitcoin has always been, and probably always will be governments.
 https://x.com/jimmysong/status/2135770520444711146
 
-@jimmysong 2026-12-24 17:08 views=11172
+@jimmysong 2026-12-24 17:08 views=11173
 Advent is a season of waiting.  Bitcoiners experience years of advent.
 https://x.com/jimmysong/status/2136147034944192730
 
-@benthecarman 2026-12-25 16:07 views=10988
+@benthecarman 2026-12-25 16:07 views=11034
 Merry Christmas everyone 🎄  Was bored in the car with no one to argue about consensus changes with so I built a game where we can all finally fight it out.  https://wayvhash.benthecarman.dev/
 https://x.com/benthecarman/status/2136493923963199745
 
@@ -484,7 +484,7 @@ https://x.com/blocktrainer/status/2135059038950002874
 THE SAMOURAI #BITCOIN DEVELOPERS SPENDING THEIR LAST CHRISTMAS WITH THEIR FAMILIES  TODAY, THEY’RE LOCKED IN JAIL   ALL FOR WRITING FREE SOFTWARE   LIKE, IF YOU WANT THEM TO BE FREED IMMEDIATELY 👏
 https://x.com/pete_rizzo_/status/2136349975487320266
 
-@jimmysong 2026-12-25 17:25 views=10692
+@jimmysong 2026-12-25 17:25 views=10697
 What if PQ outputs are a dud? That is, the AI scare turns out to be a nothingburger, most people don't end up using them. A soft fork creates a lot of work for all the wallet developers and exchanges and merchants and th
 https://x.com/jimmysong/status/2136513779143688416
 
@@ -513,67 +513,67 @@ By popular demand! The Casa signing experience is significantly improved when yo
 https://x.com/lopp/status/2135357175711387793
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-24 19:00Z views=4757618
+@Tesla 2026-12-24 19:00Z views=4758252
 Tap anywhere in Reality View & FSD will follow: park in a specific spot, pull over at the curb or get out of a garage A holographic car appears right where you'll park – tap it to flip which way you face Rolling out shortly with FSD v15.2 https://t.co/3XIVDgCtG6
 https://x.com/Tesla/status/2136175152350286205
 
-@Tesla 2026-12-25 05:15Z views=1356567
+@Tesla 2026-12-25 05:15Z views=1356831
 🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄
 https://x.com/Tesla/status/2136329850806055144
 
-@Tesla 2026-12-24 19:45Z views=924701
+@Tesla 2026-12-24 19:45Z views=924864
 😎
 https://x.com/Tesla/status/2136186556843258092
 
-@Tesla 2026-12-24 17:54Z views=817452
+@Tesla 2026-12-24 17:54Z views=817510
 Snowy roads are no problem for FSD Supervised
 https://x.com/Tesla/status/2136158688385892615
 
-@Tesla 2026-12-26 17:11Z views=606912
+@Tesla 2026-12-26 17:11Z views=609482
 KITT is real
 https://x.com/Tesla/status/2136872665910743428
 
-@Teslarati 2026-12-26 02:58Z views=535947
+@Teslarati 2026-12-26 02:58Z views=536262
 🚨 Tesla Full Self-Driving v15.2 Tap to Go feature: -Use Reality View and Tap a Spot -Wait for Spot to be Confirmed -Tap Hologram to change orientation Awesome job @TeslaSI!! https://t.co/Yd5KVqlUhk
 https://x.com/Teslarati/status/2136657752382489005
 
-@SawyerMerritt 2026-12-26 18:14Z views=523454
+@SawyerMerritt 2026-12-26 18:14Z views=525600
 Tesla FSD V15.2 eliminates many of the few remaining reasons people would disengage FSD, including choosing a specific parking spot, whether to back in or pull in forward, where and how to park in their garage, etc. Also, look how quickly the car reacts to my input when flipping https://t.co/Pyc9K44kUA
 https://x.com/SawyerMerritt/status/2136888371507306681
 
-@SawyerMerritt 2026-12-26 17:09Z views=519410
+@SawyerMerritt 2026-12-26 17:09Z views=523971
 You don’t even have to tell your Tesla to start self-driving with FSD V15.2 You can now just say something like “Hey, Grok, drive me to the closest grocery store,” and it’ll automatically start driving you. https://t.co/X1f1mgVTBM
 https://x.com/SawyerMerritt/status/2136872022420373681
 
-@Tesla 2026-12-26 22:54Z views=503459
+@Tesla 2026-12-26 22:54Z views=507929
 Getting somewhere is now as simple as asking
 https://x.com/Tesla/status/2136958956878938359
 
-@SawyerMerritt 2026-12-26 18:09Z views=264627
+@SawyerMerritt 2026-12-26 18:09Z views=266202
 Tesla's new Tap to Go parking/pullover feature in V15.2 is such a huge FSD quality of life improvement. You just tap where you want your car to go. The new holographic car feature that lets you choose to back in or pull forward in a parking spot is awesome. https://t.co/2vYRFxiYAw
 https://x.com/SawyerMerritt/status/2136887231071600957
 
-@SawyerMerritt 2026-12-26 21:09Z views=107043
+@SawyerMerritt 2026-12-26 21:09Z views=107904
 1) At this point, who cares about any bet. What people should be focusing on is that, for the first time in history, customers are starting to take delivery of a fully autonomous car with no steering wheel or pedals, and Tesla is quickly scaling their robotaxi fleet. You can
 https://x.com/SawyerMerritt/status/2136932457563738126
 
-@SawyerMerritt 2026-12-26 20:05Z views=74706
+@SawyerMerritt 2026-12-26 20:05Z views=75426
 The visual fidelity in Tesla's Reality View does seem to be improved in V15.2 https://t.co/7zoZoJssd9
 https://x.com/SawyerMerritt/status/2136916408563032121
 
-@SawyerMerritt 2026-12-26 18:38Z views=61194
+@SawyerMerritt 2026-12-26 18:38Z views=61481
 Here's what it's like to have Grok change your navigation route using only your voice with FSD V15.2. You can also now tell your Tesla to slow down or speed up with Grok voice. These new features are great for everyone, but especially people with accessibility needs. https://t.co/k0fzDpwVtm
 https://x.com/SawyerMerritt/status/2136894455722455419
 
-@Teslarati 2026-12-26 20:07Z views=58711
+@Teslarati 2026-12-26 20:07Z views=59474
 Even in Mad Max, Tesla FSD v15.2 has ZERO left lane camping on highways None.
 https://x.com/Teslarati/status/2136916805210022381
 
-@SawyerMerritt 2026-12-26 20:17Z views=49536
+@SawyerMerritt 2026-12-26 20:17Z views=49754
 New Starlink in-flight Wi-Fi review on British Airways: "Starlink is fast – really fast. I was achieving download speeds of around 285 Mbps. That's on par with, or even faster than, the Wi-Fi I get in my home office. Once airborne, I re-tested and, consistently, Starlink was https://t.co/Yjj7Z0XOez
 https://x.com/SawyerMerritt/status/2136919260257738854
 
-@SawyerMerritt 2026-12-27 01:14Z views=38731
+@SawyerMerritt 2026-12-27 01:14Z views=39173
 More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
 https://x.com/SawyerMerritt/status/2136994025341362669
 
@@ -581,7 +581,7 @@ https://x.com/SawyerMerritt/status/2136994025341362669
 It's truly incredible how far behind the US is in electrification and how it is set up to get even worse. Most people don't understand how many benefits nations that aren't dependent on fossil fuels will enjoy soon, and the US will not be close to that. https://t.co/zxBBD5t5G0
 https://x.com/FredLambert/status/2135417583301980593
 
-@alex_avoigt 2026-12-25 17:47Z views=19686
+@alex_avoigt 2026-12-25 17:47Z views=19700
 For us 🇩🇪 Germans, it is quite shocking to see that we pay for a state media service that do not even grasp the fundamentals of Tesla’s TAD, in comparison to other solutions, such as those from Mercedes, yet still dare to make such wild claims.
 https://x.com/alex_avoigt/status/2136519256720200132
 
@@ -589,19 +589,19 @@ https://x.com/alex_avoigt/status/2136519256720200132
 “Once”… also no. With all due respect, which is little, these nerds know nothing about real people. Most people don’t want a shared self-driving car controlled by Tesla or anyone.
 https://x.com/FredLambert/status/2135750070930731398
 
-@Teslarati 2026-12-26 16:32Z views=18095
+@Teslarati 2026-12-26 16:32Z views=18163
 A story in four pictures https://t.co/GZ8u4lny3P
 https://x.com/Teslarati/status/2136862618124202195
 
-@Teslarati 2026-12-26 16:23Z views=16366
+@Teslarati 2026-12-26 16:23Z views=16411
 🚨 Choose your Supercharger with Tesla FSD v15.2 Pick your spot from Full Self-Driving with Tap to Go https://t.co/oRtNRJ6rA1
 https://x.com/Teslarati/status/2136860486302142959
 
-@alex_avoigt 2026-12-25 17:55Z views=16267
+@alex_avoigt 2026-12-25 17:55Z views=16280
 TAD is already a huge success in 🇩🇪 Germany and 🇪🇺Europe
 https://x.com/alex_avoigt/status/2136521344489521155
 
-@Teslarati 2026-12-26 22:56Z views=15552
+@Teslarati 2026-12-26 22:56Z views=15784
 This is a really great look at how well things have already improved on FSD v15 with Reality View @DirtyTesLa has some awesome content on v15 improvements; many of you have been interested in lag getting better. He tracks that as well
 https://x.com/Teslarati/status/2136959381874921479
 
@@ -609,7 +609,7 @@ https://x.com/Teslarati/status/2136959381874921479
 When your biggest fan, literally the president of the local Tesla club, hesitates to order the vehicle, you know you have a terrible value proposition on your hands. In fact, the only use case he could come up with isn't even allowed under the Cybercab purchase agreement. This
 https://x.com/FredLambert/status/2135031076615598470
 
-@Teslarati 2026-12-26 22:29Z views=13910
+@Teslarati 2026-12-26 22:29Z views=14013
 🚨 Use Tesla FSD v15.2 Tap to Go to navigate drive-thru windows! I saw @BLKMDL3 do this and I had to try myself https://t.co/fdGG7w1Swh
 https://x.com/Teslarati/status/2136952560955040143
 
@@ -617,16 +617,28 @@ https://x.com/Teslarati/status/2136952560955040143
 Lets make no mistake, Elon lied about Starlink and Starshield in Ukraine.
 https://x.com/alex_avoigt/status/2136224870929224138
 
-@Teslarati 2026-12-27 01:06Z views=11385
+@TeslaNerdDE 2026-12-26 19:39Z views=12970
+Das hier ist die beste Demo zu FSD v15.2 und Grok bisher 🤯 Vom Parken direkt per Sprache losfahren, das Fahrprofil über „schneller“ oder „langsamer“ live umschalten, spontan an der Ampel links abbiegen lassen und am Ziel auf dem Parkplatz per Fingertipp rückwärts einparken 🅿️🔥
+https://x.com/TeslaNerdDE/status/2136909806044590310
+
+@Teslarati 2026-12-27 01:06Z views=11610
 Awesome to hear that Tesla will improve the distance at which your vehicle’s hologram appears. It will hopefully be able to predict orientation as well (easily the best feature is having this option now). I slow-mo’d the video from last night and it looks like in this instance I https://t.co/gFxKzarXQO
 https://x.com/Teslarati/status/2136992009877356765
 
-@Teslarati 2026-12-26 17:51Z views=8891
+@TeslaNerdDE 2026-12-26 10:20Z views=10424
+🇩🇪🇪🇺 Heute zum ersten Mal einem anderen Model Y Fahrer mit beiden Händen zugewunken und er hat tatsächlich mit beiden Händen zurückgewunken! 🥹😍 Ich bin sofort rechts rangefahren, um meine Emotionen festzuhalten. Dabei habe ich gar nicht bemerkt, dass ich dadurch meine 192 km https://t.co/LA2UjmMV2B
+https://x.com/TeslaNerdDE/status/2136769002902888661
+
+@Teslarati 2026-12-26 17:51Z views=8919
 “Hey, Grok, start Self-Driving” https://t.co/5mU7BDLXNU
 https://x.com/Teslarati/status/2136882484038324600
 
+@TeslaNerdDE 2026-12-26 14:26Z views=8821
+Warum TAD in Europa 🇪🇺 am Ziel noch nicht zuverlässig einparkt, liegt aktuell gar nicht einfach an @Tesla 👀 @TADWatcherDE hat die Hintergründe gut aufbereitet und der Grund steckt mal wieder in den UNECE Vorschriften.. 🤷🏽‍♂️ Automatisches Einparken läuft in Europa 🇪🇺 bislang
+https://x.com/TeslaNerdDE/status/2136831095710580819
+
 Reply candidates since 2026-12-21 (214):
-@RobinSeyr 2026-12-26 19:36 reply_candidate views=2308
+@RobinSeyr 2026-12-26 19:36 reply_candidate views=2325
 Buybacks > Yield increases   -> That's why I'm personally ALL IN MSTR  @AAStack Fully understands it:
 https://x.com/RobinSeyr/status/2136909102613713334
 
@@ -642,7 +654,7 @@ https://x.com/pete_rizzo_/status/2136873424437789103
 Day 2 of Cashu Wrapped 2026 is about the spec.  It grew by five NUTs this year, from Bech32m payment requests to on-chain payments.
 https://x.com/CashuBTC/status/2136839468149530819
 
-@Strategy 2026-12-26 14:06 reply_candidate views=76131
+@Strategy 2026-12-26 14:06 reply_candidate views=76459
 Clean water required the microscope. Perfect money required semiconductors, the internet, and cryptography. $BTC
 https://x.com/Strategy/status/2136826089079026156
 
@@ -650,11 +662,11 @@ https://x.com/Strategy/status/2136826089079026156
 France's public debt grew by about €407 million a day from July through September, and now sits at a record €3.63 trillion.  That's 119.6% of GDP, and the government's own budget p
 https://x.com/TFTC21/status/2136813987731833017
 
-@BitcoinMagazine 2026-12-26 13:15 reply_candidate views=91140
+@BitcoinMagazine 2026-12-26 13:15 reply_candidate views=91504
 Banks are closed this weekend.       #Bitcoin never closes.
 https://x.com/BitcoinMagazine/status/2136813156802654317
 
-@pete_rizzo_ 2026-12-26 13:10 reply_candidate views=34669
+@pete_rizzo_ 2026-12-26 13:10 reply_candidate views=34916
 JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOC
 https://x.com/pete_rizzo_/status/2136811768617775555
 
@@ -670,7 +682,7 @@ https://x.com/SimplyBitcoin/status/2136794174494314834
 "In cash, we don't know who is using a $100 bill today."  "The key difference with the CBDC is the Central Bank will have absolute control on the rules and regulations that will de
 https://x.com/SimplyBitcoin/status/2136779064849617159
 
-@saifedean 2026-12-26 09:17 reply_candidate views=138600
+@saifedean 2026-12-26 09:17 reply_candidate views=139168
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
@@ -678,7 +690,7 @@ https://x.com/saifedean/status/2136753310535225613
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=58405
+@SimplyBitcoin 2026-12-26 08:00 reply_candidate views=58544
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
@@ -698,11 +710,11 @@ https://x.com/TFTC21/status/2136568571727618198
 Mined bitcoin comes with no purchase history attached.  @simpleminingio hosts your miner at their facility. Fresh sats, direct to your wallet.  No exchange, no KYC, no third party.
 https://x.com/TFTC21/status/2136545207772414352
 
-@jimmysong 2026-12-25 17:25 reply_candidate views=10692
+@jimmysong 2026-12-25 17:25 reply_candidate views=10697
 What if PQ outputs are a dud? That is, the AI scare turns out to be a nothingburger, most people don't end up using them. A soft fork creates a lot of work for all the wallet devel
 https://x.com/jimmysong/status/2136513779143688416
 
-@BitcoinMagazine 2026-12-25 16:30 reply_candidate views=87323
+@BitcoinMagazine 2026-12-25 16:30 reply_candidate views=87361
 Bitcoin Christmas in El Salvador (2024) 🇸🇻
 https://x.com/BitcoinMagazine/status/2136499713025446117
 
@@ -710,7 +722,7 @@ https://x.com/BitcoinMagazine/status/2136499713025446117
 DEVELOPING: China is moving to ban the manufacturing, sale, storage and repair of Bitcoin mining equipment.  Despite banning Bitcoin mining in 2021, China still accounts for nearly
 https://x.com/SimplyBitcoin/status/2136495792273932583
 
-@benthecarman 2026-12-25 16:07 reply_candidate views=10988
+@benthecarman 2026-12-25 16:07 reply_candidate views=11034
 Merry Christmas everyone 🎄  Was bored in the car with no one to argue about consensus changes with so I built a game where we can all finally fight it out.  https://wayvhash.benthe
 https://x.com/benthecarman/status/2136493923963199745
 
@@ -722,7 +734,7 @@ https://x.com/CashuBTC/status/2136484612310437941
 It would take six more days like Christmas Eve to get spot bitcoin ETFs back to even for December.  They took in $282 million Thursday and ended the week up $7.6 million, but they'
 https://x.com/TFTC21/status/2136474297690382593
 
-@BitcoinMagazine 2026-12-25 14:21 reply_candidate views=94079
+@BitcoinMagazine 2026-12-25 14:21 reply_candidate views=94104
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄
 https://x.com/BitcoinMagazine/status/2136467423343608135
 
@@ -734,7 +746,7 @@ https://x.com/SimplyBitcoin/status/2136432767634194892
 🇲🇽 Mexican Billionaire Ricardo Salinas says, "Stay away from Fiat money."  "The Dollar, Euro, Yen or Peso, they're all the same story. It's fake money made of paper and lies."  "Th
 https://x.com/SimplyBitcoin/status/2136431783726153804
 
-@niftynei 2026-12-25 10:42 reply_candidate views=1659
+@niftynei 2026-12-25 10:42 reply_candidate views=1660
 Frohe Weihnachten, merry christmas, everyone!  it was such enormous gift to be able to spend time with so many of you in 2026   hope Santa brings you that softfork you’ve been drea
 https://x.com/niftynei/status/2136412352366969037
 
@@ -750,11 +762,11 @@ https://x.com/BTCPrague/status/2136356524326899922
 So much positive feedback on Goldfish these past days. Thank you, it means a lot to us!   The prompt @georgje mentions has your own AI agent check the code: https://goldfish.getalb
 https://x.com/getAlby/status/2136341958541111730
 
-@SimplyBitcoin 2026-12-24 21:12 reply_candidate views=12572
+@SimplyBitcoin 2026-12-24 21:12 reply_candidate views=12574
 A RUMOR KNOCKED $5,000 OFF BITCOIN IN ABOUT 30 MINUTES  The claim was that AI had cracked the math protecting your coins. Nobody had.  Sophi gets into who sold, who bought, and the
 https://x.com/SimplyBitcoin/status/2136208534610035141
 
-@pete_rizzo_ 2026-12-24 19:19 reply_candidate views=17639
+@pete_rizzo_ 2026-12-24 19:19 reply_candidate views=17642
 🇺🇸 WALL STREET GIANT WELLS FARGO DISCLOSED IT HOLDS OVER $2,350,000,000 WORTH OF #BITCOIN ETF THIS YEAR  ONE OF AMERICA’S LARGEST BANKS MORE THAN DOUBLED ITS BTC EXPOSURE  THEY KEE
 https://x.com/pete_rizzo_/status/2136180074478993906
 
@@ -762,11 +774,11 @@ https://x.com/pete_rizzo_/status/2136180074478993906
 Bitcoin Core developers should not decide which quantum protection goes in your wallet, argues @tpacchia in the Hashstone debate.  "But I do think that that responsibility ultimate
 https://x.com/TFTC21/status/2136179080751878232
 
-@stutxo 2026-12-24 18:08 reply_candidate views=1512
+@stutxo 2026-12-24 18:08 reply_candidate views=1513
 bip110ers catching strays
 https://x.com/stutxo/status/2136162060459454717
 
-@SimplyBitcoin 2026-12-24 17:50 reply_candidate views=7006
+@SimplyBitcoin 2026-12-24 17:50 reply_candidate views=7007
 $43 BILLION  That's what FTX's old Anthropic stake would've been worth at the IPO close, per Decrypt. The estate sold it for about $1.34B.  Rustin connects it to the quantum panic,
 https://x.com/SimplyBitcoin/status/2136157472616300736
 
@@ -778,7 +790,7 @@ https://x.com/pete_rizzo_/status/2136156198600868007
 Where we're going, we don't need banks.  Travel with @Tangem and Bitrefill 🛩️  https://x.com/Tangem/status/2136069439858614648
 https://x.com/bitrefill/status/2136153739102990810
 
-@jimmysong 2026-12-24 17:08 reply_candidate views=11172
+@jimmysong 2026-12-24 17:08 reply_candidate views=11173
 Advent is a season of waiting.  Bitcoiners experience years of advent.
 https://x.com/jimmysong/status/2136147034944192730
 
@@ -786,7 +798,7 @@ https://x.com/jimmysong/status/2136147034944192730
 JACK MALLERS: "Hope you didn't sell your bitcoins because a headline told you it was broken." 💯   HODL! ✊ ⚡️
 https://x.com/TheBitcoinConf/status/2136144880954982434
 
-@BitcoinMagazine 2026-12-24 16:53 reply_candidate views=192131
+@BitcoinMagazine 2026-12-24 16:53 reply_candidate views=192196
 JUST IN: World's largest crypto exchange Binance moved 506,428 Bitcoin to new addresses with hidden public keys, per CryptoQuant 👀
 https://x.com/BitcoinMagazine/status/2136143123189264814
 
@@ -794,7 +806,7 @@ https://x.com/BitcoinMagazine/status/2136143123189264814
 👇
 https://x.com/CaitlinLong_/status/2136142021576306900
 
-@Strategy 2026-12-24 16:28 reply_candidate views=34300
+@Strategy 2026-12-24 16:28 reply_candidate views=34306
 We monetize Bitcoin’s unrealized gains through the capital markets. $STRC investors receive tax-deferred dividend income, while $MSTR investors gain amplified $BTC exposure.
 https://x.com/Strategy/status/2136137023161610263
 
@@ -802,7 +814,7 @@ https://x.com/Strategy/status/2136137023161610263
 What looks like massive Bitcoin whale accumulation is largely exchanges moving coins to more secure setups, @MartyBent explains.
 https://x.com/TFTC21/status/2136122455873769706
 
-@pete_rizzo_ 2026-12-24 15:05 reply_candidate views=45288
+@pete_rizzo_ 2026-12-24 15:05 reply_candidate views=45297
 $100 BILLION ROBINHOOD REVEALED BUYING $25,000,000 WORTH OF #BITCOIN FOR THEIR BALANCE SHEET THIS YEAR  THE LARGEST BROKER APP IN AMERICA IS STACKING BTC  HERE WE GO 🔥
 https://x.com/pete_rizzo_/status/2136115934813381043
 
@@ -810,15 +822,15 @@ https://x.com/pete_rizzo_/status/2136115934813381043
 🇲🇨 MONACO JUST PASSED A LAW LETTING APPROVED BANKS OFFER #BITCOIN AND CRYPTO INVESTMENT ADVICE 👀  PRIVATE WEALTH IS GOING ORANGE 🟠
 https://x.com/TheBitcoinConf/status/2136099591795921029
 
-@pete_rizzo_ 2026-12-24 12:41 reply_candidate views=21229
+@pete_rizzo_ 2026-12-24 12:41 reply_candidate views=21230
 BREAKING: 🇷🇺 RUSSIA'S LARGEST BANK SBERBANK JUST ANNOUNCED YOU CAN NOW BUY AND SELL #BITCOIN DIRECTLY INSIDE ITS APP  OVER 110 MILLION PEOPLE NOW HAVE INSTANT ACCESS TO BTC  THIS I
 https://x.com/pete_rizzo_/status/2136079846346567782
 
-@BitcoinMagazine 2026-12-24 12:31 reply_candidate views=100030
+@BitcoinMagazine 2026-12-24 12:31 reply_candidate views=100043
 JUST IN: 🇷🇺 Russia's largest bank Sberbank officially launches Bitcoin trading in its banking app 👀  Over 40,000 wallet applications are already in, with Android and web live now 🚀
 https://x.com/BitcoinMagazine/status/2136077204262211844
 
-@lopp 2026-12-24 12:22 reply_candidate views=13060
+@lopp 2026-12-24 12:22 reply_candidate views=13064
 🎄Merry Christmas Eve🎁 Today I'm publishing a new page on my Bitcoin Resources site with 500+ links to meatspace meetups! https://www.lopp.net/bitcoin-information/events.html
 https://x.com/lopp/status/2136075102014054467
 
@@ -830,7 +842,7 @@ https://x.com/SimplyBitcoin/status/2136070183659749883
 Not all constraints in Bitcoin have a purely technical justification, nor should they. Maximum flexibility is a good default position, but it's important to keep in mind that expan
 https://x.com/darosior/status/2136061636637020363
 
-@blocktrainer 2026-12-24 10:28 reply_candidate views=18028
+@blocktrainer 2026-12-24 10:28 reply_candidate views=18032
 China nimmt jetzt auch Bitcoin-Mining-Hardware ins Visier! 🇨🇳👀  Mehr als fünf Jahre nach dem Mining-Verbot soll dieses nun auf die ASIC-Herstellung ausgeweitet werden. 🚫  Welche Fo
 https://x.com/blocktrainer/status/2136046372835017066
 
@@ -838,7 +850,7 @@ https://x.com/blocktrainer/status/2136046372835017066
 If you're in the EU, we welcome you.  We will never charge withdrawals fees (because we can't)
 https://x.com/relai_app/status/2136040703222256082
 
-@pete_rizzo_ 2026-12-24 09:01 reply_candidate views=42466
+@pete_rizzo_ 2026-12-24 09:01 reply_candidate views=42474
 🎄 MEXICAN BILLIONAIRE RICARDO SALINAS GIVING THE BEST EVER CHRISTMAS ADVICE:  “INVEST IN #BITCOIN”  “STAY AWAY FROM FIAT MONEY”  “IT’S MADE OF PAPER AND LIES”  HE’S ABSOLUTELY RIGH
 https://x.com/pete_rizzo_/status/2136024330488475657
 
@@ -850,7 +862,7 @@ https://x.com/relai_app/status/2136011096255308218
 Somewhere, a node has been running quietly in a closet for years.  Respect to whoever set it up. 🧡
 https://x.com/BTCPrague/status/2136009100374806552
 
-@pete_rizzo_ 2026-12-24 06:30 reply_candidate views=63908
+@pete_rizzo_ 2026-12-24 06:30 reply_candidate views=63909
 🇸🇻 EL SALVADOR DISPLAYING A #BITCOIN CHRISTMAS TREE FOR ALL CITIZENS TO SEE  THIS IS BTC COUNTRY   LOVE TO SEE IT 🎄🧡
 https://x.com/pete_rizzo_/status/2135986328978514000
 
@@ -1499,15 +1511,15 @@ https://x.com/saylor/status/2136892585323155887
 JUST IN: $3 BILLION FUND MANAGER ANTHONY SCARAMUCCI JUST SAID THERE IS ABSOLUTELY NO WAY #BITCOIN GOES TO $0  "PRODUCTS GO OBSOLETE. PROTOCOLS DON'T"  "BTC IS NOT A GADGET"  IT IS 
 https://x.com/pete_rizzo_/status/2136873424437789103
 
-@Strategy 2026-12-26 14:06 views=76131
+@Strategy 2026-12-26 14:06 views=76459
 Clean water required the microscope. Perfect money required semiconductors, the internet, and cryptography. $BTC
 https://x.com/Strategy/status/2136826089079026156
 
-@BitcoinMagazine 2026-12-26 13:15 views=91140
+@BitcoinMagazine 2026-12-26 13:15 views=91504
 Banks are closed this weekend.       #Bitcoin never closes.
 https://x.com/BitcoinMagazine/status/2136813156802654317
 
-@pete_rizzo_ 2026-12-26 13:10 views=34669
+@pete_rizzo_ 2026-12-26 13:10 views=34916
 JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOC
 https://x.com/pete_rizzo_/status/2136811768617775555
 
@@ -1515,7 +1527,7 @@ https://x.com/pete_rizzo_/status/2136811768617775555
 "In cash, we don't know who is using a $100 bill today."  "The key difference with the CBDC is the Central Bank will have absolute control on the rules and regulations that will de
 https://x.com/SimplyBitcoin/status/2136779064849617159
 
-@saifedean 2026-12-26 09:17 views=138600
+@saifedean 2026-12-26 09:17 views=139168
 Diamonds are a shitcoin, not a store of value, and we may see mass produced diamond phones in our lifetime.
 https://x.com/saifedean/status/2136753310535225613
 
@@ -1523,7 +1535,7 @@ https://x.com/saifedean/status/2136753310535225613
 🇨🇭 YOU CAN BUY #BITCOIN WITH CASH AT EVERY TRAIN TICKET MACHINE ACROSS SWITZERLAND  WALK UP. INSERT CASH. GET A BTC PAPER WALLET.  MASS ADOPTION IS HERE 🚀
 https://x.com/pete_rizzo_/status/2136741807400927558
 
-@SimplyBitcoin 2026-12-26 08:00 views=58405
+@SimplyBitcoin 2026-12-26 08:00 views=58544
 🇨🇦 CANADA NEEDS BITCOIN
 https://x.com/SimplyBitcoin/status/2136733764139270570
 
@@ -1535,19 +1547,19 @@ https://x.com/SimplyBitcoin/status/2136711106366419436
 THE BIGGEST BANKS ON EARTH ARE RECOMMENDING YOU HOLD UP TO 4% OF YOUR PORTFOLIO IN #BITCOIN  ⚡ BLACKROCK: 2%  ⚡ MORGAN STANLEY: 4%  ⚡ MERRILL LYNCH: 4%  ⚡ BANK OF AMERICA: 4%  WALL
 https://x.com/pete_rizzo_/status/2136625840461148451
 
-@jimmysong 2026-12-25 17:25 views=10692
+@jimmysong 2026-12-25 17:25 views=10697
 What if PQ outputs are a dud? That is, the AI scare turns out to be a nothingburger, most people don't end up using them. A soft fork creates a lot of work for all the wallet devel
 https://x.com/jimmysong/status/2136513779143688416
 
-@BitcoinMagazine 2026-12-25 16:30 views=87323
+@BitcoinMagazine 2026-12-25 16:30 views=87361
 Bitcoin Christmas in El Salvador (2024) 🇸🇻
 https://x.com/BitcoinMagazine/status/2136499713025446117
 
-@benthecarman 2026-12-25 16:07 views=10988
+@benthecarman 2026-12-25 16:07 views=11034
 Merry Christmas everyone 🎄  Was bored in the car with no one to argue about consensus changes with so I built a game where we can all finally fight it out.  https://wayvhash.benthe
 https://x.com/benthecarman/status/2136493923963199745
 
-@BitcoinMagazine 2026-12-25 14:21 views=94079
+@BitcoinMagazine 2026-12-25 14:21 views=94104
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄
 https://x.com/BitcoinMagazine/status/2136467423343608135
 
@@ -1563,11 +1575,11 @@ https://x.com/SimplyBitcoin/status/2136431783726153804
 THE SAMOURAI #BITCOIN DEVELOPERS SPENDING THEIR LAST CHRISTMAS WITH THEIR FAMILIES  TODAY, THEY’RE LOCKED IN JAIL   ALL FOR WRITING FREE SOFTWARE   LIKE, IF YOU WANT THEM TO BE FRE
 https://x.com/pete_rizzo_/status/2136349975487320266
 
-@SimplyBitcoin 2026-12-24 21:12 views=12572
+@SimplyBitcoin 2026-12-24 21:12 views=12574
 A RUMOR KNOCKED $5,000 OFF BITCOIN IN ABOUT 30 MINUTES  The claim was that AI had cracked the math protecting your coins. Nobody had.  Sophi gets into who sold, who bought, and the
 https://x.com/SimplyBitcoin/status/2136208534610035141
 
-@pete_rizzo_ 2026-12-24 19:19 views=17639
+@pete_rizzo_ 2026-12-24 19:19 views=17642
 🇺🇸 WALL STREET GIANT WELLS FARGO DISCLOSED IT HOLDS OVER $2,350,000,000 WORTH OF #BITCOIN ETF THIS YEAR  ONE OF AMERICA’S LARGEST BANKS MORE THAN DOUBLED ITS BTC EXPOSURE  THEY KEE
 https://x.com/pete_rizzo_/status/2136180074478993906
 
@@ -1575,7 +1587,7 @@ https://x.com/pete_rizzo_/status/2136180074478993906
 MICHAEL SAYLOR’S STRATEGY BOUGHT AN AVERAGE OF 513 #BITCOIN EVERY SINGLE DAY THIS YEAR  OVER 182,500 BTC OFF THE MARKET FOREVER  MORE THAN ALL NEWLY MINED BTC ON EARTH  LEGENDARY 🔥
 https://x.com/pete_rizzo_/status/2136156198600868007
 
-@jimmysong 2026-12-24 17:08 views=11172
+@jimmysong 2026-12-24 17:08 views=11173
 Advent is a season of waiting.  Bitcoiners experience years of advent.
 https://x.com/jimmysong/status/2136147034944192730
 
@@ -1583,7 +1595,7 @@ https://x.com/jimmysong/status/2136147034944192730
 JACK MALLERS: "Hope you didn't sell your bitcoins because a headline told you it was broken." 💯   HODL! ✊ ⚡️
 https://x.com/TheBitcoinConf/status/2136144880954982434
 
-@BitcoinMagazine 2026-12-24 16:53 views=192131
+@BitcoinMagazine 2026-12-24 16:53 views=192196
 JUST IN: World's largest crypto exchange Binance moved 506,428 Bitcoin to new addresses with hidden public keys, per CryptoQuant 👀
 https://x.com/BitcoinMagazine/status/2136143123189264814
 
@@ -1591,11 +1603,11 @@ https://x.com/BitcoinMagazine/status/2136143123189264814
 👇
 https://x.com/CaitlinLong_/status/2136142021576306900
 
-@Strategy 2026-12-24 16:28 views=34300
+@Strategy 2026-12-24 16:28 views=34306
 We monetize Bitcoin’s unrealized gains through the capital markets. $STRC investors receive tax-deferred dividend income, while $MSTR investors gain amplified $BTC exposure.
 https://x.com/Strategy/status/2136137023161610263
 
-@pete_rizzo_ 2026-12-24 15:05 views=45288
+@pete_rizzo_ 2026-12-24 15:05 views=45297
 $100 BILLION ROBINHOOD REVEALED BUYING $25,000,000 WORTH OF #BITCOIN FOR THEIR BALANCE SHEET THIS YEAR  THE LARGEST BROKER APP IN AMERICA IS STACKING BTC  HERE WE GO 🔥
 https://x.com/pete_rizzo_/status/2136115934813381043
 
@@ -1611,15 +1623,15 @@ https://x.com/TheBitcoinConf/status/2136099591795921029
 My prediction for 2140: The last bitcoin has been mined. The next block comes anyway. The network remains unscathed, more secure than ever, and still getting stronger. Satoshi’s co
 https://x.com/saylor/status/2136099041830445493
 
-@pete_rizzo_ 2026-12-24 12:41 views=21229
+@pete_rizzo_ 2026-12-24 12:41 views=21230
 BREAKING: 🇷🇺 RUSSIA'S LARGEST BANK SBERBANK JUST ANNOUNCED YOU CAN NOW BUY AND SELL #BITCOIN DIRECTLY INSIDE ITS APP  OVER 110 MILLION PEOPLE NOW HAVE INSTANT ACCESS TO BTC  THIS I
 https://x.com/pete_rizzo_/status/2136079846346567782
 
-@BitcoinMagazine 2026-12-24 12:31 views=100030
+@BitcoinMagazine 2026-12-24 12:31 views=100043
 JUST IN: 🇷🇺 Russia's largest bank Sberbank officially launches Bitcoin trading in its banking app 👀  Over 40,000 wallet applications are already in, with Android and web live now 🚀
 https://x.com/BitcoinMagazine/status/2136077204262211844
 
-@lopp 2026-12-24 12:22 views=13060
+@lopp 2026-12-24 12:22 views=13064
 🎄Merry Christmas Eve🎁 Today I'm publishing a new page on my Bitcoin Resources site with 500+ links to meatspace meetups! https://www.lopp.net/bitcoin-information/events.html
 https://x.com/lopp/status/2136075102014054467
 
@@ -1627,15 +1639,15 @@ https://x.com/lopp/status/2136075102014054467
 Not all constraints in Bitcoin have a purely technical justification, nor should they. Maximum flexibility is a good default position, but it's important to keep in mind that expan
 https://x.com/darosior/status/2136061636637020363
 
-@blocktrainer 2026-12-24 10:28 views=18028
+@blocktrainer 2026-12-24 10:28 views=18032
 China nimmt jetzt auch Bitcoin-Mining-Hardware ins Visier! 🇨🇳👀  Mehr als fünf Jahre nach dem Mining-Verbot soll dieses nun auf die ASIC-Herstellung ausgeweitet werden. 🚫  Welche Fo
 https://x.com/blocktrainer/status/2136046372835017066
 
-@pete_rizzo_ 2026-12-24 09:01 views=42466
+@pete_rizzo_ 2026-12-24 09:01 views=42474
 🎄 MEXICAN BILLIONAIRE RICARDO SALINAS GIVING THE BEST EVER CHRISTMAS ADVICE:  “INVEST IN #BITCOIN”  “STAY AWAY FROM FIAT MONEY”  “IT’S MADE OF PAPER AND LIES”  HE’S ABSOLUTELY RIGH
 https://x.com/pete_rizzo_/status/2136024330488475657
 
-@pete_rizzo_ 2026-12-24 06:30 views=63908
+@pete_rizzo_ 2026-12-24 06:30 views=63909
 🇸🇻 EL SALVADOR DISPLAYING A #BITCOIN CHRISTMAS TREE FOR ALL CITIZENS TO SEE  THIS IS BTC COUNTRY   LOVE TO SEE IT 🎄🧡
 https://x.com/pete_rizzo_/status/2135986328978514000
 
@@ -2044,7 +2056,7 @@ https://x.com/pete_rizzo_/status/2136873424437789103
 JUST IN: $1 BILLION STRIVE CEO JUST SAID RIGHT NOW MAY BE THE "BEST BUYING OPPORTUNITY" IN #BITCOIN HISTORY   → BTC "WILL UPGRADE" FOR QUANTUM → FED RATE HIKES "WILL END" → MACRO H
 https://x.com/pete_rizzo_/status/2136847252710691174
 
-@pete_rizzo_ 2026-12-26 13:10 views=34669
+@pete_rizzo_ 2026-12-26 13:10 views=34916
 JUST IN: WORLD'S LARGEST STABLECOIN TETHER OFFICIALLY COMPLETES 1st MAINNET ISSUANCE ON #BITCOIN   THE 2ND LARGEST CRYPTO ASSET IN THE WORLD IS COMING BACK TO THE NO. 1 GLOBAL BLOC
 https://x.com/pete_rizzo_/status/2136811768617775555
 
@@ -2056,19 +2068,19 @@ https://x.com/pete_rizzo_/status/2136495274956595568
 JUST IN: Coinbase confirms corporate funds were stolen through a now-patched deposit processing bug.  On-chain analysts flagged roughly $80 MILLION in suspicious withdrawals.  Coin
 https://x.com/SimplyBitcoin/status/2136476235622765040
 
-@BitcoinMagazine 2026-12-25 14:21 views=94079
+@BitcoinMagazine 2026-12-25 14:21 views=94104
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs pulled in $281.7 million on Christmas Eve, flipping the week positive 🎄
 https://x.com/BitcoinMagazine/status/2136467423343608135
 
-@BitcoinMagazine 2026-12-24 16:53 views=192131
+@BitcoinMagazine 2026-12-24 16:53 views=192196
 JUST IN: World's largest crypto exchange Binance moved 506,428 Bitcoin to new addresses with hidden public keys, per CryptoQuant 👀
 https://x.com/BitcoinMagazine/status/2136143123189264814
 
-@pete_rizzo_ 2026-12-24 12:41 views=21229
+@pete_rizzo_ 2026-12-24 12:41 views=21230
 BREAKING: 🇷🇺 RUSSIA'S LARGEST BANK SBERBANK JUST ANNOUNCED YOU CAN NOW BUY AND SELL #BITCOIN DIRECTLY INSIDE ITS APP  OVER 110 MILLION PEOPLE NOW HAVE INSTANT ACCESS TO BTC  THIS I
 https://x.com/pete_rizzo_/status/2136079846346567782
 
-@BitcoinMagazine 2026-12-24 12:31 views=100030
+@BitcoinMagazine 2026-12-24 12:31 views=100043
 JUST IN: 🇷🇺 Russia's largest bank Sberbank officially launches Bitcoin trading in its banking app 👀  Over 40,000 wallet applications are already in, with Android and web live now 🚀
 https://x.com/BitcoinMagazine/status/2136077204262211844
 
