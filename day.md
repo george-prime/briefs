@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-27 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-27T09:30:05.499Z
+Updated: 2026-12-27T09:45:06.372Z
 
 Analysis
 Topic
@@ -31,12 +31,16 @@ Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jcono
 https://x.com/blocktrainer/status/2136986837575143442
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-27 01:14Z views=41958
+@SawyerMerritt 2026-12-27 01:14Z views=42269
 More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
 https://x.com/SawyerMerritt/status/2136994025341362669
 
+@Teslarati 2026-12-27 01:06Z views=13343
+Awesome to hear that Tesla will improve the distance at which your vehicle’s hologram appears. It will hopefully be able to predict orientation as well (easily the best feature is having this option now). I slow-mo’d the video from last night and it looks like in this instance I https://t.co/gFxKzarXQO
+https://x.com/Teslarati/status/2136992009877356765
+
 Reply candidates since 2026-12-27 (1):
-@pete_rizzo_ 2026-12-27 07:30 reply_candidate views=5426
+@pete_rizzo_ 2026-12-27 07:30 reply_candidate views=5700
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
