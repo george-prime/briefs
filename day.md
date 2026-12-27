@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-27 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-27T15:15:04.898Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-27T15:17:04.954Z
 
 Analysis
 Topic
@@ -50,10 +50,6 @@ Tesla watched accounts, originals since then. Views at least 8000, or views unkn
 @SawyerMerritt 2026-12-27 01:14Z views=48877
 More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
 https://x.com/SawyerMerritt/status/2136994025341362669
-
-@Teslarati 2026-12-27 01:06Z views=17911
-Awesome to hear that Tesla will improve the distance at which your vehicle’s hologram appears. It will hopefully be able to predict orientation as well (easily the best feature is having this option now). I slow-mo’d the video from last night and it looks like in this instance I https://t.co/gFxKzarXQO
-https://x.com/Teslarati/status/2136992009877356765
 
 Reply candidates since 2026-12-27 (8):
 @BitcoinMagazine 2026-12-27 13:19 reply_candidate views=32162
