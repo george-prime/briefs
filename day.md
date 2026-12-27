@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-27 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-27T12:45:05.546Z
+Updated: 2026-12-27T13:00:06.562Z
 
 Analysis
 Topic
@@ -26,7 +26,7 @@ Bitcoin viral originals since 2026-12-27, views at least 8000:
 🇺🇸 THE U.S. MILITARY REVEALS IT IS RUNNING A #BITCOIN NODE  ADMIRAL PAPARO TOLD CONGRESS: “THIS PROTOCOL IS HERE TO STAY”  THE MOST GEOPOLITICALLY IMPORTANT ASSET OF THE CENTURY 🚀
 https://x.com/pete_rizzo_/status/2137028195891499036
 
-@pete_rizzo_ 2026-12-27 07:30 views=8736
+@pete_rizzo_ 2026-12-27 07:30 views=8993
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
@@ -35,33 +35,37 @@ Der digitale Fingerabdruck im Bitcoin-Whitepaper wurde nach 18 Jahren von @jcono
 https://x.com/blocktrainer/status/2136986837575143442
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-27 01:14Z views=45724
+@SawyerMerritt 2026-12-27 01:14Z views=46027
 More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
 https://x.com/SawyerMerritt/status/2136994025341362669
 
-@Teslarati 2026-12-27 01:06Z views=15367
+@Teslarati 2026-12-27 01:06Z views=15516
 Awesome to hear that Tesla will improve the distance at which your vehicle’s hologram appears. It will hopefully be able to predict orientation as well (easily the best feature is having this option now). I slow-mo’d the video from last night and it looks like in this instance I https://t.co/gFxKzarXQO
 https://x.com/Teslarati/status/2136992009877356765
 
+@DriveTeslaca 2026-12-26 23:12Z views=8450
+Tesla prepares to launch UK household electricity plans ahead of March deadline https://t.co/xncBB2j7aJ
+https://x.com/DriveTeslaca/status/2136963341310677310
+
 Reply candidates since 2026-12-27 (4):
-@TFTC21 2026-12-27 11:53 reply_candidate views=1502
+@TFTC21 2026-12-27 11:53 reply_candidate views=1951
 Withdraw bitcoin to your own wallet and the exchange has to report the total to the tax office, under rules 79 countries and territories have now committed to.  The first 46 are du
 https://x.com/TFTC21/status/2137154971510480965
 
-@giacomozucco 2026-12-27 11:10 reply_candidate views=1093
+@giacomozucco 2026-12-27 11:10 reply_candidate views=1202
 This, of course.
 https://x.com/giacomozucco/status/2137143995272708438
 
-@TFTC21 2026-12-27 10:15 reply_candidate views=1739
+@TFTC21 2026-12-27 10:15 reply_candidate views=1814
 If you bought crypto stocks instead of bitcoin this year, you took on a pile of company risk and got roughly the same beating. The 20 biggest US-listed names were headed for a medi
 https://x.com/TFTC21/status/2137130223619424763
 
-@pete_rizzo_ 2026-12-27 07:30 reply_candidate views=8736
+@pete_rizzo_ 2026-12-27 07:30 reply_candidate views=8993
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
 Highlights since 2026-12-27, every original at 8000 views or more (3):
-@pete_rizzo_ 2026-12-27 07:30 views=8736
+@pete_rizzo_ 2026-12-27 07:30 views=8993
 🇺🇸 $5 TRILLION BANK OF AMERICA DISCLOSED OWNING $700,000,000 WORTH OF #BITCOIN THIS YEAR  UP OVER 580%   AMERICA'S LARGEST BANKS ARE ALL IN ON BTC 🔥
 https://x.com/pete_rizzo_/status/2137088592606621765
 
