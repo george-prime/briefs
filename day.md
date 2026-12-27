@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-27 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-27T01:30:06.742Z
+Updated: 2026-12-27T01:45:05.983Z
 
 Analysis
 Topic
@@ -23,7 +23,7 @@ Bitcoin viral originals since 2026-12-27, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-27 01:14Z views=10059
+@SawyerMerritt 2026-12-27 01:14Z views=14708
 More Tesla FSD Tap to Go and vehicle parking orientation improvements coming
 https://x.com/SawyerMerritt/status/2136994025341362669
 
