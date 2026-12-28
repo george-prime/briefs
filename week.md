@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-28 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-28T13:00:10.241Z
+Updated: 2026-12-28T13:15:10.107Z
 
 Analysis
 Topic: One date of posts, 2026-12-28. No multi-day pattern in the supplied set.
@@ -18,20 +18,24 @@ Bitcoin viral originals since 2026-12-28, views at least 8000:
 https://x.com/pete_rizzo_/status/2137350316706373806
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-28 03:13Z views=103358
+@SawyerMerritt 2026-12-28 03:13Z views=105014
 Tesla will soon be putting grab bars in all new Cybercabs so people have an easier time getting in and out. This will be especially great for older folks and people with accessibility needs. https://t.co/4LDIP6EA3C
 https://x.com/SawyerMerritt/status/2137386521678516382
 
-@ambermac 2026-12-28 00:07Z views=9798
+@ambermac 2026-12-28 00:07Z views=10469
 "The four upgrades that Apple aims to achieve by the iPhone Duo 3" https://t.co/R8zs8tq2ph https://t.co/QFRQuAMlyj
 https://x.com/ambermac/status/2137339503794696461
 
-Reply candidates since 2026-12-28 (7):
-@SimplyBitcoin 2026-12-28 12:03 reply_candidate views=2316
+Reply candidates since 2026-12-28 (8):
+@SimplyBitcoin 2026-12-28 12:03 reply_candidate views=2933
 You went to the bank to take out $5,000 of your own money.  The teller asked what it was for.  You're 44 years old and you stood there and made up a couch.
 https://x.com/SimplyBitcoin/status/2137519768697487530
 
-@TFTC21 2026-12-28 10:30 reply_candidate views=1846
+@LukeDashjr 2026-12-28 11:57 reply_candidate views=1286
+Deadline coming up. If you mined on OCEAN prior to the BLAKE2b upgrade, make a claim!
+https://x.com/LukeDashjr/status/2137518415610810609
+
+@TFTC21 2026-12-28 10:30 reply_candidate views=1930
 $319.5 million in leveraged crypto bets got wiped out in 24 hours as bitcoin slid back under $48,000. CoinGlass counts about 86,500 traders liquidated.  If you own your bitcoin out
 https://x.com/TFTC21/status/2137496489186283647
 
@@ -39,19 +43,19 @@ https://x.com/TFTC21/status/2137496489186283647
 2026 was a crazy (good) year for Relai.  Here's what happened:   - 3,380 BTC bought by our users this year. - 60,000+ active users. - 500,000+ buy orders. - 96% of all orders were 
 https://x.com/relai_app/status/2137488740289581352
 
-@BTCPrague 2026-12-28 09:01 reply_candidate views=638
+@BTCPrague 2026-12-28 09:01 reply_candidate views=657
 The best Bitcoin conversations happen in the hallway after the talk.  IYKYK.
 https://x.com/BTCPrague/status/2137473925927874988
 
-@niftynei 2026-12-28 08:58 reply_candidate views=1221
+@niftynei 2026-12-28 08:58 reply_candidate views=1285
 having worked with top tier bitcoin developers going on a decade now: you will not find another group of people that are as intelligent and passionate about infosec
 https://x.com/niftynei/status/2137473130725880050
 
-@TFTC21 2026-12-28 06:36 reply_candidate views=4372
+@TFTC21 2026-12-28 06:36 reply_candidate views=4450
 Mt. Gox wallets just moved $1.66 billion in bitcoin, over 99.9% of the coins @arkham still had tracked to the exchange.  Many creditors have been waiting since it collapsed in 2014
 https://x.com/TFTC21/status/2137437436896534995
 
-@stephanlivera 2026-12-28 05:10 reply_candidate views=2513
+@stephanlivera 2026-12-28 05:10 reply_candidate views=2562
 Trump just called the Fed the country's "biggest and most dangerous enemy" and demanded the world's lowest interest rates.  US net interest has roughly tripled since FY2020, passin
 https://x.com/stephanlivera/status/2137415855269179439
 
