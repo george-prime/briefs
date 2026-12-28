@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-28 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-28T00:15:09.561Z
+Updated: 2026-12-28T00:30:10.422Z
 
 Analysis
 Topic
