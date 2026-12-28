@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-28 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-28T05:00:06.105Z
+Updated: 2026-12-28T05:15:06.091Z
 
 Analysis
 Topic
@@ -25,7 +25,7 @@ Bitcoin viral originals since 2026-12-28, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-28 03:13Z views=51177
+@SawyerMerritt 2026-12-28 03:13Z views=54747
 Tesla will soon be putting grab bars in all new Cybercabs so people have an easier time getting in and out. This will be especially great for older folks and people with accessibility needs. https://t.co/4LDIP6EA3C
 https://x.com/SawyerMerritt/status/2137386521678516382
 
