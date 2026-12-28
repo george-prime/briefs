@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-28 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-28T04:30:10.256Z
+Updated: 2026-12-28T04:45:09.924Z
 
 Analysis
 Topic
@@ -35,7 +35,7 @@ Bitcoin viral originals since 2026-12-28, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-28 03:13Z views=43009
+@SawyerMerritt 2026-12-28 03:13Z views=47252
 Tesla will soon be putting grab bars in all new Cybercabs so people have an easier time getting in and out. This will be especially great for older folks and people with accessibility needs. https://t.co/4LDIP6EA3C
 https://x.com/SawyerMerritt/status/2137386521678516382
 
