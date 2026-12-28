@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-28 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-28T06:45:04.687Z
+Updated: 2026-12-28T07:00:06.169Z
 
 Analysis
 Topic
@@ -22,20 +22,24 @@ Did Paparo say that to Congress, and is a military node running? Who counts the 
 
 Viral posts:
 Bitcoin viral originals since 2026-12-28, views at least 8000:
-None.
+@pete_rizzo_ 2026-12-28 00:50 views=9056
+🇧🇹 PRIME MINISTER OF BHUTAN SAID LIVE ON TV THAT THEY USE #BITCOIN TO PROVIDE FREE HEALTH CARE TO ALL CITIZENS  "WE USE BTC FOR HEALTH, ENVIRONMENT AND TO FINANCE SALARIES OF PUBLIC SERVANTS"  BTC THE NEW WORLD RESERVE A
+https://x.com/pete_rizzo_/status/2137350316706373806
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-28 03:13Z views=68807
+@SawyerMerritt 2026-12-28 03:13Z views=70546
 Tesla will soon be putting grab bars in all new Cybercabs so people have an easier time getting in and out. This will be especially great for older folks and people with accessibility needs. https://t.co/4LDIP6EA3C
 https://x.com/SawyerMerritt/status/2137386521678516382
 
 Reply candidates since 2026-12-28 (1):
-@stephanlivera 2026-12-28 05:10 reply_candidate views=1015
+@stephanlivera 2026-12-28 05:10 reply_candidate views=1069
 Trump just called the Fed the country's "biggest and most dangerous enemy" and demanded the world's lowest interest rates.  US net interest has roughly tripled since FY2020, passin
 https://x.com/stephanlivera/status/2137415855269179439
 
-Highlights since 2026-12-28, every original at 8000 views or more (0):
-None.
+Highlights since 2026-12-28, every original at 8000 views or more (1):
+@pete_rizzo_ 2026-12-28 00:50 views=9056
+🇧🇹 PRIME MINISTER OF BHUTAN SAID LIVE ON TV THAT THEY USE #BITCOIN TO PROVIDE FREE HEALTH CARE TO ALL CITIZENS  "WE USE BTC FOR HEALTH, ENVIRONMENT AND TO FINANCE SALARIES OF PUBLI
+https://x.com/pete_rizzo_/status/2137350316706373806
 
 Breaking since 2026-12-28 (0):
 None.
