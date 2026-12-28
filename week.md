@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-28 Europe/Zurich
 Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-28T08:00:10.122Z
+Updated: 2026-12-28T08:15:07.864Z
 
 Analysis
 Topic: One date of posts, 2026-12-28. No multi-day pattern in the supplied set.
@@ -18,16 +18,16 @@ Bitcoin viral originals since 2026-12-28, views at least 8000:
 https://x.com/pete_rizzo_/status/2137350316706373806
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-28 03:13Z views=78426
+@SawyerMerritt 2026-12-28 03:13Z views=80189
 Tesla will soon be putting grab bars in all new Cybercabs so people have an easier time getting in and out. This will be especially great for older folks and people with accessibility needs. https://t.co/4LDIP6EA3C
 https://x.com/SawyerMerritt/status/2137386521678516382
 
 Reply candidates since 2026-12-28 (2):
-@TFTC21 2026-12-28 06:36 reply_candidate views=2363
+@TFTC21 2026-12-28 06:36 reply_candidate views=2551
 Mt. Gox wallets just moved $1.66 billion in bitcoin, over 99.9% of the coins @arkham still had tracked to the exchange.  Many creditors have been waiting since it collapsed in 2014
 https://x.com/TFTC21/status/2137437436896534995
 
-@stephanlivera 2026-12-28 05:10 reply_candidate views=1295
+@stephanlivera 2026-12-28 05:10 reply_candidate views=1371
 Trump just called the Fed the country's "biggest and most dangerous enemy" and demanded the world's lowest interest rates.  US net interest has roughly tripled since FY2020, passin
 https://x.com/stephanlivera/status/2137415855269179439
 
