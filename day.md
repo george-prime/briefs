@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-28 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-28T10:30:06.307Z
+Updated: 2026-12-28T10:45:05.772Z
 
 Analysis
 Topic
@@ -27,24 +27,24 @@ Bitcoin viral originals since 2026-12-28, views at least 8000:
 https://x.com/pete_rizzo_/status/2137350316706373806
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-28 03:13Z views=91185
+@SawyerMerritt 2026-12-28 03:13Z views=92206
 Tesla will soon be putting grab bars in all new Cybercabs so people have an easier time getting in and out. This will be especially great for older folks and people with accessibility needs. https://t.co/4LDIP6EA3C
 https://x.com/SawyerMerritt/status/2137386521678516382
 
 Reply candidates since 2026-12-28 (4):
-@BTCPrague 2026-12-28 09:01 reply_candidate views=452
+@BTCPrague 2026-12-28 09:01 reply_candidate views=481
 The best Bitcoin conversations happen in the hallway after the talk.  IYKYK.
 https://x.com/BTCPrague/status/2137473925927874988
 
-@niftynei 2026-12-28 08:58 reply_candidate views=669
+@niftynei 2026-12-28 08:58 reply_candidate views=717
 having worked with top tier bitcoin developers going on a decade now: you will not find another group of people that are as intelligent and passionate about infosec
 https://x.com/niftynei/status/2137473130725880050
 
-@TFTC21 2026-12-28 06:36 reply_candidate views=3517
+@TFTC21 2026-12-28 06:36 reply_candidate views=3603
 Mt. Gox wallets just moved $1.66 billion in bitcoin, over 99.9% of the coins @arkham still had tracked to the exchange.  Many creditors have been waiting since it collapsed in 2014
 https://x.com/TFTC21/status/2137437436896534995
 
-@stephanlivera 2026-12-28 05:10 reply_candidate views=1995
+@stephanlivera 2026-12-28 05:10 reply_candidate views=2057
 Trump just called the Fed the country's "biggest and most dangerous enemy" and demanded the world's lowest interest rates.  US net interest has roughly tripled since FY2020, passin
 https://x.com/stephanlivera/status/2137415855269179439
 
