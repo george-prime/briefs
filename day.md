@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T12:45:06.413Z
+Updated: 2026-12-29T13:00:06.752Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -13,67 +13,75 @@ Open questions: Did that holder sell 551 BTC, and is the seller as described? Ar
 
 Viral posts:
 Bitcoin viral originals since 2026-12-29, views at least 8000:
-@pete_rizzo_ 2026-12-29 09:17 views=10985
+@pete_rizzo_ 2026-12-29 09:17 views=11666
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-28 23:36Z views=588091
+@Tesla 2026-12-28 23:36Z views=598232
 “The closest comparison I have [to FSD] is flying first class”
 https://x.com/Tesla/status/2137694208547066140
 
-@Tesla 2026-12-29 03:06Z views=543985
+@Tesla 2026-12-29 03:06Z views=550481
 ⛄️
 https://x.com/Tesla/status/2137747129817071674
 
-@SawyerMerritt 2026-12-29 05:26Z views=55876
+@SawyerMerritt 2026-12-29 05:26Z views=57284
 Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
 https://x.com/SawyerMerritt/status/2137782263244841046
 
-@SawyerMerritt 2026-12-29 06:43Z views=52239
+@SawyerMerritt 2026-12-29 06:43Z views=54167
 Elon on the NYT report that said Nvidia is giving SpaceX discounts on its chips:
 https://x.com/SawyerMerritt/status/2137801678254723245
 
-@SawyerMerritt 2026-12-29 06:47Z views=48708
+@SawyerMerritt 2026-12-29 06:47Z views=50534
 Tesla FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements.
 https://x.com/SawyerMerritt/status/2137802659620937961
 
-@Teslarati 2026-12-29 03:57Z views=13283
+@Teslarati 2026-12-29 03:57Z views=13584
 It turns out Waymo is also sick of protestors disrupting traffic; this car turned around to avoid them 😭 https://t.co/J5YSmYJWst
 https://x.com/Teslarati/status/2137759852977860692
 
-@TeslaNerdDE 2026-12-29 09:24Z views=8615
+@TeslaNerdDE 2026-12-29 09:24Z views=9210
 Über 15.000 km ohne Probleme und dann das 🤯 @JSkocaj ist in Italien mit TAD in einen Kreisverkehr gefahren, als plötzlich eine Straßenbahn kam. TAD hat nicht rechtzeitig Vorfahrt gewährt, obwohl die Bahn sogar in der Visualisierung zu sehen war. Er hat sofort übernommen und
 https://x.com/TeslaNerdDE/status/2137842220816363766
 
-Reply candidates since 2026-12-29 (5):
-@SimplyBitcoin 2026-12-29 12:03 reply_candidate views=1474
+Reply candidates since 2026-12-29 (6):
+@SimplyBitcoin 2026-12-29 12:03 reply_candidate views=1679
 Print $100 in your garage and you go to federal prison.  Ben Bernanke printed $3 trillion and they flew him to Sweden and gave him a Nobel Prize.  Bigger garage.
 https://x.com/SimplyBitcoin/status/2137882192122380335
 
-@saifedean 2026-12-29 11:16 reply_candidate views=4124
+@saifedean 2026-12-29 11:16 reply_candidate views=4342
 In Lecture 6 of The Bitcoin Standard course, I explore how Bretton Woods made the US the world's central bank, why Nixon closed the gold window in 1971, how fiat money has fared si
 https://x.com/saifedean/status/2137870478882566603
 
-@callebtc 2026-12-29 09:39 reply_candidate views=4581
+@pete_rizzo_ 2026-12-29 11:15 reply_candidate views=7136
+BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
+https://x.com/pete_rizzo_/status/2137870080642011396
+
+@callebtc 2026-12-29 09:39 reply_candidate views=4845
 david chaum releasing a clone of cashu wasn't on my 2026 bingo card
 https://x.com/callebtc/status/2137846019945599211
 
-@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=10985
+@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=11666
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
-@niftynei 2026-12-29 09:12 reply_candidate views=604
+@niftynei 2026-12-29 09:12 reply_candidate views=644
 👀
 https://x.com/niftynei/status/2137839097574199716
 
 Highlights since 2026-12-29, every original at 8000 views or more (1):
-@pete_rizzo_ 2026-12-29 09:17 views=10985
+@pete_rizzo_ 2026-12-29 09:17 views=11666
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
-Breaking since 2026-12-29 (3):
-@pete_rizzo_ 2026-12-29 09:17 views=10985
+Breaking since 2026-12-29 (4):
+@pete_rizzo_ 2026-12-29 11:15 views=7136
+BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
+https://x.com/pete_rizzo_/status/2137870080642011396
+
+@pete_rizzo_ 2026-12-29 09:17 views=11666
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
