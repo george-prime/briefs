@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T00:00:05.920Z
+Updated: 2026-12-29T00:15:05.715Z
 
 Analysis
 Topic
@@ -25,7 +25,7 @@ Bitcoin viral originals since 2026-12-29, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-28 23:36Z views=57388
+@Tesla 2026-12-28 23:36Z views=72334
 “The closest comparison I have [to FSD] is flying first class”
 https://x.com/Tesla/status/2137694208547066140
 
