@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T18:30:06.297Z
+Updated: 2026-12-29T18:45:05.555Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -13,23 +13,23 @@ Open questions: Did that holder sell 551 BTC, and is the seller as described? Ar
 
 Viral posts:
 Bitcoin viral originals since 2026-12-29, views at least 8000:
-@BitcoinMagazine 2026-12-29 13:23 views=80230
+@BitcoinMagazine 2026-12-29 13:23 views=82352
 JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀
 https://x.com/BitcoinMagazine/status/2137902266321690881
 
-@BitcoinMagazine 2026-12-29 12:37 views=49185
+@BitcoinMagazine 2026-12-29 12:37 views=50151
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@BitcoinMagazine 2026-12-29 15:20 views=38643
+@BitcoinMagazine 2026-12-29 15:20 views=39585
 JUST IN: Google says a hacker broke into one of its Gemini AI testing environments over Christmas and copied code from two models 👀  Bitcoin has no central server to break into.
 https://x.com/BitcoinMagazine/status/2137931743852421169
 
-@pete_rizzo_ 2026-12-29 09:17 views=24585
+@pete_rizzo_ 2026-12-29 09:17 views=24835
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
-@APompliano 2026-12-29 16:17 views=22878
+@APompliano 2026-12-29 16:17 views=23945
 The US government should stop printing money.  They won't though.  So you must own bitcoin, gold, and productive land to protect yourself.
 https://x.com/APompliano/status/2137946172572753973
 
@@ -37,166 +37,174 @@ https://x.com/APompliano/status/2137946172572753973
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 3,000 BTC worth $147.8 million yesterday 👀  That makes three straight days of inflows 🚀
 https://x.com/BitcoinMagazine/status/2137913263757341044
 
-@pete_rizzo_ 2026-12-29 11:15 views=15047
+@pete_rizzo_ 2026-12-29 11:15 views=15172
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HERE WE GO 🚀
 https://x.com/pete_rizzo_/status/2137870080642011396
 
-@callebtc 2026-12-29 09:39 views=13690
+@natbrunell 2026-12-29 17:24 views=14144
+Just when I was starting to feel bullish for 2027, @NorthstarCharts sent me his latest Bitcoin chart with a new potential downside target of $25k...  Considering he came within $1,000 of calling December’s low, I had to 
+https://x.com/natbrunell/status/2137963050149810598
+
+@callebtc 2026-12-29 09:39 views=14051
 david chaum releasing a clone of cashu wasn't on my 2026 bingo card
 https://x.com/callebtc/status/2137846019945599211
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-28 23:36Z views=699333
+@Tesla 2026-12-28 23:36Z views=711686
 “The closest comparison I have [to FSD] is flying first class”
 https://x.com/Tesla/status/2137694208547066140
 
-@Tesla 2026-12-29 03:06Z views=664225
+@Tesla 2026-12-29 03:06Z views=667479
 ⛄️
 https://x.com/Tesla/status/2137747129817071674
 
-@SawyerMerritt 2026-12-29 05:26Z views=97490
-Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
-https://x.com/SawyerMerritt/status/2137782263244841046
-
-@SawyerMerritt 2026-12-29 06:43Z views=84883
+@SawyerMerritt 2026-12-29 06:43Z views=85452
 Elon on the NYT report that said Nvidia is giving SpaceX discounts on its chips:
 https://x.com/SawyerMerritt/status/2137801678254723245
 
-@SawyerMerritt 2026-12-29 06:47Z views=80077
+@SawyerMerritt 2026-12-29 06:47Z views=80853
 Tesla FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements.
 https://x.com/SawyerMerritt/status/2137802659620937961
 
-@SawyerMerritt 2026-12-29 15:51Z views=59515
-My life would get noticeably worse at this point if I didn’t have FSD. It’s become one of those things I can’t live without. Tesla V15.2 is so good man. I don't know how people can drive 100% manually these days when FSD exists. This technology really is life-changing. https://t.co/OJTvAKvdj9
-https://x.com/SawyerMerritt/status/2137939519202566522
-
-@SawyerMerritt 2026-12-29 17:48Z views=49507
+@SawyerMerritt 2026-12-29 17:48Z views=76185
 Marques Brownlee (@MKBHD) took delivery of his Cybercab today.
 https://x.com/SawyerMerritt/status/2137969057076822506
 
-@SawyerMerritt 2026-12-29 17:16Z views=47756
+@SawyerMerritt 2026-12-29 15:51Z views=62122
+My life would get noticeably worse at this point if I didn’t have FSD. It’s become one of those things I can’t live without. Tesla V15.2 is so good man. I don't know how people can drive 100% manually these days when FSD exists. This technology really is life-changing. https://t.co/OJTvAKvdj9
+https://x.com/SawyerMerritt/status/2137939519202566522
+
+@SawyerMerritt 2026-12-29 17:16Z views=55222
 Kind of surprised Tesla hasn't introduced an annual FSD subscription option yet. A $999 annual pass would be pretty popular I would think. https://t.co/wpemW5kQKu
 https://x.com/SawyerMerritt/status/2137960970190291407
 
-@SawyerMerritt 2026-12-29 15:30Z views=44918
+@SawyerMerritt 2026-12-29 15:30Z views=45955
 NHTSA says it has widened its probe into Tesla door handles to 3.7 million vehicles (from 174k). They upgraded the preliminary evaluation it had launched in September last year to a more advanced stage of investigation, called engineering analysis. In China, Tesla said https://t.co/F9nqmqIHfm
 https://x.com/SawyerMerritt/status/2137934406232784980
 
-@SawyerMerritt 2026-12-29 16:01Z views=36991
+@SawyerMerritt 2026-12-29 16:01Z views=38267
 SpaceX has released a new image of what its upcoming Lunarlink satellites will look like, which will provide high-speed connectivity anywhere on the Moon's surface and in cislunar space, just like Starlink does on Earth. The sats will use laser links. https://t.co/XMehUIUqQu
 https://x.com/SawyerMerritt/status/2137942209743753506
 
-@Teslarati 2026-12-29 03:57Z views=20715
+@Teslarati 2026-12-29 03:57Z views=20892
 It turns out Waymo is also sick of protestors disrupting traffic; this car turned around to avoid them 😭 https://t.co/J5YSmYJWst
 https://x.com/Teslarati/status/2137759852977860692
 
-@TeslaNerdDE 2026-12-29 11:19Z views=10482
+@TeslaNerdDE 2026-12-29 11:19Z views=10889
 🇮🇹🇪🇺 Wer nicht glaubt, wie gut TAD wirklich ist, sollte sich dieses Video anschauen 🤯 @JSkocaj ist in Triest eine der steilsten Straßen gefahren, die er je gesehen hat. Zum ersten Mal dort, für ihn und für TAD 🇮🇹 Er sagt selbst, dass er das niemals so ruhig und souverän
 https://x.com/TeslaNerdDE/status/2137871088377884776
 
-Reply candidates since 2026-12-29 (24):
-@SimplyBitcoin 2026-12-29 17:41 reply_candidate views=1929
+Reply candidates since 2026-12-29 (25):
+@SimplyBitcoin 2026-12-29 17:41 reply_candidate views=2255
 BITCOIN JUST HAD ITS BUSIEST DAY IN HISTORY  Over 1 MILLION on-chain transactions with an average transaction fee of roughly 10 cents. 👀
 https://x.com/SimplyBitcoin/status/2137967282722902270
 
-@mynodebtc 2026-12-29 17:41 reply_candidate views=121
+@mynodebtc 2026-12-29 17:41 reply_candidate views=139
 1 million transactions. None of them needed permission and all of them were verified by your node.
 https://x.com/mynodebtc/status/2137967196194459696
 
-@CaitlinLong_ 2026-12-29 17:06 reply_candidate views=6029
+@natbrunell 2026-12-29 17:24 reply_candidate views=14144
+Just when I was starting to feel bullish for 2027, @NorthstarCharts sent me his latest Bitcoin chart with a new potential downside target of $25k...  Considering he came within $1,
+https://x.com/natbrunell/status/2137963050149810598
+
+@CaitlinLong_ 2026-12-29 17:06 reply_candidate views=6773
 👀
 https://x.com/CaitlinLong_/status/2137958571082154105
 
-@BTCPrague 2026-12-29 17:00 reply_candidate views=573
+@BTCPrague 2026-12-29 17:00 reply_candidate views=621
 Bitcoin storytellers, assemble. 🎥  Joining BTC Prague 2027: • @keysopen_doors, founder of Green Candle and host of the BTC Prague Podcast • @JoeNakamoto, Bitcoin video journalist a
 https://x.com/BTCPrague/status/2137957056032190677
 
-@lopp 2026-12-29 16:47 reply_candidate views=5531
+@lopp 2026-12-29 16:47 reply_candidate views=6225
 Lines of code I added to my personal projects in 2025:       1,250 2026: 202,700  Lines of code I added to Casa repositories in 2025:            7,850 2026: 4,080,000
 https://x.com/lopp/status/2137953667856966087
 
-@APompliano 2026-12-29 16:17 reply_candidate views=23026
+@APompliano 2026-12-29 16:17 reply_candidate views=24079
 The US government should stop printing money.  They won't though.  So you must own bitcoin, gold, and productive land to protect yourself.
 https://x.com/APompliano/status/2137946172572753973
 
-@pete_rizzo_ 2026-12-29 16:11 reply_candidate views=7113
+@pete_rizzo_ 2026-12-29 16:11 reply_candidate views=7405
 🇺🇸 US LAWMAKERS PASSED A BILL TO END TAXES ON #BITCOIN NETWORK FEES UNDER $10  THIS IS THE FIRST REAL STEP TOWARD MAKING BTC MONEY IN AMERICA  0% CAPITAL GAINS ON BTC PAYMENTS IS N
 https://x.com/pete_rizzo_/status/2137944568028889113
 
-@TFTC21 2026-12-29 16:07 reply_candidate views=2970
+@TFTC21 2026-12-29 16:07 reply_candidate views=3038
 TFTC 823 w/ @kaepora: "I think it would be a massive mistake to rush this to the point where you actually end up introducing new bugs."  We discuss: ⚡ The leaked AI paper ⚡ What th
 https://x.com/TFTC21/status/2137943675879424031
 
-@BitcoinMagazine 2026-12-29 15:20 reply_candidate views=38643
+@BitcoinMagazine 2026-12-29 15:20 reply_candidate views=39585
 JUST IN: Google says a hacker broke into one of its Gemini AI testing environments over Christmas and copied code from two models 👀  Bitcoin has no central server to break into.
 https://x.com/BitcoinMagazine/status/2137931743852421169
 
-@CashuBTC 2026-12-29 15:00 reply_candidate views=1044
+@CashuBTC 2026-12-29 15:00 reply_candidate views=1065
 At day 5 of Cashu Wrapped '26 we look at one of the biggest highlights of this year! 🔥  Numo is a Point-of-Sale app that lets merchants accept Bitcoin payments via tap to pay.
 https://x.com/CashuBTC/status/2137926626969059839
 
-@BTCsessions 2026-12-29 14:30 reply_candidate views=6771
+@BTCsessions 2026-12-29 14:30 reply_candidate views=6922
 When it comes to mobile and desktop Bitcoin wallets, what do you use? What's the best thing about it? What do you find it's missing?   What would the perfect Bitcoin wallet look li
 https://x.com/BTCsessions/status/2137919251033804898
 
-@Breez_Tech 2026-12-29 14:15 reply_candidate views=923
+@Breez_Tech 2026-12-29 14:15 reply_candidate views=951
 https://x.com/i/article/2137318819521847296
 https://x.com/Breez_Tech/status/2137915301102489719
 
-@SimplyBitcoin 2026-12-29 14:00 reply_candidate views=3890
+@SimplyBitcoin 2026-12-29 14:00 reply_candidate views=4003
 SENATOR CYNTHIA LUMMIS: "Wouldn't it be fun if the next arms race was not for weapons, it was for Bitcoin?"  "Wouldn't it be fun if the US is buying Bitcoin and it scares China and
 https://x.com/SimplyBitcoin/status/2137911518230397013
 
-@callebtc 2026-12-29 13:52 reply_candidate views=2853
+@callebtc 2026-12-29 13:52 reply_candidate views=2902
 website moggs tho
 https://x.com/callebtc/status/2137909592638038246
 
-@BitcoinMagazine 2026-12-29 13:23 reply_candidate views=80230
+@BitcoinMagazine 2026-12-29 13:23 reply_candidate views=82352
 JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀
 https://x.com/BitcoinMagazine/status/2137902266321690881
 
-@blocktrainer 2026-12-29 13:13 reply_candidate views=7095
+@blocktrainer 2026-12-29 13:13 reply_candidate views=7228
 Kasachstan hat ein strategisches Mining-Projekt gestartet. 🇰🇿⛏️  Mit einem Teil der geschürften Bitcoin soll die staatliche Reserve vergrößert werden. 📈  Das hat der stellvertreten
 https://x.com/blocktrainer/status/2137899730017386611
 
-@BTCPrague 2026-12-29 13:00 reply_candidate views=521
+@BTCPrague 2026-12-29 13:00 reply_candidate views=524
 Pleb resolutions for 2027:  Run your own node. Test your backup. For real this time. Learn one thing about Bitcoin you can't explain yet. Teach one thing you can.  Which one are yo
 https://x.com/BTCPrague/status/2137896617407615209
 
-@peterktodd 2026-12-29 12:42 reply_candidate views=7811
+@peterktodd 2026-12-29 12:42 reply_candidate views=7945
 The naive bitcoiners who think Russia is based are idiots.
 https://x.com/peterktodd/status/2137892120757153939
 
-@BitcoinMagazine 2026-12-29 12:37 reply_candidate views=49185
+@BitcoinMagazine 2026-12-29 12:37 reply_candidate views=50151
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@SimplyBitcoin 2026-12-29 12:03 reply_candidate views=3127
+@SimplyBitcoin 2026-12-29 12:03 reply_candidate views=3156
 Print $100 in your garage and you go to federal prison.  Ben Bernanke printed $3 trillion and they flew him to Sweden and gave him a Nobel Prize.  Bigger garage.
 https://x.com/SimplyBitcoin/status/2137882192122380335
 
-@pete_rizzo_ 2026-12-29 11:15 reply_candidate views=15047
+@pete_rizzo_ 2026-12-29 11:15 reply_candidate views=15172
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
-@callebtc 2026-12-29 09:39 reply_candidate views=13690
+@callebtc 2026-12-29 09:39 reply_candidate views=14051
 david chaum releasing a clone of cashu wasn't on my 2026 bingo card
 https://x.com/callebtc/status/2137846019945599211
 
-@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=24585
+@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=24835
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
-@niftynei 2026-12-29 09:12 reply_candidate views=905
+@niftynei 2026-12-29 09:12 reply_candidate views=909
 👀
 https://x.com/niftynei/status/2137839097574199716
 
-Highlights since 2026-12-29, every original at 8000 views or more (8):
-@APompliano 2026-12-29 16:17 views=23026
+Highlights since 2026-12-29, every original at 8000 views or more (9):
+@natbrunell 2026-12-29 17:24 views=14144
+Just when I was starting to feel bullish for 2027, @NorthstarCharts sent me his latest Bitcoin chart with a new potential downside target of $25k...  Considering he came within $1,
+https://x.com/natbrunell/status/2137963050149810598
+
+@APompliano 2026-12-29 16:17 views=24079
 The US government should stop printing money.  They won't though.  So you must own bitcoin, gold, and productive land to protect yourself.
 https://x.com/APompliano/status/2137946172572753973
 
-@BitcoinMagazine 2026-12-29 15:20 views=38643
+@BitcoinMagazine 2026-12-29 15:20 views=39585
 JUST IN: Google says a hacker broke into one of its Gemini AI testing environments over Christmas and copied code from two models 👀  Bitcoin has no central server to break into.
 https://x.com/BitcoinMagazine/status/2137931743852421169
 
@@ -204,28 +212,28 @@ https://x.com/BitcoinMagazine/status/2137931743852421169
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 3,000 BTC worth $147.8 million yesterday 👀  That makes three straight days of inflows 🚀
 https://x.com/BitcoinMagazine/status/2137913263757341044
 
-@BitcoinMagazine 2026-12-29 13:23 views=80230
+@BitcoinMagazine 2026-12-29 13:23 views=82352
 JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀
 https://x.com/BitcoinMagazine/status/2137902266321690881
 
-@BitcoinMagazine 2026-12-29 12:37 views=49185
+@BitcoinMagazine 2026-12-29 12:37 views=50151
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@pete_rizzo_ 2026-12-29 11:15 views=15047
+@pete_rizzo_ 2026-12-29 11:15 views=15172
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
-@callebtc 2026-12-29 09:39 views=13690
+@callebtc 2026-12-29 09:39 views=14051
 david chaum releasing a clone of cashu wasn't on my 2026 bingo card
 https://x.com/callebtc/status/2137846019945599211
 
-@pete_rizzo_ 2026-12-29 09:17 views=24585
+@pete_rizzo_ 2026-12-29 09:17 views=24835
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
 Breaking since 2026-12-29 (8):
-@BitcoinMagazine 2026-12-29 15:20 views=38643
+@BitcoinMagazine 2026-12-29 15:20 views=39585
 JUST IN: Google says a hacker broke into one of its Gemini AI testing environments over Christmas and copied code from two models 👀  Bitcoin has no central server to break into.
 https://x.com/BitcoinMagazine/status/2137931743852421169
 
@@ -233,19 +241,19 @@ https://x.com/BitcoinMagazine/status/2137931743852421169
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 3,000 BTC worth $147.8 million yesterday 👀  That makes three straight days of inflows 🚀
 https://x.com/BitcoinMagazine/status/2137913263757341044
 
-@BitcoinMagazine 2026-12-29 13:23 views=80230
+@BitcoinMagazine 2026-12-29 13:23 views=82352
 JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀
 https://x.com/BitcoinMagazine/status/2137902266321690881
 
-@BitcoinMagazine 2026-12-29 12:37 views=49185
+@BitcoinMagazine 2026-12-29 12:37 views=50151
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@pete_rizzo_ 2026-12-29 11:15 views=15047
+@pete_rizzo_ 2026-12-29 11:15 views=15172
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
-@pete_rizzo_ 2026-12-29 09:17 views=24585
+@pete_rizzo_ 2026-12-29 09:17 views=24835
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
