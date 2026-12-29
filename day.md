@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T11:30:06.104Z
+Updated: 2026-12-29T11:45:06.248Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -13,55 +13,55 @@ Open questions: Did that holder sell 551 BTC, and is the seller as described? Ar
 
 Viral posts:
 Bitcoin viral originals since 2026-12-29, views at least 8000:
-@pete_rizzo_ 2026-12-29 09:17 views=8012
+@pete_rizzo_ 2026-12-29 09:17 views=8599
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-28 23:36Z views=578291
+@Tesla 2026-12-28 23:36Z views=580078
 “The closest comparison I have [to FSD] is flying first class”
 https://x.com/Tesla/status/2137694208547066140
 
-@Tesla 2026-12-29 03:06Z views=511023
+@Tesla 2026-12-29 03:06Z views=517327
 ⛄️
 https://x.com/Tesla/status/2137747129817071674
 
-@SawyerMerritt 2026-12-29 05:26Z views=49598
+@SawyerMerritt 2026-12-29 05:26Z views=50773
 Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
 https://x.com/SawyerMerritt/status/2137782263244841046
 
-@SawyerMerritt 2026-12-29 06:43Z views=43566
+@SawyerMerritt 2026-12-29 06:43Z views=45360
 Elon on the NYT report that said Nvidia is giving SpaceX discounts on its chips:
 https://x.com/SawyerMerritt/status/2137801678254723245
 
-@SawyerMerritt 2026-12-29 06:47Z views=41296
+@SawyerMerritt 2026-12-29 06:47Z views=42630
 Tesla FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements.
 https://x.com/SawyerMerritt/status/2137802659620937961
 
-@Teslarati 2026-12-29 03:57Z views=11943
+@Teslarati 2026-12-29 03:57Z views=12191
 It turns out Waymo is also sick of protestors disrupting traffic; this car turned around to avoid them 😭 https://t.co/J5YSmYJWst
 https://x.com/Teslarati/status/2137759852977860692
 
 Reply candidates since 2026-12-29 (3):
-@callebtc 2026-12-29 09:39 reply_candidate views=3083
+@callebtc 2026-12-29 09:39 reply_candidate views=3344
 david chaum releasing a clone of cashu wasn't on my 2026 bingo card
 https://x.com/callebtc/status/2137846019945599211
 
-@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=8012
+@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=8666
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
-@niftynei 2026-12-29 09:12 reply_candidate views=458
+@niftynei 2026-12-29 09:12 reply_candidate views=478
 👀
 https://x.com/niftynei/status/2137839097574199716
 
 Highlights since 2026-12-29, every original at 8000 views or more (1):
-@pete_rizzo_ 2026-12-29 09:17 views=8012
+@pete_rizzo_ 2026-12-29 09:17 views=8666
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
 Breaking since 2026-12-29 (3):
-@pete_rizzo_ 2026-12-29 09:17 views=8012
+@pete_rizzo_ 2026-12-29 09:17 views=8666
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
