@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T11:00:06.038Z
+Updated: 2026-12-29T11:15:05.831Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -16,43 +16,55 @@ Bitcoin viral originals since 2026-12-29, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-28 23:36Z views=573740
+@Tesla 2026-12-28 23:36Z views=576222
 “The closest comparison I have [to FSD] is flying first class”
 https://x.com/Tesla/status/2137694208547066140
 
-@Tesla 2026-12-29 03:06Z views=499260
+@Tesla 2026-12-29 03:06Z views=504922
 ⛄️
 https://x.com/Tesla/status/2137747129817071674
 
-@SawyerMerritt 2026-12-29 05:26Z views=47567
+@SawyerMerritt 2026-12-29 05:26Z views=48496
 Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
 https://x.com/SawyerMerritt/status/2137782263244841046
 
-@SawyerMerritt 2026-12-29 06:43Z views=40606
+@SawyerMerritt 2026-12-29 06:43Z views=42003
 Elon on the NYT report that said Nvidia is giving SpaceX discounts on its chips:
 https://x.com/SawyerMerritt/status/2137801678254723245
 
-@SawyerMerritt 2026-12-29 06:47Z views=38509
+@SawyerMerritt 2026-12-29 06:47Z views=39909
 Tesla FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements.
 https://x.com/SawyerMerritt/status/2137802659620937961
 
-@Teslarati 2026-12-29 03:57Z views=11534
+@Teslarati 2026-12-29 03:57Z views=11706
 It turns out Waymo is also sick of protestors disrupting traffic; this car turned around to avoid them 😭 https://t.co/J5YSmYJWst
 https://x.com/Teslarati/status/2137759852977860692
 
-Reply candidates since 2026-12-29 (2):
-@callebtc 2026-12-29 09:39 reply_candidate views=2529
+Reply candidates since 2026-12-29 (3):
+@callebtc 2026-12-29 09:39 reply_candidate views=2802
 david chaum releasing a clone of cashu wasn't on my 2026 bingo card
 https://x.com/callebtc/status/2137846019945599211
 
-@niftynei 2026-12-29 09:12 reply_candidate views=400
+@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=7454
+JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
+https://x.com/pete_rizzo_/status/2137840382897480112
+
+@niftynei 2026-12-29 09:12 reply_candidate views=435
 👀
 https://x.com/niftynei/status/2137839097574199716
 
 Highlights since 2026-12-29, every original at 8000 views or more (0):
 None.
 
-Breaking since 2026-12-29 (1):
+Breaking since 2026-12-29 (3):
+@pete_rizzo_ 2026-12-29 09:17 views=7454
+JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
+https://x.com/pete_rizzo_/status/2137840382897480112
+
+@pete_rizzo_ 2026-12-29 08:06 views=5715
+JUST IN: JACK MALLERS' STRIKE JUST ANNOUNCED 93.2% OF THE #BITCOIN IT HOLDS IS NOW ON QUANTUM RESISTANT ADDRESSES  "NO QUANTUM COMPUTER CAN BREAK BTC'S CRYPTOGRAPHY"  THE BIGGEST P
+https://x.com/pete_rizzo_/status/2137822607567364336
+
 @pete_rizzo_ 2026-12-29 03:50 views=7662
 BREAKING: 🇰🇷 SOUTH KOREA’S LARGEST LISTED #BITCOIN HOLDER JUST SOLD EVERY SINGLE BTC IT OWNED  BITMAX JUST DUMPED 551 BTC  THEY ARE SELLING AT GENERATIONAL LOWS  INSANITY 💀
 https://x.com/pete_rizzo_/status/2137758003478532108
