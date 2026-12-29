@@ -1,7 +1,7 @@
 Month Brief
 Window start: 2026-12-01 Europe/Zurich
-Horizon: Long term. What this month is about.
-Updated: 2026-12-29T15:15:15.115Z
+Horizon: Long term. What this month is about. Ignore one-day noise.
+Updated: 2026-12-29T15:21:12.291Z
 
 Analysis
 Topic
@@ -511,164 +511,46 @@ Keep throwing stones. We’ll keep stacking.
 https://x.com/saylor/status/2136892585323155887
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-24 19:00Z views=4875869
-Tap anywhere in Reality View & FSD will follow: park in a specific spot, pull over at the curb or get out of a garage A holographic car appears right where you'll park – tap it to flip which way you face Rolling out shortly with FSD v15.2 https://t.co/3XIVDgCtG6
-https://x.com/Tesla/status/2136175152350286205
-
-@Tesla 2026-12-25 05:15Z views=1395219
-🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄
-https://x.com/Tesla/status/2136329850806055144
-
-@Tesla 2026-12-24 19:45Z views=959338
-😎
-https://x.com/Tesla/status/2136186556843258092
-
-@Tesla 2026-12-26 17:11Z views=875942
-KITT is real
-https://x.com/Tesla/status/2136872665910743428
-
-@Tesla 2026-12-26 22:54Z views=787965
-Getting somewhere is now as simple as asking
-https://x.com/Tesla/status/2136958956878938359
-
-@Tesla 2026-12-28 20:20Z views=740494
-Welcome to the future
-https://x.com/Tesla/status/2137644994509119792
-
-@SawyerMerritt 2026-12-28 15:56Z views=731266
-MotorTrend's Ed Loh says he's addicted to @Tesla FSD after about 8,500 miles in a Model Y. • Loh had no serious incidents, no hard handoffs, no collisions, and no tickets. FSD handled fog, pouring sideways rain, a downtown Las Vegas construction zone, and dirt fire roads with https://t.co/nL4P7R0ZvQ
-https://x.com/SawyerMerritt/status/2137578472427905377
-
-@Tesla 2026-12-28 23:36Z views=674813
-“The closest comparison I have [to FSD] is flying first class”
-https://x.com/Tesla/status/2137694208547066140
-
-@Tesla 2026-12-29 03:06Z views=607692
-⛄️
-https://x.com/Tesla/status/2137747129817071674
-
-@SawyerMerritt 2026-12-28 19:02Z views=338850
-Tesla FSD (Supervised) is officially launching in the Middle East for the first time! Tesla just announced that FSD (Supervised) will start rolling out in Saudi Arabia soon. https://t.co/zDPUNVAszf
-https://x.com/SawyerMerritt/status/2137625332798640544
-
-@SawyerMerritt 2026-12-28 15:43Z views=146736
-This Saturday, Tesla will report its Q4 delivery numbers. Tesla needs to deliver 497,100 vehicles for this quarter to be its best vehicle delivery quarter ever. Tesla needs to deliver 483,901 vehicles in Q4 to beat its 2023 delivery record of 1,808,581. Will be interesting to https://t.co/pXYHf1hB1F
-https://x.com/SawyerMerritt/status/2137575080540455159
-
-@SawyerMerritt 2026-12-28 19:58Z views=76314
-The Tesla Model Y is China's #1 best-selling SUV and #2 best-selling vehicle overall in 2026, and the #1 best-selling car in the world. It's also the #1 best-selling car overall in Norway, Netherlands & South Korea for 2026. And now FSD is increasing demand for it even further.
-https://x.com/SawyerMerritt/status/2137639382920159358
-
-@SawyerMerritt 2026-12-29 05:26Z views=75062
-Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
-https://x.com/SawyerMerritt/status/2137782263244841046
-
-@SawyerMerritt 2026-12-29 06:43Z views=71241
-Elon on the NYT report that said Nvidia is giving SpaceX discounts on its chips:
-https://x.com/SawyerMerritt/status/2137801678254723245
-
-@SawyerMerritt 2026-12-29 06:47Z views=65599
-Tesla FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements.
-https://x.com/SawyerMerritt/status/2137802659620937961
-
-@SawyerMerritt 2026-12-28 15:51Z views=54208
-Tesla FSD Supervised (called Tesla Assisted Driving in Europe) has just officially started rolling out to customer cars in Sweden! https://t.co/jXBWLZONoV
-https://x.com/SawyerMerritt/status/2137577216284266739
-
-@alex_avoigt 2026-12-28 10:33Z views=25847
-The mistake SpaceX investors make is assuming that its data center business is a strength, when, in reality, it is a weakness. I won't touch the stock from the distance, as the company is IMO and assessment significantly overvalued, and I see no way for the business to grow into
-https://x.com/alex_avoigt/status/2137497167052861728
-
-@FredLambert 2026-12-22 16:50Z views=25299
-It's truly incredible how far behind the US is in electrification and how it is set up to get even worse. Most people don't understand how many benefits nations that aren't dependent on fossil fuels will enjoy soon, and the US will not be close to that. https://t.co/zxBBD5t5G0
-https://x.com/FredLambert/status/2135417583301980593
-
-@Teslarati 2026-12-28 19:29Z views=24390
-In the last 3 hours, Tesla has announced that owners in both Sweden and Saudi Arabia will have access to Full Self-Driving
-https://x.com/Teslarati/status/2137632101776478283
-
-@alex_avoigt 2026-12-28 10:12Z views=20673
-One of the reasons why I'm financially independent for the rest of my live and resigned from my well paid job more than 6 years ago while starting with 20 years and zero money and later even debt is that I always combine deep knowledge about one company, its fundamentals and
-https://x.com/alex_avoigt/status/2137491819441041910
-
-@FredLambert 2026-12-23 14:51Z views=18748
-“Once”… also no. With all due respect, which is little, these nerds know nothing about real people. Most people don’t want a shared self-driving car controlled by Tesla or anyone.
-https://x.com/FredLambert/status/2135750070930731398
-
-@Teslarati 2026-12-28 15:53Z views=16869
-Tesla Assisted Driving is rolling out in Sweden 🇸🇪
-https://x.com/Teslarati/status/2137577720888668592
-
-@Teslarati 2026-12-29 03:57Z views=16638
-It turns out Waymo is also sick of protestors disrupting traffic; this car turned around to avoid them 😭 https://t.co/J5YSmYJWst
-https://x.com/Teslarati/status/2137759852977860692
-
-@FredLambert 2026-12-21 15:14Z views=14884
-When your biggest fan, literally the president of the local Tesla club, hesitates to order the vehicle, you know you have a terrible value proposition on your hands. In fact, the only use case he could come up with isn't even allowed under the Cybercab purchase agreement. This
-https://x.com/FredLambert/status/2135031076615598470
-
-@FredLambert 2026-12-28 17:01Z views=13717
-This is why it enrages me when the Tesla cult says that confirming FSD was engaged within 30 seconds of a crash doesn't mean it caused the crash. Of course, it doesn't mean it caused it, but it is at least a factor whether it was engaged at the moment of the crash or not. The
-https://x.com/FredLambert/status/2137594777398833314
-
-@Teslarati 2026-12-28 19:02Z views=13499
-🚨 Tesla Full Self-Driving rolling out soon in Saudi Arabia 🇸🇦
-https://x.com/Teslarati/status/2137625254558355707
-
-@TeslaNerdDE 2026-12-29 09:24Z views=12414
-Über 15.000 km ohne Probleme und dann das 🤯 @JSkocaj ist in Italien mit TAD in einen Kreisverkehr gefahren, als plötzlich eine Straßenbahn kam. TAD hat nicht rechtzeitig Vorfahrt gewährt, obwohl die Bahn sogar in der Visualisierung zu sehen war. Er hat sofort übernommen und
-https://x.com/TeslaNerdDE/status/2137842220816363766
-
-@Teslarati 2026-12-28 17:49Z views=12130
-Tesla said it would make the Vehicle Hologram appear quicker with the Tap to Go/Park feature in FSD v15.2 This would probably resolve 99% of the problems people might have with it. ID'ing the specific parking spot sooner is pretty much my only nitpick https://t.co/qk3m6BsKNR
-https://x.com/Teslarati/status/2137606911281295397
-
-@DriveTeslaca 2026-12-28 13:52Z views=9545
-Geely Reveals Toronto Dealership Location, Targets Early 2027 Opening https://t.co/U7fBtS1U3h
-https://x.com/DriveTeslaca/status/2137547295138992139
-
-@Teslarati 2026-12-28 17:13Z views=8602
-Tesla will add a grab/stability bar for riders in the Cybercab This should definitely help those with physical limitations get in and out of the car with less of an issue Cybercab already helps the blind, the anxious, and many others. It continues to improve https://t.co/ArIhcYkCkU
-https://x.com/Teslarati/status/2137597939719524850
+None.
 
 Reply candidates since 2026-12-01 (1212):
-@BTCsessions 2026-12-29 14:30 reply_candidate views=1692
+@BTCsessions 2026-12-29 14:30 reply_candidate views=1862
 When it comes to mobile and desktop Bitcoin wallets, what do you use? What's the best thing about it? What do you find it's missing?   What would the perfect Bitcoin wallet look li
 https://x.com/BTCsessions/status/2137919251033804898
 
-@Breez_Tech 2026-12-29 14:15 reply_candidate views=556
+@Breez_Tech 2026-12-29 14:15 reply_candidate views=573
 https://x.com/i/article/2137318819521847296
 https://x.com/Breez_Tech/status/2137915301102489719
 
-@callebtc 2026-12-29 13:52 reply_candidate views=1852
+@callebtc 2026-12-29 13:52 reply_candidate views=1894
 website moggs tho
 https://x.com/callebtc/status/2137909592638038246
 
-@BitcoinMagazine 2026-12-29 13:23 reply_candidate views=40566
+@BitcoinMagazine 2026-12-29 13:23 reply_candidate views=41833
 JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀
 https://x.com/BitcoinMagazine/status/2137902266321690881
 
-@blocktrainer 2026-12-29 13:13 reply_candidate views=4732
+@blocktrainer 2026-12-29 13:13 reply_candidate views=4800
 Kasachstan hat ein strategisches Mining-Projekt gestartet. 🇰🇿⛏️  Mit einem Teil der geschürften Bitcoin soll die staatliche Reserve vergrößert werden. 📈  Das hat der stellvertreten
 https://x.com/blocktrainer/status/2137899730017386611
 
-@BTCPrague 2026-12-29 13:00 reply_candidate views=439
+@BTCPrague 2026-12-29 13:00 reply_candidate views=440
 Pleb resolutions for 2027:  Run your own node. Test your backup. For real this time. Learn one thing about Bitcoin you can't explain yet. Teach one thing you can.  Which one are yo
 https://x.com/BTCPrague/status/2137896617407615209
 
-@peterktodd 2026-12-29 12:42 reply_candidate views=4620
+@peterktodd 2026-12-29 12:42 reply_candidate views=4705
 The naive bitcoiners who think Russia is based are idiots.
 https://x.com/peterktodd/status/2137892120757153939
 
-@BitcoinMagazine 2026-12-29 12:37 reply_candidate views=33428
+@BitcoinMagazine 2026-12-29 12:37 reply_candidate views=33676
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@SimplyBitcoin 2026-12-29 12:03 reply_candidate views=2497
+@SimplyBitcoin 2026-12-29 12:03 reply_candidate views=2541
 Print $100 in your garage and you go to federal prison.  Ben Bernanke printed $3 trillion and they flew him to Sweden and gave him a Nobel Prize.  Bigger garage.
 https://x.com/SimplyBitcoin/status/2137882192122380335
 
-@pete_rizzo_ 2026-12-29 11:15 reply_candidate views=11905
+@pete_rizzo_ 2026-12-29 11:15 reply_candidate views=12312
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
@@ -692,7 +574,7 @@ https://x.com/BitcoinMagazine/status/2137649741592658334
 Trump Bombs Cuba, Global Markets Take The Hit (Bitcoin $47K)  https://youtube.com/live/7nsvJ4W-4Wk  Feat @JoeyTweeets, @WalkerAmerica & @brandon_gentile  LIVE IN 1 HOUR!
 https://x.com/BTCsessions/status/2137647331084259785
 
-@SimplyBitcoin 2026-12-28 20:17 reply_candidate views=6128
+@SimplyBitcoin 2026-12-28 20:17 reply_candidate views=6143
 "I don't think it's nearly as big a problem as it's being made out to be, and I don't think it's imminent."  On the latest episode of Bitcoin Boomers, @LawrenceLepard explains why 
 https://x.com/SimplyBitcoin/status/2137644093174083952
 
@@ -724,7 +606,7 @@ https://x.com/BitcoinMagazine/status/2137598642877800916
 WE’RE NOW FEWER THAN 68,000 BLOCKS AWAY FROM THE NEXT #BITCOIN HALVING ‼️  Block rewards decrease from 3.125 to 1.5625 BTC 👀  DIGITAL SCARCITY AT ITS FINEST ⚡️
 https://x.com/TheBitcoinConf/status/2137591687555793245
 
-@NikoJilch 2026-12-28 16:45 reply_candidate views=3764
+@NikoJilch 2026-12-28 16:45 reply_candidate views=3770
 Warum Bitcoin bei uns SO viele Menschen extrem triggert.  In meiner neuen Folge war Dorothee Töreki (Ex-IBM, seit 2016 bei Bitcoin) zu Gast in Wien – ein Gespräch über Angst, Veran
 https://x.com/NikoJilch/status/2137590744441372699
 
@@ -732,7 +614,7 @@ https://x.com/NikoJilch/status/2137590744441372699
 JUST IN: 🇯🇵 Japan public company Remixpoint has now bought ~186.2 BTC Bitcoin in December 👀    They now hold 1,700 BTC worth $82.3 million 🚀
 https://x.com/BitcoinMagazine/status/2137581488212181495
 
-@TheBitcoinConf 2026-12-28 15:32 reply_candidate views=9507
+@TheBitcoinConf 2026-12-28 15:32 reply_candidate views=9561
 MAKE WAR UNAFFORDABLE #BITCOIN ✊
 https://x.com/TheBitcoinConf/status/2137572351462048129
 
@@ -768,7 +650,7 @@ https://x.com/pete_rizzo_/status/2137535038853939562
 Strategy has repurchased $243M of $STRC. As of 12/27/26, we hold 855,000 BTC and $4.8B of USD Assets. $MSTR https://www.strategy.com/press/strategy-repurchases-243-million-of-strc_
 https://x.com/Strategy/status/2137534792853758332
 
-@SimplyBitcoin 2026-12-28 12:03 reply_candidate views=11302
+@SimplyBitcoin 2026-12-28 12:03 reply_candidate views=11315
 You went to the bank to take out $5,000 of your own money.  The teller asked what it was for.  You're 44 years old and you stood there and made up a couch.
 https://x.com/SimplyBitcoin/status/2137519768697487530
 
@@ -776,7 +658,7 @@ https://x.com/SimplyBitcoin/status/2137519768697487530
 Deadline coming up. If you mined on OCEAN prior to the BLAKE2b upgrade, make a claim!
 https://x.com/LukeDashjr/status/2137518415610810609
 
-@TFTC21 2026-12-28 10:30 reply_candidate views=3106
+@TFTC21 2026-12-28 10:30 reply_candidate views=3107
 $319.5 million in leveraged crypto bets got wiped out in 24 hours as bitcoin slid back under $48,000. CoinGlass counts about 86,500 traders liquidated.  If you own your bitcoin out
 https://x.com/TFTC21/status/2137496489186283647
 
@@ -820,7 +702,7 @@ https://x.com/DocumentingBTC/status/2137254343552213411
 JUST IN: BILLIONAIRE GRANT CARDONE JUST ANNOUNCED TO BUY 5,000 #BITCOIN BY NEXT YEAR  THAT'S 2x HIS CURRENT HOLDINGS TODAY  SMART MONEY IS BUYING THIS DIP AGGRESSIVELY  HERE WE GO 
 https://x.com/pete_rizzo_/status/2137238328806420904
 
-@blocktrainer 2026-12-27 17:15 reply_candidate views=8684
+@blocktrainer 2026-12-27 17:15 reply_candidate views=8693
 Neue Folge des Wochenrückblicks! 🎙️⚡  @tristanblcktrnr bespricht die Bitcoin-Weihnachtsrally über 50.000 $, die Forschung von @ClaudeAI zum Post-Quanten-Upgrade, das drohende neue 
 https://x.com/blocktrainer/status/2137235812307603883
 
@@ -828,7 +710,7 @@ https://x.com/blocktrainer/status/2137235812307603883
 SATOSHI NAKAMOTO: "IF YOU DON'T BELIEVE ME OR DON'T GET IT, I DON'T HAVE TIME TO TRY TO CONVINCE YOU, SORRY." 🟠  LONG #BITCOIN ⚡️
 https://x.com/TheBitcoinConf/status/2137232043419508952
 
-@RobinSeyr 2026-12-27 16:00 reply_candidate views=5617
+@RobinSeyr 2026-12-27 16:00 reply_candidate views=5618
 Strategy owns 4% of all Bitcoin.  @TylerCompiler & I think it gets to 10%. That's 2.1 million BTC.  His biggest surprise? Almost nobody is competing with Saylor.  So what does $MST
 https://x.com/RobinSeyr/status/2137216954658165160
 
@@ -840,7 +722,7 @@ https://x.com/jimmysong/status/2137216908739142047
 JUST IN: NEW RESEARCH JUST PROVED THE #BITCOIN WHITE PAPER CONTAINS NO PERSONAL DATA ABOUT SATOSHI NAKAMOTO  ⚡️ 3 ORIGINAL DRAFTS WERE CRACKED ⚡️ ALL AUTHOR FIELDS WERE BLANK ⚡️ NO
 https://x.com/pete_rizzo_/status/2137205615286005802
 
-@SimplyBitcoin 2026-12-27 15:03 reply_candidate views=5506
+@SimplyBitcoin 2026-12-27 15:03 reply_candidate views=5507
 WALL ST SHORTS THE ETF. STACKERS KEEP BUYING  - Strategy adds 1,500 BTC, stack hits 855,000 - IBIT short interest hits a record 4.2% - Armstrong: Bitcoin is what actually works - E
 https://x.com/SimplyBitcoin/status/2137202748865081344
 
@@ -876,7 +758,7 @@ https://x.com/TFTC21/status/2137154971510480965
 This, of course.
 https://x.com/giacomozucco/status/2137143995272708438
 
-@TFTC21 2026-12-27 10:15 reply_candidate views=3533
+@TFTC21 2026-12-27 10:15 reply_candidate views=3535
 If you bought crypto stocks instead of bitcoin this year, you took on a pile of company risk and got roughly the same beating. The 20 biggest US-listed names were headed for a medi
 https://x.com/TFTC21/status/2137130223619424763
 
@@ -5485,15 +5367,15 @@ Highlights since 2026-12-01, every original at 8000 views or more (855):
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 3,000 BTC worth $147.8 million yesterday 👀  That makes three straight days of inflows 🚀
 https://x.com/BitcoinMagazine/status/2137913263757341044
 
-@BitcoinMagazine 2026-12-29 13:23 views=40566
+@BitcoinMagazine 2026-12-29 13:23 views=41833
 JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀
 https://x.com/BitcoinMagazine/status/2137902266321690881
 
-@BitcoinMagazine 2026-12-29 12:37 views=33428
+@BitcoinMagazine 2026-12-29 12:37 views=33676
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@pete_rizzo_ 2026-12-29 11:15 views=11905
+@pete_rizzo_ 2026-12-29 11:15 views=12312
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
@@ -5541,7 +5423,7 @@ https://x.com/TheBitcoinConf/status/2137591687555793245
 JUST IN: 🇯🇵 Japan public company Remixpoint has now bought ~186.2 BTC Bitcoin in December 👀    They now hold 1,700 BTC worth $82.3 million 🚀
 https://x.com/BitcoinMagazine/status/2137581488212181495
 
-@TheBitcoinConf 2026-12-28 15:32 views=9507
+@TheBitcoinConf 2026-12-28 15:32 views=9561
 MAKE WAR UNAFFORDABLE #BITCOIN ✊
 https://x.com/TheBitcoinConf/status/2137572351462048129
 
@@ -5585,7 +5467,7 @@ https://x.com/saylor/status/2137534855655063875
 Strategy has repurchased $243M of $STRC. As of 12/27/26, we hold 855,000 BTC and $4.8B of USD Assets. $MSTR https://www.strategy.com/press/strategy-repurchases-243-million-of-strc_
 https://x.com/Strategy/status/2137534792853758332
 
-@SimplyBitcoin 2026-12-28 12:03 views=11302
+@SimplyBitcoin 2026-12-28 12:03 views=11315
 You went to the bank to take out $5,000 of your own money.  The teller asked what it was for.  You're 44 years old and you stood there and made up a couch.
 https://x.com/SimplyBitcoin/status/2137519768697487530
 
@@ -5613,7 +5495,7 @@ https://x.com/DocumentingBTC/status/2137254343552213411
 JUST IN: BILLIONAIRE GRANT CARDONE JUST ANNOUNCED TO BUY 5,000 #BITCOIN BY NEXT YEAR  THAT'S 2x HIS CURRENT HOLDINGS TODAY  SMART MONEY IS BUYING THIS DIP AGGRESSIVELY  HERE WE GO 
 https://x.com/pete_rizzo_/status/2137238328806420904
 
-@blocktrainer 2026-12-27 17:15 views=8684
+@blocktrainer 2026-12-27 17:15 views=8693
 Neue Folge des Wochenrückblicks! 🎙️⚡  @tristanblcktrnr bespricht die Bitcoin-Weihnachtsrally über 50.000 $, die Forschung von @ClaudeAI zum Post-Quanten-Upgrade, das drohende neue 
 https://x.com/blocktrainer/status/2137235812307603883
 
@@ -8906,15 +8788,15 @@ Breaking since 2026-12-01 (335):
 JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 3,000 BTC worth $147.8 million yesterday 👀  That makes three straight days of inflows 🚀
 https://x.com/BitcoinMagazine/status/2137913263757341044
 
-@BitcoinMagazine 2026-12-29 13:23 views=40566
+@BitcoinMagazine 2026-12-29 13:23 views=41833
 JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀
 https://x.com/BitcoinMagazine/status/2137902266321690881
 
-@BitcoinMagazine 2026-12-29 12:37 views=33428
+@BitcoinMagazine 2026-12-29 12:37 views=33676
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@pete_rizzo_ 2026-12-29 11:15 views=11905
+@pete_rizzo_ 2026-12-29 11:15 views=12312
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
@@ -8930,7 +8812,7 @@ https://x.com/pete_rizzo_/status/2137822607567364336
 BREAKING: 🇰🇷 SOUTH KOREA’S LARGEST LISTED #BITCOIN HOLDER JUST SOLD EVERY SINGLE BTC IT OWNED  BITMAX JUST DUMPED 551 BTC  THEY ARE SELLING AT GENERATIONAL LOWS  INSANITY 💀
 https://x.com/pete_rizzo_/status/2137758003478532108
 
-@SimplyBitcoin 2026-12-28 20:17 views=6128
+@SimplyBitcoin 2026-12-28 20:17 views=6143
 "I don't think it's nearly as big a problem as it's being made out to be, and I don't think it's imminent."  On the latest episode of Bitcoin Boomers, @LawrenceLepard explains why 
 https://x.com/SimplyBitcoin/status/2137644093174083952
 

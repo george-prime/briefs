@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T15:15:06.460Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-29T15:17:06.747Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
