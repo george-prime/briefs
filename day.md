@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
-Horizon: Short term. What matters in the next hours. Ignore last month.
-Updated: 2026-12-29T07:16:09.431Z
+Horizon: Short term. What matters in the next hours.
+Updated: 2026-12-29T07:30:03.606Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -16,25 +16,7 @@ Bitcoin viral originals since 2026-12-29, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-28 23:36Z views=424888
-“The closest comparison I have [to FSD] is flying first class”
-https://x.com/Tesla/status/2137694208547066140
-
-@Tesla 2026-12-29 03:06Z views=401228
-⛄️
-https://x.com/Tesla/status/2137747129817071674
-
-@SawyerMerritt 2026-12-29 05:26Z views=30703
-Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
-https://x.com/SawyerMerritt/status/2137782263244841046
-
-@SawyerMerritt 2026-12-29 06:47Z views=12165
-Tesla FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements.
-https://x.com/SawyerMerritt/status/2137802659620937961
-
-@SawyerMerritt 2026-12-29 06:43Z views=11586
-Elon on the NYT report that said Nvidia is giving SpaceX discounts on its chips:
-https://x.com/SawyerMerritt/status/2137801678254723245
+None.
 
 Reply candidates since 2026-12-29 (0):
 None.
