@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T13:45:05.912Z
+Updated: 2026-12-29T14:00:06.616Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -13,99 +13,99 @@ Open questions: Did that holder sell 551 BTC, and is the seller as described? Ar
 
 Viral posts:
 Bitcoin viral originals since 2026-12-29, views at least 8000:
-@BitcoinMagazine 2026-12-29 12:37 views=24949
+@BitcoinMagazine 2026-12-29 12:37 views=26740
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@pete_rizzo_ 2026-12-29 09:17 views=14376
+@pete_rizzo_ 2026-12-29 09:17 views=15398
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
-@pete_rizzo_ 2026-12-29 11:15 views=9133
+@pete_rizzo_ 2026-12-29 11:15 views=9687
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HERE WE GO 🚀
 https://x.com/pete_rizzo_/status/2137870080642011396
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-28 23:36Z views=658072
+@Tesla 2026-12-28 23:36Z views=661458
 “The closest comparison I have [to FSD] is flying first class”
 https://x.com/Tesla/status/2137694208547066140
 
-@Tesla 2026-12-29 03:06Z views=570907
+@Tesla 2026-12-29 03:06Z views=577481
 ⛄️
 https://x.com/Tesla/status/2137747129817071674
 
-@SawyerMerritt 2026-12-29 05:26Z views=62304
+@SawyerMerritt 2026-12-29 05:26Z views=64315
 Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
 https://x.com/SawyerMerritt/status/2137782263244841046
 
-@SawyerMerritt 2026-12-29 06:43Z views=60387
+@SawyerMerritt 2026-12-29 06:43Z views=62336
 Elon on the NYT report that said Nvidia is giving SpaceX discounts on its chips:
 https://x.com/SawyerMerritt/status/2137801678254723245
 
-@SawyerMerritt 2026-12-29 06:47Z views=55584
+@SawyerMerritt 2026-12-29 06:47Z views=57212
 Tesla FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements.
 https://x.com/SawyerMerritt/status/2137802659620937961
 
-@Teslarati 2026-12-29 03:57Z views=14502
+@Teslarati 2026-12-29 03:57Z views=14803
 It turns out Waymo is also sick of protestors disrupting traffic; this car turned around to avoid them 😭 https://t.co/J5YSmYJWst
 https://x.com/Teslarati/status/2137759852977860692
 
-@TeslaNerdDE 2026-12-29 09:24Z views=10629
+@TeslaNerdDE 2026-12-29 09:24Z views=11007
 Über 15.000 km ohne Probleme und dann das 🤯 @JSkocaj ist in Italien mit TAD in einen Kreisverkehr gefahren, als plötzlich eine Straßenbahn kam. TAD hat nicht rechtzeitig Vorfahrt gewährt, obwohl die Bahn sogar in der Visualisierung zu sehen war. Er hat sofort übernommen und
 https://x.com/TeslaNerdDE/status/2137842220816363766
 
 Reply candidates since 2026-12-29 (7):
-@BTCPrague 2026-12-29 13:00 reply_candidate views=299
+@BTCPrague 2026-12-29 13:00 reply_candidate views=342
 Pleb resolutions for 2027:  Run your own node. Test your backup. For real this time. Learn one thing about Bitcoin you can't explain yet. Teach one thing you can.  Which one are yo
 https://x.com/BTCPrague/status/2137896617407615209
 
-@BitcoinMagazine 2026-12-29 12:37 reply_candidate views=25211
+@BitcoinMagazine 2026-12-29 12:37 reply_candidate views=26740
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@SimplyBitcoin 2026-12-29 12:03 reply_candidate views=2077
+@SimplyBitcoin 2026-12-29 12:03 reply_candidate views=2179
 Print $100 in your garage and you go to federal prison.  Ben Bernanke printed $3 trillion and they flew him to Sweden and gave him a Nobel Prize.  Bigger garage.
 https://x.com/SimplyBitcoin/status/2137882192122380335
 
-@pete_rizzo_ 2026-12-29 11:15 reply_candidate views=9133
+@pete_rizzo_ 2026-12-29 11:15 reply_candidate views=9687
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
-@callebtc 2026-12-29 09:39 reply_candidate views=5759
+@callebtc 2026-12-29 09:39 reply_candidate views=6057
 david chaum releasing a clone of cashu wasn't on my 2026 bingo card
 https://x.com/callebtc/status/2137846019945599211
 
-@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=14376
+@pete_rizzo_ 2026-12-29 09:17 reply_candidate views=15398
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
-@niftynei 2026-12-29 09:12 reply_candidate views=725
+@niftynei 2026-12-29 09:12 reply_candidate views=748
 👀
 https://x.com/niftynei/status/2137839097574199716
 
 Highlights since 2026-12-29, every original at 8000 views or more (3):
-@BitcoinMagazine 2026-12-29 12:37 views=25211
+@BitcoinMagazine 2026-12-29 12:37 views=26740
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@pete_rizzo_ 2026-12-29 11:15 views=9133
+@pete_rizzo_ 2026-12-29 11:15 views=9687
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
-@pete_rizzo_ 2026-12-29 09:17 views=14376
+@pete_rizzo_ 2026-12-29 09:17 views=15398
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
 Breaking since 2026-12-29 (5):
-@BitcoinMagazine 2026-12-29 12:37 views=25211
+@BitcoinMagazine 2026-12-29 12:37 views=26740
 JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀  The government provides the electricity and takes 10% of the BTC mined.
 https://x.com/BitcoinMagazine/status/2137890723529699619
 
-@pete_rizzo_ 2026-12-29 11:15 views=9133
+@pete_rizzo_ 2026-12-29 11:15 views=9687
 BREAKING: 🇰🇿  KAZAKHSTAN’S GOVERNMENT JUST ANNOUNCED THEY HAVE OFFICIALLY BEGUN MINING #BITCOIN FOR THEIR STRATEGIC RESERVE  WHILE YOU PANIC SOLD, COUNTRIES ARE BUYING THE DIP  HER
 https://x.com/pete_rizzo_/status/2137870080642011396
 
-@pete_rizzo_ 2026-12-29 09:17 views=14376
+@pete_rizzo_ 2026-12-29 09:17 views=15398
 JUST IN: #BITCOIN JUST PROCESSED OVER 1 MILLION TRANSACTIONS IN A SINGLE DAY FOR THE FIRST TIME EVER  THE NETWORK HAS NEVER BEEN BUSIER  HISTORY HAS BEEN MADE 🔥
 https://x.com/pete_rizzo_/status/2137840382897480112
 
@@ -116,3 +116,25 @@ https://x.com/pete_rizzo_/status/2137822607567364336
 @pete_rizzo_ 2026-12-29 03:50 views=7662
 BREAKING: 🇰🇷 SOUTH KOREA’S LARGEST LISTED #BITCOIN HOLDER JUST SOLD EVERY SINGLE BTC IT OWNED  BITMAX JUST DUMPED 551 BTC  THEY ARE SELLING AT GENERATIONAL LOWS  INSANITY 💀
 https://x.com/pete_rizzo_/status/2137758003478532108
+
+Viral hooks detected:
+
+1. Ein oder zwei Zeilen, Frage am Ende
+Beispiel: https://x.com/100xdump/status/2130302169031254131
+Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
+Wie es funktioniert: Eine Behauptung, dann eine Frage mit zwei Seiten. Keine Liste, kein Bild, kein Link. Der Leser muss sich entscheiden.
+
+2. Foto, Text nur als Rahmen
+Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
+Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https:
+Wie es funktioniert: Das Bild trägt den Post. Der Text nennt nur, was man sehen soll.
+
+3. Mehrere Zeilen, konkrete Frage
+Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
+Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
+Wie es funktioniert: Erst die Lage, dann die Frage. Keine Liste, keine Medien. Am Ende werden ein paar Accounts angesprochen.
+
+4. Kurzer Satz über einem Quote
+Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
+Text: Buy/Work to get Bitcoin
+Wie es funktioniert: Eine Zeile eigene Meinung. Der zitierte Post liefert den Kontext.
