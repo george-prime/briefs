@@ -1,7 +1,7 @@
 Week Brief
 Window start: 2026-12-28 Europe/Zurich
-Horizon: Medium term. What has stayed loud this week.
-Updated: 2026-12-29T07:15:08.909Z
+Horizon: Medium term. What has stayed loud this week. One day is not a trend.
+Updated: 2026-12-29T07:18:13.690Z
 
 Analysis
 Topic: One date of posts, 2026-12-28. No multi-day pattern in the supplied set.
@@ -33,7 +33,7 @@ https://x.com/saylor/status/2137559447589281829
 JUST IN: 🇺🇸 Public company Strive purchases 94 Bitcoin for $4.6 million! 🚀  They now hold 44,444 BTC 👏
 https://x.com/BitcoinMagazine/status/2137535150670156088
 
-@BitcoinMagazine 2026-12-28 17:16 views=50124
+@BitcoinMagazine 2026-12-28 17:16 views=50500
 JUST IN: 🇻🇳 Sacom Crypto Asset Exchange Joint Stock Company (SCEX) has become Vietnam’s first licensed crypto exchange 👀  They are authorized for organizing Bitcoin & crypto asset trading, proprietary trading, custody se
 https://x.com/BitcoinMagazine/status/2137598642877800916
 
@@ -57,11 +57,11 @@ https://x.com/BitcoinMagazine/status/2137563379019456645
 The 4-year cycle: 4, 8 and 12 years ago. #Bitcoin
 https://x.com/therationalroot/status/2137608638038684121
 
-@pete_rizzo_ 2026-12-28 13:04 views=19528
+@pete_rizzo_ 2026-12-28 13:04 views=19682
 BREAKING: $2 BILLION STRIVE JUST BOUGHT OVER 36,800 #BITCOIN IN ONE OF THE BIGGEST CORPORATE BUYING YEARS IN HISTORY  THEY JUST ANNOUNCED THEIR FINAL BUY OF 94 BTC WORTH $4.5 MILLION  ENDING 2026 WITH OVER 44,400 BTC AS 
 https://x.com/pete_rizzo_/status/2137535038853939562
 
-@pete_rizzo_ 2026-12-28 19:29 views=17801
+@pete_rizzo_ 2026-12-28 19:29 views=17938
 CYPHERPUNK LEGEND ADAM BACK URGED STRATEGY TO USE $3,000,000,000 IN CASH TO BUY 50,000 #BITCOIN   MICHAEL SAYLOR COULD BUY THE DIP AND REACH 900,000 BTC SOON  IT WOULD BE THE LARGEST EVER CORPORATE BTC PURCHASE IN HISTOR
 https://x.com/pete_rizzo_/status/2137631995836727710
 
@@ -73,7 +73,7 @@ https://x.com/BitcoinMagazine/status/2137545727815647261
 🇺🇸 THE CFTC ANNOUNCED THIS YEAR THAT IT WILL NO LONGER PROSECUTE #BITCOIN DEVELOPERS FOR WRITING CODE    FREEDOM MONEY IS WINNING IN AMERICA   VERY BULLISH 🚀
 https://x.com/pete_rizzo_/status/2137600647621169202
 
-@SimplyBitcoin 2026-12-28 12:03 views=10806
+@SimplyBitcoin 2026-12-28 12:03 views=10832
 You went to the bank to take out $5,000 of your own money.  The teller asked what it was for.  You're 44 years old and you stood there and made up a couch.
 https://x.com/SimplyBitcoin/status/2137519768697487530
 
@@ -90,35 +90,35 @@ PUBLIC COMPANY STRIVE BUYS 94 #BITCOIN WORTH $4.6 MILLION 🚀   They now offici
 https://x.com/TheBitcoinConf/status/2137541120590790820
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-28 15:56Z views=570191
+@SawyerMerritt 2026-12-28 15:56Z views=570618
 MotorTrend's Ed Loh says he's addicted to @Tesla FSD after about 8,500 miles in a Model Y. • Loh had no serious incidents, no hard handoffs, no collisions, and no tickets. FSD handled fog, pouring sideways rain, a downtown Las Vegas construction zone, and dirt fire roads with https://t.co/nL4P7R0ZvQ
 https://x.com/SawyerMerritt/status/2137578472427905377
 
-@Tesla 2026-12-28 20:20Z views=550589
+@Tesla 2026-12-28 20:20Z views=551154
 Welcome to the future
 https://x.com/Tesla/status/2137644994509119792
 
-@Tesla 2026-12-28 23:36Z views=424888
+@Tesla 2026-12-28 23:36Z views=425087
 “The closest comparison I have [to FSD] is flying first class”
 https://x.com/Tesla/status/2137694208547066140
 
-@Tesla 2026-12-29 03:06Z views=401228
+@Tesla 2026-12-29 03:06Z views=401834
 ⛄️
 https://x.com/Tesla/status/2137747129817071674
 
-@SawyerMerritt 2026-12-28 19:02Z views=286087
+@SawyerMerritt 2026-12-28 19:02Z views=286258
 Tesla FSD (Supervised) is officially launching in the Middle East for the first time! Tesla just announced that FSD (Supervised) will start rolling out in Saudi Arabia soon. https://t.co/zDPUNVAszf
 https://x.com/SawyerMerritt/status/2137625332798640544
 
-@SawyerMerritt 2026-12-28 15:43Z views=133996
+@SawyerMerritt 2026-12-28 15:43Z views=134031
 This Saturday, Tesla will report its Q4 delivery numbers. Tesla needs to deliver 497,100 vehicles for this quarter to be its best vehicle delivery quarter ever. Tesla needs to deliver 483,901 vehicles in Q4 to beat its 2023 delivery record of 1,808,581. Will be interesting to https://t.co/pXYHf1hB1F
 https://x.com/SawyerMerritt/status/2137575080540455159
 
-@SawyerMerritt 2026-12-28 19:58Z views=67062
+@SawyerMerritt 2026-12-28 19:58Z views=67089
 The Tesla Model Y is China's #1 best-selling SUV and #2 best-selling vehicle overall in 2026, and the #1 best-selling car in the world. It's also the #1 best-selling car overall in Norway, Netherlands & South Korea for 2026. And now FSD is increasing demand for it even further.
 https://x.com/SawyerMerritt/status/2137639382920159358
 
-@SawyerMerritt 2026-12-28 15:51Z views=51071
+@SawyerMerritt 2026-12-28 15:51Z views=51084
 Tesla FSD Supervised (called Tesla Assisted Driving in Europe) has just officially started rolling out to customer cars in Sweden! https://t.co/jXBWLZONoV
 https://x.com/SawyerMerritt/status/2137577216284266739
 
@@ -126,51 +126,51 @@ https://x.com/SawyerMerritt/status/2137577216284266739
 "The four upgrades that Apple aims to achieve by the iPhone Duo 3" https://t.co/R8zs8tq2ph https://t.co/QFRQuAMlyj
 https://x.com/ambermac/status/2137339503794696461
 
-@SawyerMerritt 2026-12-29 05:26Z views=30703
+@SawyerMerritt 2026-12-29 05:26Z views=30843
 Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
 https://x.com/SawyerMerritt/status/2137782263244841046
 
-@TeslaNerdDE 2026-12-28 10:17Z views=24562
+@TeslaNerdDE 2026-12-28 10:17Z views=24579
 🇩🇪🇪🇺 Stuttgarts Weinberge sind der Endgegner ☠️ Das war die verrückteste Fahrt, die ich jemals mit TAD erlebt habe! Tesla schätzt die Abstände zu den Hindernissen allein mit Kameras millimetergenau ein 🤯 Das komplette Video gibt’s bald auf YouTube! 🔥 https://t.co/q38jcwpnNi
 https://x.com/TeslaNerdDE/status/2137493136188248262
 
-@alex_avoigt 2026-12-28 10:33Z views=23992
+@alex_avoigt 2026-12-28 10:33Z views=23997
 The mistake SpaceX investors make is assuming that its data center business is a strength, when, in reality, it is a weakness. I won't touch the stock from the distance, as the company is IMO and assessment significantly overvalued, and I see no way for the business to grow into
 https://x.com/alex_avoigt/status/2137497167052861728
 
-@Teslarati 2026-12-28 19:29Z views=18864
+@Teslarati 2026-12-28 19:29Z views=18877
 In the last 3 hours, Tesla has announced that owners in both Sweden and Saudi Arabia will have access to Full Self-Driving
 https://x.com/Teslarati/status/2137632101776478283
 
-@alex_avoigt 2026-12-28 10:12Z views=18851
+@alex_avoigt 2026-12-28 10:12Z views=18857
 One of the reasons why I'm financially independent for the rest of my live and resigned from my well paid job more than 6 years ago while starting with 20 years and zero money and later even debt is that I always combine deep knowledge about one company, its fundamentals and
 https://x.com/alex_avoigt/status/2137491819441041910
 
-@Teslarati 2026-12-28 15:53Z views=14995
+@Teslarati 2026-12-28 15:53Z views=15003
 Tesla Assisted Driving is rolling out in Sweden 🇸🇪
 https://x.com/Teslarati/status/2137577720888668592
 
-@SawyerMerritt 2026-12-29 06:47Z views=12165
+@SawyerMerritt 2026-12-29 06:47Z views=12486
 Tesla FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements.
 https://x.com/SawyerMerritt/status/2137802659620937961
 
-@SawyerMerritt 2026-12-29 06:43Z views=11586
+@SawyerMerritt 2026-12-29 06:43Z views=11871
 Elon on the NYT report that said Nvidia is giving SpaceX discounts on its chips:
 https://x.com/SawyerMerritt/status/2137801678254723245
 
-@Teslarati 2026-12-28 19:02Z views=11147
+@Teslarati 2026-12-28 19:02Z views=11149
 🚨 Tesla Full Self-Driving rolling out soon in Saudi Arabia 🇸🇦
 https://x.com/Teslarati/status/2137625254558355707
 
-@FredLambert 2026-12-28 17:01Z views=10939
+@FredLambert 2026-12-28 17:01Z views=10947
 This is why it enrages me when the Tesla cult says that confirming FSD was engaged within 30 seconds of a crash doesn't mean it caused the crash. Of course, it doesn't mean it caused it, but it is at least a factor whether it was engaged at the moment of the crash or not. The
 https://x.com/FredLambert/status/2137594777398833314
 
-@Teslarati 2026-12-28 17:49Z views=10846
+@Teslarati 2026-12-28 17:49Z views=10848
 Tesla said it would make the Vehicle Hologram appear quicker with the Tap to Go/Park feature in FSD v15.2 This would probably resolve 99% of the problems people might have with it. ID'ing the specific parking spot sooner is pretty much my only nitpick https://t.co/qk3m6BsKNR
 https://x.com/Teslarati/status/2137606911281295397
 
-@Teslarati 2026-12-28 14:21Z views=10034
+@Teslarati 2026-12-28 14:21Z views=10035
 Tesla Full Self-Driving v15.2 in a Nor’easter: • Slows down for and navigates standing water brilliantly • Traveling at a safe but acceptable speed in heavy rains • Auto Wipers are still fantastic, adjusting to rate of rainfall • Reality View makes everything as clear as day https://t.co/pLJSahmyEw
 https://x.com/Teslarati/status/2137554425149305305
 
@@ -178,7 +178,7 @@ https://x.com/Teslarati/status/2137554425149305305
 Geely Reveals Toronto Dealership Location, Targets Early 2027 Opening https://t.co/U7fBtS1U3h
 https://x.com/DriveTeslaca/status/2137547295138992139
 
-@TeslaNerdDE 2026-12-28 13:03Z views=8455
+@TeslaNerdDE 2026-12-28 13:03Z views=8459
 Gänsehaut, als ich mir wieder das Video von Tesla & SpaceX angesehen habe 🔥 Die Zukunft wird verdammt großartig! 👀 https://t.co/6svExNhWZZ
 https://x.com/TeslaNerdDE/status/2137534989214367776
 
@@ -187,15 +187,15 @@ Reply candidates since 2026-12-28 (29):
 NEW: 🇬🇧 Publicly traded The Smarter Web Company has now bought 20.7 Bitcoin in December, raising their treasury holdings to 2,121 BTC 🚀
 https://x.com/BitcoinMagazine/status/2137649741592658334
 
-@BTCsessions 2026-12-28 20:30 reply_candidate views=2268
+@BTCsessions 2026-12-28 20:30 reply_candidate views=2277
 Trump Bombs Cuba, Global Markets Take The Hit (Bitcoin $47K)  https://youtube.com/live/7nsvJ4W-4Wk  Feat @JoeyTweeets, @WalkerAmerica & @brandon_gentile  LIVE IN 1 HOUR!
 https://x.com/BTCsessions/status/2137647331084259785
 
-@SimplyBitcoin 2026-12-28 20:17 reply_candidate views=5402
+@SimplyBitcoin 2026-12-28 20:17 reply_candidate views=5440
 "I don't think it's nearly as big a problem as it's being made out to be, and I don't think it's imminent."  On the latest episode of Bitcoin Boomers, @LawrenceLepard explains why 
 https://x.com/SimplyBitcoin/status/2137644093174083952
 
-@pete_rizzo_ 2026-12-28 19:29 reply_candidate views=17801
+@pete_rizzo_ 2026-12-28 19:29 reply_candidate views=17938
 CYPHERPUNK LEGEND ADAM BACK URGED STRATEGY TO USE $3,000,000,000 IN CASH TO BUY 50,000 #BITCOIN   MICHAEL SAYLOR COULD BUY THE DIP AND REACH 900,000 BTC SOON  IT WOULD BE THE LARGE
 https://x.com/pete_rizzo_/status/2137631995836727710
 
@@ -215,7 +215,7 @@ https://x.com/therationalroot/status/2137608638038684121
 🇺🇸 THE CFTC ANNOUNCED THIS YEAR THAT IT WILL NO LONGER PROSECUTE #BITCOIN DEVELOPERS FOR WRITING CODE    FREEDOM MONEY IS WINNING IN AMERICA   VERY BULLISH 🚀
 https://x.com/pete_rizzo_/status/2137600647621169202
 
-@BitcoinMagazine 2026-12-28 17:16 reply_candidate views=50124
+@BitcoinMagazine 2026-12-28 17:16 reply_candidate views=50500
 JUST IN: 🇻🇳 Sacom Crypto Asset Exchange Joint Stock Company (SCEX) has become Vietnam’s first licensed crypto exchange 👀  They are authorized for organizing Bitcoin & crypto asset 
 https://x.com/BitcoinMagazine/status/2137598642877800916
 
@@ -223,7 +223,7 @@ https://x.com/BitcoinMagazine/status/2137598642877800916
 WE’RE NOW FEWER THAN 68,000 BLOCKS AWAY FROM THE NEXT #BITCOIN HALVING ‼️  Block rewards decrease from 3.125 to 1.5625 BTC 👀  DIGITAL SCARCITY AT ITS FINEST ⚡️
 https://x.com/TheBitcoinConf/status/2137591687555793245
 
-@NikoJilch 2026-12-28 16:45 reply_candidate views=3235
+@NikoJilch 2026-12-28 16:45 reply_candidate views=3260
 Warum Bitcoin bei uns SO viele Menschen extrem triggert.  In meiner neuen Folge war Dorothee Töreki (Ex-IBM, seit 2016 bei Bitcoin) zu Gast in Wien – ein Gespräch über Angst, Veran
 https://x.com/NikoJilch/status/2137590744441372699
 
@@ -231,7 +231,7 @@ https://x.com/NikoJilch/status/2137590744441372699
 JUST IN: 🇯🇵 Japan public company Remixpoint has now bought ~186.2 BTC Bitcoin in December 👀    They now hold 1,700 BTC worth $82.3 million 🚀
 https://x.com/BitcoinMagazine/status/2137581488212181495
 
-@TheBitcoinConf 2026-12-28 15:32 reply_candidate views=7552
+@TheBitcoinConf 2026-12-28 15:32 reply_candidate views=7617
 MAKE WAR UNAFFORDABLE #BITCOIN ✊
 https://x.com/TheBitcoinConf/status/2137572351462048129
 
@@ -239,7 +239,7 @@ https://x.com/TheBitcoinConf/status/2137572351462048129
 JUST IN: TOP CRYPTOGRAPHER WHO LEAKED ANTHROPIC'S QUANTUM RESEARCH JUST SAID IT DOES NOT AFFECT #BITCOIN  "IT'S COMPLETELY UNRELATED TO CRYPTO RIGHT NOW"  "THE ATTACK IS NOT FEASIB
 https://x.com/pete_rizzo_/status/2137566410880467147
 
-@CashuBTC 2026-12-28 15:00 reply_candidate views=1520
+@CashuBTC 2026-12-28 15:00 reply_candidate views=1533
 Day 4 of Cashu Wrapped 2026: CDK, nutshell, cashu-ts & coco all moved forward this year.  Thank you to the Cashu team for the libraries others build on.
 https://x.com/CashuBTC/status/2137564233747308740
 
@@ -259,7 +259,7 @@ https://x.com/blocktrainer/status/2137535590962774363
 JUST IN: 🇺🇸 Public company Strive purchases 94 Bitcoin for $4.6 million! 🚀  They now hold 44,444 BTC 👏
 https://x.com/BitcoinMagazine/status/2137535150670156088
 
-@pete_rizzo_ 2026-12-28 13:04 reply_candidate views=19528
+@pete_rizzo_ 2026-12-28 13:04 reply_candidate views=19682
 BREAKING: $2 BILLION STRIVE JUST BOUGHT OVER 36,800 #BITCOIN IN ONE OF THE BIGGEST CORPORATE BUYING YEARS IN HISTORY  THEY JUST ANNOUNCED THEIR FINAL BUY OF 94 BTC WORTH $4.5 MILLI
 https://x.com/pete_rizzo_/status/2137535038853939562
 
@@ -267,7 +267,7 @@ https://x.com/pete_rizzo_/status/2137535038853939562
 Strategy has repurchased $243M of $STRC. As of 12/27/26, we hold 855,000 BTC and $4.8B of USD Assets. $MSTR https://www.strategy.com/press/strategy-repurchases-243-million-of-strc_
 https://x.com/Strategy/status/2137534792853758332
 
-@SimplyBitcoin 2026-12-28 12:03 reply_candidate views=10806
+@SimplyBitcoin 2026-12-28 12:03 reply_candidate views=10832
 You went to the bank to take out $5,000 of your own money.  The teller asked what it was for.  You're 44 years old and you stood there and made up a couch.
 https://x.com/SimplyBitcoin/status/2137519768697487530
 
@@ -275,15 +275,15 @@ https://x.com/SimplyBitcoin/status/2137519768697487530
 Deadline coming up. If you mined on OCEAN prior to the BLAKE2b upgrade, make a claim!
 https://x.com/LukeDashjr/status/2137518415610810609
 
-@TFTC21 2026-12-28 10:30 reply_candidate views=2979
+@TFTC21 2026-12-28 10:30 reply_candidate views=2984
 $319.5 million in leveraged crypto bets got wiped out in 24 hours as bitcoin slid back under $48,000. CoinGlass counts about 86,500 traders liquidated.  If you own your bitcoin out
 https://x.com/TFTC21/status/2137496489186283647
 
-@relai_app 2026-12-28 10:00 reply_candidate views=2173
+@relai_app 2026-12-28 10:00 reply_candidate views=2182
 2026 was a crazy (good) year for Relai.  Here's what happened:   - 3,380 BTC bought by our users this year. - 60,000+ active users. - 500,000+ buy orders. - 96% of all orders were 
 https://x.com/relai_app/status/2137488740289581352
 
-@BTCPrague 2026-12-28 09:01 reply_candidate views=877
+@BTCPrague 2026-12-28 09:01 reply_candidate views=879
 The best Bitcoin conversations happen in the hallway after the talk.  IYKYK.
 https://x.com/BTCPrague/status/2137473925927874988
 
@@ -304,7 +304,7 @@ Highlights since 2026-12-28, every original at 8000 views or more (19):
 NEW: 🇬🇧 Publicly traded The Smarter Web Company has now bought 20.7 Bitcoin in December, raising their treasury holdings to 2,121 BTC 🚀
 https://x.com/BitcoinMagazine/status/2137649741592658334
 
-@pete_rizzo_ 2026-12-28 19:29 views=17801
+@pete_rizzo_ 2026-12-28 19:29 views=17938
 CYPHERPUNK LEGEND ADAM BACK URGED STRATEGY TO USE $3,000,000,000 IN CASH TO BUY 50,000 #BITCOIN   MICHAEL SAYLOR COULD BUY THE DIP AND REACH 900,000 BTC SOON  IT WOULD BE THE LARGE
 https://x.com/pete_rizzo_/status/2137631995836727710
 
@@ -320,7 +320,7 @@ https://x.com/therationalroot/status/2137608638038684121
 🇺🇸 THE CFTC ANNOUNCED THIS YEAR THAT IT WILL NO LONGER PROSECUTE #BITCOIN DEVELOPERS FOR WRITING CODE    FREEDOM MONEY IS WINNING IN AMERICA   VERY BULLISH 🚀
 https://x.com/pete_rizzo_/status/2137600647621169202
 
-@BitcoinMagazine 2026-12-28 17:16 views=50124
+@BitcoinMagazine 2026-12-28 17:16 views=50500
 JUST IN: 🇻🇳 Sacom Crypto Asset Exchange Joint Stock Company (SCEX) has become Vietnam’s first licensed crypto exchange 👀  They are authorized for organizing Bitcoin & crypto asset 
 https://x.com/BitcoinMagazine/status/2137598642877800916
 
@@ -356,7 +356,7 @@ https://x.com/blocktrainer/status/2137535590962774363
 JUST IN: 🇺🇸 Public company Strive purchases 94 Bitcoin for $4.6 million! 🚀  They now hold 44,444 BTC 👏
 https://x.com/BitcoinMagazine/status/2137535150670156088
 
-@pete_rizzo_ 2026-12-28 13:04 views=19528
+@pete_rizzo_ 2026-12-28 13:04 views=19682
 BREAKING: $2 BILLION STRIVE JUST BOUGHT OVER 36,800 #BITCOIN IN ONE OF THE BIGGEST CORPORATE BUYING YEARS IN HISTORY  THEY JUST ANNOUNCED THEIR FINAL BUY OF 94 BTC WORTH $4.5 MILLI
 https://x.com/pete_rizzo_/status/2137535038853939562
 
@@ -368,7 +368,7 @@ https://x.com/saylor/status/2137534855655063875
 Strategy has repurchased $243M of $STRC. As of 12/27/26, we hold 855,000 BTC and $4.8B of USD Assets. $MSTR https://www.strategy.com/press/strategy-repurchases-243-million-of-strc_
 https://x.com/Strategy/status/2137534792853758332
 
-@SimplyBitcoin 2026-12-28 12:03 views=10806
+@SimplyBitcoin 2026-12-28 12:03 views=10832
 You went to the bank to take out $5,000 of your own money.  The teller asked what it was for.  You're 44 years old and you stood there and made up a couch.
 https://x.com/SimplyBitcoin/status/2137519768697487530
 
@@ -381,7 +381,7 @@ Breaking since 2026-12-28 (10):
 BREAKING: 🇰🇷 SOUTH KOREA’S LARGEST LISTED #BITCOIN HOLDER JUST SOLD EVERY SINGLE BTC IT OWNED  BITMAX JUST DUMPED 551 BTC  THEY ARE SELLING AT GENERATIONAL LOWS  INSANITY 💀
 https://x.com/pete_rizzo_/status/2137758003478532108
 
-@SimplyBitcoin 2026-12-28 20:17 views=5402
+@SimplyBitcoin 2026-12-28 20:17 views=5440
 "I don't think it's nearly as big a problem as it's being made out to be, and I don't think it's imminent."  On the latest episode of Bitcoin Boomers, @LawrenceLepard explains why 
 https://x.com/SimplyBitcoin/status/2137644093174083952
 
@@ -393,7 +393,7 @@ https://x.com/SimplyBitcoin/status/2137631544831574208
 BREAKING: ANOTHER THEFT HITS WORLDS LARGEST EXCHANGE | EP 1662 https://x.com/i/broadcasts/2mdbovOWAqdRlL
 https://x.com/SimplyBitcoin/status/2137606581709574588
 
-@BitcoinMagazine 2026-12-28 17:16 views=50124
+@BitcoinMagazine 2026-12-28 17:16 views=50500
 JUST IN: 🇻🇳 Sacom Crypto Asset Exchange Joint Stock Company (SCEX) has become Vietnam’s first licensed crypto exchange 👀  They are authorized for organizing Bitcoin & crypto asset 
 https://x.com/BitcoinMagazine/status/2137598642877800916
 
@@ -409,7 +409,7 @@ https://x.com/pete_rizzo_/status/2137566410880467147
 JUST IN: 🇺🇸 Public company Strive purchases 94 Bitcoin for $4.6 million! 🚀  They now hold 44,444 BTC 👏
 https://x.com/BitcoinMagazine/status/2137535150670156088
 
-@pete_rizzo_ 2026-12-28 13:04 views=19528
+@pete_rizzo_ 2026-12-28 13:04 views=19682
 BREAKING: $2 BILLION STRIVE JUST BOUGHT OVER 36,800 #BITCOIN IN ONE OF THE BIGGEST CORPORATE BUYING YEARS IN HISTORY  THEY JUST ANNOUNCED THEIR FINAL BUY OF 94 BTC WORTH $4.5 MILLI
 https://x.com/pete_rizzo_/status/2137535038853939562
 

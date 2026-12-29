@@ -1,24 +1,15 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T07:15:04.801Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-29T07:16:09.431Z
 
 Analysis
-Topic
-Next few hours only. One viral Bitcoin claim, two reply items, one Tesla note. No breaking posts in the set.
-Bitcoin
-Rizzo (9,056 views) reports Bhutan's prime minister said live on TV they use Bitcoin for free health care, the environment, and public servant salaries, and calls Bitcoin the new world reserve. Reported, not verified.
-TFTC (1,570 views) reports Mt. Gox wallets moved $1.66 billion in bitcoin, over 99.9% of coins Arkham still tracked to the exchange. Many creditors have waited since the 2014 collapse.
-Livera (1,117 views) reports Trump called the Fed the country's "biggest and most dangerous enemy" and demanded the world's lowest interest rates, and that US net interest has roughly tripled since FY2020.
-Figures are as stated in those posts, not checked here.
-Tesla
-Merritt (72,711 views) reports Tesla will soon put grab bars in all new Cybercabs so entry and exit are easier, especially for older people and people with accessibility needs. Keep this off Bitcoin.
-What lasts
-If the Mt. Gox transfer holds, size and destination are the Bitcoin item for the next hours. The Bhutan line lasts only with a primary source. Fed talk lasts only if policy actually moves.
-What is noise
-Reserve-currency slogans on an unverified quote. Mixing a Cybercab grab bar into Bitcoin. Treating 2014 or FY2020 as today's news.
-Open questions
-Is there a primary clip of the Bhutan remarks, or only Rizzo? Did those coins move, and toward creditors, an exchange, or another wallet? Any Tesla source on grab bars besides Merritt?
+Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
+Bitcoin: None at 8000 views or more since 2026-12-29. @pete_rizzo_ at 7662 views claims South Korea's largest listed Bitcoin holder, Bitmax, sold all 551 BTC and calls it generational lows. Reported, not verified. Under the viral bar. No price or flow is confirmed in the supplied posts.
+Tesla: @Tesla at 424888 views posted: "The closest comparison I have [to FSD] is flying first class." @Tesla at 401228 views is a snowman only. @SawyerMerritt at 30703 views reports over 75 Cybercabs with no steering wheels and pedals in Plano, Texas, outside Tesla's current Robotaxi geofence in Dallas. Same account at 12165 views says FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements. A Sawyer post at 11586 views is Elon on an NYT report that Nvidia is giving SpaceX chip discounts. Not Tesla.
+What lasts: The Plano count and geofence claim, only if the sighting holds. V15.2.1 is a days-long rollout claim, not an hours fact.
+What is noise: The snowman post. The Rizzo alarm and the unverified 551 BTC sale. The SpaceX chip note.
+Open questions: Did that holder sell 551 BTC, and is the seller as described? Are the Plano vehicles confirmed Cybercabs outside the Dallas geofence? When does V15.2.1 actually start, and for whom?
 
 Viral posts:
 Bitcoin viral originals since 2026-12-29, views at least 8000:
