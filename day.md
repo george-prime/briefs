@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-29 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-29T05:30:05.492Z
+Updated: 2026-12-29T05:45:05.583Z
 
 Analysis
 Topic
@@ -25,13 +25,17 @@ Bitcoin viral originals since 2026-12-29, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla 2026-12-28 23:36Z views=333425
+@Tesla 2026-12-28 23:36Z views=343989
 “The closest comparison I have [to FSD] is flying first class”
 https://x.com/Tesla/status/2137694208547066140
 
-@Tesla 2026-12-29 03:06Z views=328730
+@Tesla 2026-12-29 03:06Z views=341480
 ⛄️
 https://x.com/Tesla/status/2137747129817071674
+
+@SawyerMerritt 2026-12-29 05:26Z views=12459
+Over 75 Cybercabs with no steering wheels and pedals spotted tonight in Plano, Texas. This is outside Tesla's current Robotaxi geofence in Dallas. https://t.co/XTHHZ6XJx8
+https://x.com/SawyerMerritt/status/2137782263244841046
 
 Reply candidates since 2026-12-29 (0):
 None.
