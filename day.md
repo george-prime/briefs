@@ -1,15 +1,24 @@
 Day Brief
 Window start: 2026-12-30 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-30T15:15:05.926Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-30T15:16:43.083Z
 
 Analysis
-Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
-Bitcoin: None at 8000 views or more since 2026-12-29. @pete_rizzo_ at 7662 views claims South Korea's largest listed Bitcoin holder, Bitmax, sold all 551 BTC and calls it generational lows. Reported, not verified. Under the viral bar. No price or flow is confirmed in the supplied posts.
-Tesla: @Tesla at 424888 views posted: "The closest comparison I have [to FSD] is flying first class." @Tesla at 401228 views is a snowman only. @SawyerMerritt at 30703 views reports over 75 Cybercabs with no steering wheels and pedals in Plano, Texas, outside Tesla's current Robotaxi geofence in Dallas. Same account at 12165 views says FSD V15.2.1 will start rolling out within the next few days with speed and parking improvements. A Sawyer post at 11586 views is Elon on an NYT report that Nvidia is giving SpaceX chip discounts. Not Tesla.
-What lasts: The Plano count and geofence claim, only if the sighting holds. V15.2.1 is a days-long rollout claim, not an hours fact.
-What is noise: The snowman post. The Rizzo alarm and the unverified 551 BTC sale. The SpaceX chip note.
-Open questions: Did that holder sell 551 BTC, and is the seller as described? Are the Plano vehicles confirmed Cybercabs outside the Dallas geofence? When does V15.2.1 actually start, and for whom?
+Topic
+Next few hours. Bitcoin lead is a Satoshi holdings recount. Policy lead is a Senate Banking seat. Tesla stays separate: a Cybercab delivery tour and reported FSD approvals.
+Bitcoin
+Bitcoin Magazine (93,827 views) says Coinbase director Conor Grogan's open-source count puts Satoshi at 1,116,702 BTC, $1 billion more than originally thought, worth $53.3 billion. Pete Rizzo repeats 1,116,702 BTC, says Coinbase said it, and adds that Satoshi has never sold a sat. Claims, not checked.
+Rizzo also says Democrat James Talarico joined the Senate Banking Committee, voted twice for a strategic BTC reserve in Texas, and now has a direct say on crypto policy. Caitlin Long says she thinks this committee is likely to push for a CBDC, that Warren wants one, and that Trump would veto. Her post is cut off.
+Excellion says more money is printed daily, Bitcoin is not going up, and the system may be fraudulent. A view, not a new figure.
+Tesla
+Sawyer Merritt (1,896,647 views) reports Marques Brownlee toured a personal Cybercab he took delivery of today. A later post quotes him: FSD is really really good, by far the best point-to-point system, it blends in with humans, and you can watch YouTube fullscreen while driving. The quote stops mid-line. Do not extend it.
+Merritt reports FSD (Supervised) approved in the last 48 hours in Sweden, Thailand, Malaysia, and Saudi Arabia. A separate post says the Robotaxi fleet passed 20 million miles fully autonomously, up from 6 million one month ago, over 380,000 miles a day. Personal delivery, supervised approvals, and fleet miles are three claims.
+What lasts
+A published count can be rerun. A committee seat, if confirmed, outlasts the clip. Country approvals, if confirmed, remain approvals. Mileage holds only until the next update.
+What is noise
+JUST IN labels, legend talk, and the cut-off 2027 line. Excellion's fraud sentence. "Almost every day" as a mood. Stars, SDK ads, and a 17-year difficulty note are outside this window.
+Open questions
+What prior total makes this "$1 billion more," and does "Coinbase" mean Grogan or the firm. Is Talarico seated, and is there CBDC text or only Long's expectation. On Tesla, posts do not say the personal Cybercab is in the Robotaxi fleet, or that supervised FSD and "fully autonomously" are the same system.
 
 Viral posts:
 Bitcoin viral originals since 2026-12-30, views at least 8000:
@@ -38,6 +47,10 @@ https://x.com/SawyerMerritt/status/2138080111064736193
 In the last 48 hours, @Tesla FSD (Supervised) has been approved in: • Sweden • Thailand • Malaysia • Saudi Arabia https://t.co/6hOatQvoJJ
 https://x.com/SawyerMerritt/status/2138132681636598196
 
+@DriveTeslaca 2026-12-30 00:39Z views=79778
+First video from @MKBHD inside his new Cybercab https://t.co/F6gwwT6JBW
+https://x.com/DriveTeslaca/status/2138072481214988539
+
 @SawyerMerritt 2026-12-30 00:16Z views=72037
 Tesla's Robotaxi fleet has now driven over 20 million miles fully autonomously, up from 6 million one month ago. The fleet is driving over 380,000 miles per day on average. https://t.co/wABb2al92B
 https://x.com/SawyerMerritt/status/2138066711576469895
@@ -61,6 +74,10 @@ https://x.com/SawyerMerritt/status/2138289964995469730
 @SawyerMerritt 2026-12-30 15:06Z views=9233
 Tesla to now allow Cybercab riders to travel with pets.
 https://x.com/SawyerMerritt/status/2138290657609298149
+
+@DriveTeslaca 2026-12-30 00:07Z views=9050
+Model 3 L hatchback? Yes please @Tesla https://t.co/dMJIt9fQOC
+https://x.com/DriveTeslaca/status/2138064331954933895
 
 Reply candidates since 2026-12-30 (16):
 @Breez_Tech 2026-12-30 14:15 reply_candidate views=262
