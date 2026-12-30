@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-30 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-30T04:30:06.157Z
+Updated: 2026-12-30T04:45:05.999Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -16,25 +16,33 @@ Bitcoin viral originals since 2026-12-30, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-30 00:58Z views=484327
+@SawyerMerritt 2026-12-30 00:58Z views=525124
 Marques Brownlee gives a tour of his personal Tesla Cybercab that he took delivery of today. https://t.co/ni7ZOpV0dA
 https://x.com/SawyerMerritt/status/2138077127685648822
 
-@SawyerMerritt 2026-12-30 01:09Z views=134003
+@SawyerMerritt 2026-12-30 01:09Z views=139093
 Marques Brownlee in his Cybercab: "Tesla’s FSD is really really good. It is by far the best point-to-point full self-driving tech; It does a great job. It blends in with humans kind of impressively. You can watch YouTube fullscreen while you’re driving. It’s great. It’s a
 https://x.com/SawyerMerritt/status/2138080111064736193
 
-@SawyerMerritt 2026-12-30 00:16Z views=53528
+@SawyerMerritt 2026-12-30 00:16Z views=54401
 Tesla's Robotaxi fleet has now driven over 20 million miles fully autonomously, up from 6 million one month ago. The fleet is driving over 380,000 miles per day on average. https://t.co/wABb2al92B
 https://x.com/SawyerMerritt/status/2138066711576469895
 
-@DriveTeslaca 2026-12-30 00:39Z views=17371
+@DriveTeslaca 2026-12-30 00:39Z views=18573
 First video from @MKBHD inside his new Cybercab https://t.co/F6gwwT6JBW
 https://x.com/DriveTeslaca/status/2138072481214988539
 
-@Teslarati 2026-12-30 01:17Z views=14196
+@Teslarati 2026-12-30 01:17Z views=15061
 MKBHD’s new Cybercab: https://t.co/mCvk3IeAYa
 https://x.com/Teslarati/status/2138082066302742948
+
+@SawyerMerritt 2026-12-30 04:29Z views=10210
+Tesla FSD (Supervised) has been approved in Maylasia It feels like we've been getting FSD approval in a new country almost every day lately
+https://x.com/SawyerMerritt/status/2138130329919508541
+
+@DriveTeslaca 2026-12-29 23:06Z views=8033
+Here’s a Canadian spec Geely E5 in Rainforest Green and a white interior. No Canadian pricing has been announced yet. 🇨🇦 How much would you pay? 📸: Geely Scarborough https://t.co/9hV5UzJJcu
+https://x.com/DriveTeslaca/status/2138049127514865702
 
 Reply candidates since 2026-12-30 (0):
 None.
