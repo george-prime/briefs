@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-30 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-30T00:30:07.717Z
+Updated: 2026-12-30T00:45:06.101Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -16,7 +16,7 @@ Bitcoin viral originals since 2026-12-30, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-30 00:16Z views=11366
+@SawyerMerritt 2026-12-30 00:16Z views=18184
 Tesla's Robotaxi fleet has now driven over 20 million miles fully autonomously, up from 6 million one month ago. The fleet is driving over 380,000 miles per day on average. https://t.co/wABb2al92B
 https://x.com/SawyerMerritt/status/2138066711576469895
 
