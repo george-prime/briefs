@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-30 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-30T07:15:05.415Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2026-12-30T07:17:04.666Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -45,14 +45,6 @@ https://x.com/SawyerMerritt/status/2138132681636598196
 @SawyerMerritt 2026-12-30 04:29Z views=32885
 Tesla FSD (Supervised) has been approved in Maylasia It feels like we've been getting FSD approval in a new country almost every day lately
 https://x.com/SawyerMerritt/status/2138130329919508541
-
-@Teslarati 2026-12-30 01:17Z views=22761
-MKBHD’s new Cybercab: https://t.co/mCvk3IeAYa
-https://x.com/Teslarati/status/2138082066302742948
-
-@Teslarati 2026-12-30 01:43Z views=10771
-Something just struck me about the Starlink commercial on TV… Why does the truck have an engine noise? 🤔
-https://x.com/Teslarati/status/2138088546062024974
 
 Reply candidates since 2026-12-30 (2):
 @stephanlivera 2026-12-30 05:32 reply_candidate views=1281
