@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-30 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-30T06:15:05.632Z
+Updated: 2026-12-30T06:30:05.882Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -13,58 +13,88 @@ Open questions: Did that holder sell 551 BTC, and is the seller as described? Ar
 
 Viral posts:
 Bitcoin viral originals since 2026-12-30, views at least 8000:
-@BitcoinMagazine 2026-12-30 04:13 views=22540
+@Excellion 2026-12-30 03:09 views=31146
+They’re printing more and more money every day.   Bitcoin isn’t going up.  It’s possible that we are in a completely fraudulent system.
+https://x.com/Excellion/status/2138110265204060248
+
+@BitcoinMagazine 2026-12-30 04:13 views=25650
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth $53.3 billion.
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-30 00:58Z views=776132
+@SawyerMerritt 2026-12-30 00:58Z views=815839
 Marques Brownlee gives a tour of his personal Tesla Cybercab that he took delivery of today. https://t.co/ni7ZOpV0dA
 https://x.com/SawyerMerritt/status/2138077127685648822
 
-@SawyerMerritt 2026-12-30 01:09Z views=161154
+@SawyerMerritt 2026-12-30 01:09Z views=163842
 Marques Brownlee in his Cybercab: "Tesla’s FSD is really really good. It is by far the best point-to-point full self-driving tech; It does a great job. It blends in with humans kind of impressively. You can watch YouTube fullscreen while you’re driving. It’s great. It’s a
 https://x.com/SawyerMerritt/status/2138080111064736193
 
-@SawyerMerritt 2026-12-30 00:16Z views=58224
+@SawyerMerritt 2026-12-30 00:16Z views=58737
 Tesla's Robotaxi fleet has now driven over 20 million miles fully autonomously, up from 6 million one month ago. The fleet is driving over 380,000 miles per day on average. https://t.co/wABb2al92B
 https://x.com/SawyerMerritt/status/2138066711576469895
 
-@SawyerMerritt 2026-12-30 04:38Z views=36338
+@SawyerMerritt 2026-12-30 04:38Z views=39716
 In the last 48 hours, @Tesla FSD (Supervised) has been approved in: • Sweden • Thailand • Malaysia • Saudi Arabia https://t.co/6hOatQvoJJ
 https://x.com/SawyerMerritt/status/2138132681636598196
 
-@SawyerMerritt 2026-12-30 04:29Z views=26570
+@SawyerMerritt 2026-12-30 04:29Z views=28328
 Tesla FSD (Supervised) has been approved in Maylasia It feels like we've been getting FSD approval in a new country almost every day lately
 https://x.com/SawyerMerritt/status/2138130329919508541
 
-@DriveTeslaca 2026-12-30 00:39Z views=22643
+@DriveTeslaca 2026-12-30 00:39Z views=23318
 First video from @MKBHD inside his new Cybercab https://t.co/F6gwwT6JBW
 https://x.com/DriveTeslaca/status/2138072481214988539
 
-@Teslarati 2026-12-30 01:17Z views=19649
+@Teslarati 2026-12-30 01:17Z views=20331
 MKBHD’s new Cybercab: https://t.co/mCvk3IeAYa
 https://x.com/Teslarati/status/2138082066302742948
 
-@Teslarati 2026-12-30 01:43Z views=9426
+@Teslarati 2026-12-30 01:43Z views=9785
 Something just struck me about the Starlink commercial on TV… Why does the truck have an engine noise? 🤔
 https://x.com/Teslarati/status/2138088546062024974
 
-@DriveTeslaca 2026-12-29 23:06Z views=8875
+@DriveTeslaca 2026-12-29 23:06Z views=8988
 Here’s a Canadian spec Geely E5 in Rainforest Green and a white interior. No Canadian pricing has been announced yet. 🇨🇦 How much would you pay? 📸: Geely Scarborough https://t.co/9hV5UzJJcu
 https://x.com/DriveTeslaca/status/2138049127514865702
 
 Reply candidates since 2026-12-30 (1):
-@BitcoinMagazine 2026-12-30 04:13 reply_candidate views=22812
+@BitcoinMagazine 2026-12-30 04:13 reply_candidate views=25650
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
-Highlights since 2026-12-30, every original at 8000 views or more (1):
-@BitcoinMagazine 2026-12-30 04:13 views=22812
+Highlights since 2026-12-30, every original at 8000 views or more (2):
+@BitcoinMagazine 2026-12-30 04:13 views=25650
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
+
+@Excellion 2026-12-30 03:09 views=31146
+They’re printing more and more money every day.   Bitcoin isn’t going up.  It’s possible that we are in a completely fraudulent system.
+https://x.com/Excellion/status/2138110265204060248
 
 Breaking since 2026-12-30 (1):
-@BitcoinMagazine 2026-12-30 04:13 views=22812
+@BitcoinMagazine 2026-12-30 04:13 views=25650
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
+
+Viral hooks detected:
+
+1. Ein oder zwei Zeilen, Frage am Ende
+Beispiel: https://x.com/100xdump/status/2130302169031254131
+Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
+Wie es funktioniert: Eine Behauptung, dann eine Frage mit zwei Seiten. Keine Liste, kein Bild, kein Link. Der Leser muss sich entscheiden.
+
+2. Foto, Text nur als Rahmen
+Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
+Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https:
+Wie es funktioniert: Das Bild trägt den Post. Der Text nennt nur, was man sehen soll.
+
+3. Mehrere Zeilen, konkrete Frage
+Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
+Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
+Wie es funktioniert: Erst die Lage, dann die Frage. Keine Liste, keine Medien. Am Ende werden ein paar Accounts angesprochen.
+
+4. Kurzer Satz über einem Quote
+Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
+Text: Buy/Work to get Bitcoin
+Wie es funktioniert: Eine Zeile eigene Meinung. Der zitierte Post liefert den Kontext.
