@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-30 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-30T08:15:03.460Z
+Updated: 2026-12-30T08:30:05.527Z
 
 Analysis
 Topic: Next hours. No Bitcoin viral originals, no highlights, no reply candidates. Tesla side is FSD posts and a Cybercab sighting claim.
@@ -13,7 +13,7 @@ Open questions: Did that holder sell 551 BTC, and is the seller as described? Ar
 
 Viral posts:
 Bitcoin viral originals since 2026-12-30, views at least 8000:
-@BitcoinMagazine 2026-12-30 04:13 views=43613
+@BitcoinMagazine 2026-12-30 04:13 views=45909
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth $53.3 billion.
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
@@ -26,23 +26,57 @@ JUST IN: 🇺🇸 PRO-#BITCOIN DEMOCRAT JAMES TALARICO JUST OFFICIALLY JOINED TH
 https://x.com/pete_rizzo_/status/2138096484121743398
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-30 00:58Z views=1128311
+Marques Brownlee gives a tour of his personal Tesla Cybercab that he took delivery of today. https://t.co/ni7ZOpV0dA
+https://x.com/SawyerMerritt/status/2138077127685648822
+
+@SawyerMerritt 2026-12-30 01:09Z views=182747
+Marques Brownlee in his Cybercab: "Tesla’s FSD is really really good. It is by far the best point-to-point full self-driving tech; It does a great job. It blends in with humans kind of impressively. You can watch YouTube fullscreen while you’re driving. It’s great. It’s a
+https://x.com/SawyerMerritt/status/2138080111064736193
+
+@SawyerMerritt 2026-12-30 00:16Z views=62776
+Tesla's Robotaxi fleet has now driven over 20 million miles fully autonomously, up from 6 million one month ago. The fleet is driving over 380,000 miles per day on average. https://t.co/wABb2al92B
+https://x.com/SawyerMerritt/status/2138066711576469895
+
+@SawyerMerritt 2026-12-30 04:38Z views=58877
+In the last 48 hours, @Tesla FSD (Supervised) has been approved in: • Sweden • Thailand • Malaysia • Saudi Arabia https://t.co/6hOatQvoJJ
+https://x.com/SawyerMerritt/status/2138132681636598196
+
+@SawyerMerritt 2026-12-30 04:29Z views=39496
+Tesla FSD (Supervised) has been approved in Maylasia It feels like we've been getting FSD approval in a new country almost every day lately
+https://x.com/SawyerMerritt/status/2138130329919508541
+
+@DriveTeslaca 2026-12-30 00:39Z views=27762
+First video from @MKBHD inside his new Cybercab https://t.co/F6gwwT6JBW
+https://x.com/DriveTeslaca/status/2138072481214988539
+
+@Teslarati 2026-12-30 01:17Z views=26156
+MKBHD’s new Cybercab: https://t.co/mCvk3IeAYa
+https://x.com/Teslarati/status/2138082066302742948
+
+@Teslarati 2026-12-30 01:43Z views=12043
+Something just struck me about the Starlink commercial on TV… Why does the truck have an engine noise? 🤔
+https://x.com/Teslarati/status/2138088546062024974
+
+@DriveTeslaca 2026-12-29 23:06Z views=9581
+Here’s a Canadian spec Geely E5 in Rainforest Green and a white interior. No Canadian pricing has been announced yet. 🇨🇦 How much would you pay? 📸: Geely Scarborough https://t.co/9hV5UzJJcu
+https://x.com/DriveTeslaca/status/2138049127514865702
 
 Reply candidates since 2026-12-30 (3):
-@stephanlivera 2026-12-30 06:38 reply_candidate views=1150
+@stephanlivera 2026-12-30 06:38 reply_candidate views=1212
 You should not treat your Bitcoin exchange like a bank - with @paoloardoino
 https://x.com/stephanlivera/status/2138162918449614928
 
-@stephanlivera 2026-12-30 05:32 reply_candidate views=1586
+@stephanlivera 2026-12-30 05:32 reply_candidate views=1640
 US M2 has nearly tripled since 2009 and has no fixed limit.  Bitcoin's supply grew just 0.8% over the past year, and new issuance keeps halving until it reaches 21 million.  If you
 https://x.com/stephanlivera/status/2138146275946307710
 
-@BitcoinMagazine 2026-12-30 04:13 reply_candidate views=43613
+@BitcoinMagazine 2026-12-30 04:13 reply_candidate views=45909
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
 Highlights since 2026-12-30, every original at 8000 views or more (3):
-@BitcoinMagazine 2026-12-30 04:13 views=43613
+@BitcoinMagazine 2026-12-30 04:13 views=45909
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
@@ -55,7 +89,7 @@ JUST IN: 🇺🇸 PRO-#BITCOIN DEMOCRAT JAMES TALARICO JUST OFFICIALLY JOINED TH
 https://x.com/pete_rizzo_/status/2138096484121743398
 
 Breaking since 2026-12-30 (2):
-@BitcoinMagazine 2026-12-30 04:13 views=43613
+@BitcoinMagazine 2026-12-30 04:13 views=45909
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
