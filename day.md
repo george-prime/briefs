@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-30 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-30T15:30:03.387Z
+Updated: 2026-12-30T15:45:06.534Z
 
 Analysis
 Topic
@@ -22,7 +22,7 @@ What prior total makes this "$1 billion more," and does "Coinbase" mean Grogan o
 
 Viral posts:
 Bitcoin viral originals since 2026-12-30, views at least 8000:
-@BitcoinMagazine 2026-12-30 04:13 views=95142
+@BitcoinMagazine 2026-12-30 04:13 views=95927
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth $53.3 billion.
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
@@ -30,88 +30,158 @@ https://x.com/BitcoinMagazine/status/2138126335352373539
 They’re printing more and more money every day.   Bitcoin isn’t going up.  It’s possible that we are in a completely fraudulent system.
 https://x.com/Excellion/status/2138110265204060248
 
+@Strategy 2026-12-30 15:13 views=19221
+In 2026, we became the largest institutional $BTC holder. $MSTR
+https://x.com/Strategy/status/2138292406802076023
+
 @pete_rizzo_ 2026-12-30 02:15 views=10152
 JUST IN: 🇺🇸 PRO-#BITCOIN DEMOCRAT JAMES TALARICO JUST OFFICIALLY JOINED THE SENATE BANKING COMMITTEE  HE VOTED TWICE FOR A STRATEGIC BTC RESERVE IN TEXAS  NOW HE GETS A DIRECT SAY ON CRYPTO POLICY  2027 –– THE YEAR BTC G
 https://x.com/pete_rizzo_/status/2138096484121743398
 
-@CaitlinLong_ 2026-12-30 14:11 views=8084
+@CaitlinLong_ 2026-12-30 14:11 views=9038
 THE MORE I THINK ABOUT THIS, the more I believe this Senate Banking Committee is likely to push for a #CBDC. Warren is already on record that she wants one. Trump would veto, but if a Dem wins the White House in 2028 the
 https://x.com/CaitlinLong_/status/2138276760873840738
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-None.
+@SawyerMerritt 2026-12-30 00:58Z views=1956306
+Marques Brownlee gives a tour of his personal Tesla Cybercab that he took delivery of today. https://t.co/ni7ZOpV0dA
+https://x.com/SawyerMerritt/status/2138077127685648822
 
-Reply candidates since 2026-12-30 (16):
-@Breez_Tech 2026-12-30 14:15 reply_candidate views=298
+@SawyerMerritt 2026-12-30 01:09Z views=228327
+Marques Brownlee in his Cybercab: "Tesla’s FSD is really really good. It is by far the best point-to-point full self-driving tech; It does a great job. It blends in with humans kind of impressively. You can watch YouTube fullscreen while you’re driving. It’s great. It’s a
+https://x.com/SawyerMerritt/status/2138080111064736193
+
+@SawyerMerritt 2026-12-30 04:38Z views=103069
+In the last 48 hours, @Tesla FSD (Supervised) has been approved in: • Sweden • Thailand • Malaysia • Saudi Arabia https://t.co/6hOatQvoJJ
+https://x.com/SawyerMerritt/status/2138132681636598196
+
+@DriveTeslaca 2026-12-30 00:39Z views=82643
+First video from @MKBHD inside his new Cybercab https://t.co/F6gwwT6JBW
+https://x.com/DriveTeslaca/status/2138072481214988539
+
+@SawyerMerritt 2026-12-30 00:16Z views=72609
+Tesla's Robotaxi fleet has now driven over 20 million miles fully autonomously, up from 6 million one month ago. The fleet is driving over 380,000 miles per day on average. https://t.co/wABb2al92B
+https://x.com/SawyerMerritt/status/2138066711576469895
+
+@SawyerMerritt 2026-12-30 04:29Z views=64334
+Tesla FSD (Supervised) has been approved in Maylasia It feels like we've been getting FSD approval in a new country almost every day lately
+https://x.com/SawyerMerritt/status/2138130329919508541
+
+@Teslarati 2026-12-30 01:17Z views=39868
+MKBHD’s new Cybercab: https://t.co/mCvk3IeAYa
+https://x.com/Teslarati/status/2138082066302742948
+
+@SawyerMerritt 2026-12-30 15:06Z views=23971
+Tesla to now allow Cybercab riders to travel with pets.
+https://x.com/SawyerMerritt/status/2138290657609298149
+
+@SawyerMerritt 2026-12-30 15:03Z views=21136
+For the first time ever, Tesla’s Giga Shanghai factory in China has produced 1 million vehicles in a single calendar year. This is the factory’s 1 millionth vehicle of 2026, marking its highest annual production volume ever. https://t.co/cVezbA0UW4
+https://x.com/SawyerMerritt/status/2138289964995469730
+
+@Teslarati 2026-12-30 01:43Z views=17810
+Something just struck me about the Starlink commercial on TV… Why does the truck have an engine noise? 🤔
+https://x.com/Teslarati/status/2138088546062024974
+
+@DriveTeslaca 2026-12-30 00:07Z views=9342
+Model 3 L hatchback? Yes please @Tesla https://t.co/dMJIt9fQOC
+https://x.com/DriveTeslaca/status/2138064331954933895
+
+@Teslarati 2026-12-30 11:50Z views=8399
+🚨 In the past 24 hours, Tesla Full Self-Driving has been approved in: • Sweden • Saudi Arabia • Malaysia • Thailand
+https://x.com/Teslarati/status/2138241328312189131
+
+@Teslarati 2026-12-30 11:07Z views=8349
+“What I do object to is any system that establishes a lords and peasants class structure…”
+https://x.com/Teslarati/status/2138230411545460775
+
+@Teslarati 2026-12-30 11:07Z views=8025
+Tesla has announced that Giga Shanghai has produced its 1 millionth vehicle of 2026:
+https://x.com/Teslarati/status/2138230531187962184
+
+Reply candidates since 2026-12-30 (18):
+@StratumV2 2026-12-30 15:19 reply_candidate views=313
+Molepool, a solo mining pool, just added Stratum V2 support! ⛏️
+https://x.com/StratumV2/status/2138293891086627303
+
+@Strategy 2026-12-30 15:13 reply_candidate views=19221
+In 2026, we became the largest institutional $BTC holder. $MSTR
+https://x.com/Strategy/status/2138292406802076023
+
+@Breez_Tech 2026-12-30 14:15 reply_candidate views=365
 The Breez SDK ⚡️  Everything a builder needs to bring instant bitcoin and stablecoins to any app or service.  Join 200+ teams already building with Breez: https://breez.technology/
 https://x.com/Breez_Tech/status/2138277679514198142
 
-@CaitlinLong_ 2026-12-30 14:11 reply_candidate views=8084
+@CaitlinLong_ 2026-12-30 14:11 reply_candidate views=9038
 THE MORE I THINK ABOUT THIS, the more I believe this Senate Banking Committee is likely to push for a #CBDC. Warren is already on record that she wants one. Trump would veto, but i
 https://x.com/CaitlinLong_/status/2138276760873840738
 
-@callebtc 2026-12-30 13:50 reply_candidate views=3756
+@callebtc 2026-12-30 13:50 reply_candidate views=4094
 ‼️ HUGE ACHIEVEMENT UNLOCKED: fully offline ecash payments!  We're bringing fully offline Bitcoin payments to bitchat, powered by Cashu. Coming soon.  Cashu already supports semi-o
 https://x.com/callebtc/status/2138271584540315744
 
-@compass_mining 2026-12-30 13:35 reply_candidate views=479
+@compass_mining 2026-12-30 13:35 reply_candidate views=495
 Happy Hump Day, miners! ⛏️  One last check before 2027: Which rig on your rack earns the most after power costs? It might not be the one with the highest hashrate.  Start there whe
 https://x.com/compass_mining/status/2138267837349179697
 
-@lopp 2026-12-30 13:27 reply_candidate views=4632
+@lopp 2026-12-30 13:27 reply_candidate views=4871
 Full validation sync of bloodmoney commit hash 79f6eb1... took 12 hours 52 minutes to sync to block 980,000 on my benchmark machine.
 https://x.com/lopp/status/2138265759302250505
 
-@relai_app 2026-12-30 13:15 reply_candidate views=561
+@relai_app 2026-12-30 13:15 reply_candidate views=613
 Ist der Schweizer Franken überhaupt sicher und kann Bitcoin für die Mehrheit der Menschen da draussen eine Alternative sein, wenn er regelmässig über 50 % an Fiat-Wert verliert?  D
 https://x.com/relai_app/status/2138262578057159038
 
-@CashuBTC 2026-12-30 13:11 reply_candidate views=462
+@CashuBTC 2026-12-30 13:11 reply_candidate views=476
 🌟 Official update: Coco just hit 100 GitHub stars!   The CDK team will have to manage without Egge for now.  Coco operations continue normally!
 https://x.com/CashuBTC/status/2138261799816634540
 
-@giacomozucco 2026-12-30 13:04 reply_candidate views=2899
+@giacomozucco 2026-12-30 13:04 reply_candidate views=3219
 Tldr removing all the obfuscation: secp256k1 still has 128 bits of security, as always, total nothingburger.
 https://x.com/giacomozucco/status/2138259934370222303
 
-@BTCPrague 2026-12-30 11:00 reply_candidate views=671
+@BTCPrague 2026-12-30 11:00 reply_candidate views=678
 17 years ago today, Bitcoin's mining difficulty went up for the first time.  The network had grown, so the protocol asked for more work.  Automatically. Same as today. 🧡
 https://x.com/BTCPrague/status/2138228849032782320
 
-@CashuBTC 2026-12-30 10:36 reply_candidate views=1149
+@CashuBTC 2026-12-30 10:36 reply_candidate views=1165
 Knowledge graph of the Cashu ecosystem 🌎 🥜
 https://x.com/CashuBTC/status/2138222756781318288
 
-@callebtc 2026-12-30 10:29 reply_candidate views=2474
+@callebtc 2026-12-30 10:29 reply_candidate views=2534
 send bitcoin in a text message
 https://x.com/callebtc/status/2138221051729350960
 
-@BitBoxSwiss 2026-12-30 09:46 reply_candidate views=3164
+@BitBoxSwiss 2026-12-30 09:46 reply_candidate views=3211
 Here's a compilation of the best of our blog this year 🧵  1/ Don't trust the security of your smartphone. It already holds your logins and your 2FA codes.  https://blog.bitbox.swis
 https://x.com/BitBoxSwiss/status/2138210123156017318
 
-@giacomozucco 2026-12-30 08:31 reply_candidate views=6669
+@giacomozucco 2026-12-30 08:31 reply_candidate views=6855
 I think the US government *will* eventually attack Bitcoin, due to exogenous economic incentives (killing competition, which is the main business model for governments).  But I agr
 https://x.com/giacomozucco/status/2138191145473556773
 
-@stephanlivera 2026-12-30 06:38 reply_candidate views=2184
+@stephanlivera 2026-12-30 06:38 reply_candidate views=2207
 You should not treat your Bitcoin exchange like a bank - with @paoloardoino
 https://x.com/stephanlivera/status/2138162918449614928
 
-@stephanlivera 2026-12-30 05:32 reply_candidate views=3561
+@stephanlivera 2026-12-30 05:32 reply_candidate views=3627
 US M2 has nearly tripled since 2009 and has no fixed limit.  Bitcoin's supply grew just 0.8% over the past year, and new issuance keeps halving until it reaches 21 million.  If you
 https://x.com/stephanlivera/status/2138146275946307710
 
-@BitcoinMagazine 2026-12-30 04:13 reply_candidate views=95142
+@BitcoinMagazine 2026-12-30 04:13 reply_candidate views=95927
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
-Highlights since 2026-12-30, every original at 8000 views or more (4):
-@CaitlinLong_ 2026-12-30 14:11 views=8084
+Highlights since 2026-12-30, every original at 8000 views or more (5):
+@Strategy 2026-12-30 15:13 views=19221
+In 2026, we became the largest institutional $BTC holder. $MSTR
+https://x.com/Strategy/status/2138292406802076023
+
+@CaitlinLong_ 2026-12-30 14:11 views=9038
 THE MORE I THINK ABOUT THIS, the more I believe this Senate Banking Committee is likely to push for a #CBDC. Warren is already on record that she wants one. Trump would veto, but i
 https://x.com/CaitlinLong_/status/2138276760873840738
 
-@BitcoinMagazine 2026-12-30 04:13 views=95142
+@BitcoinMagazine 2026-12-30 04:13 views=95927
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
@@ -128,7 +198,7 @@ Breaking since 2026-12-30 (3):
 JUST IN: COINBASE JUST SAID SATOSHI NAKAMOTO MAY OWN $1 BILLION MORE #BITCOIN THAN ANYONE THOUGHT  HE NOW HOLDS 1,116,702 BTC AND HAS NEVER SOLD A SINGLE SAT  ABSOLUTE LEGEND 🔥
 https://x.com/pete_rizzo_/status/2138231483907383657
 
-@BitcoinMagazine 2026-12-30 04:13 views=95142
+@BitcoinMagazine 2026-12-30 04:13 views=95927
 JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀  His new open-source count puts it at 1,116,702 BTC worth 
 https://x.com/BitcoinMagazine/status/2138126335352373539
 
