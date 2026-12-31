@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-31 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-31T01:45:06.075Z
+Updated: 2026-12-31T02:00:06.637Z
 
 Analysis
 Topic
@@ -25,15 +25,15 @@ Bitcoin viral originals since 2026-12-31, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-31 00:11Z views=39813
+@SawyerMerritt 2026-12-31 00:11Z views=42357
 Tesla has released 8 FSD V15 updates just this month. The team is cookin! https://t.co/DVFDuwZaCZ
 https://x.com/SawyerMerritt/status/2138427798847173018
 
-@SawyerMerritt 2026-12-31 00:00Z views=34725
+@SawyerMerritt 2026-12-31 00:00Z views=36516
 Tesla FSD V15.2.1 is now starting to roll out. Downloading now on my Model Y. This version comes with speed and parking improvements. https://t.co/uwOx23bud9
 https://x.com/SawyerMerritt/status/2138425087435079829
 
-@SawyerMerritt 2026-12-31 01:35Z views=8846
+@SawyerMerritt 2026-12-31 01:35Z views=15413
 98-year old Grandma experiencing @Tesla FSD for the first time (V15 with Reality View): "God, that is fabulous. You could go to sleep haha." https://t.co/58VZz0ErCH
 https://x.com/SawyerMerritt/status/2138449035803447564
 
