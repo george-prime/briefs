@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-31 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-31T12:30:05.726Z
+Updated: 2026-12-31T12:45:05.059Z
 
 Analysis
 Topic
@@ -31,64 +31,52 @@ The workers of Hashstone are (in some vague order)  @reardencode  @evoskuil  @fr
 https://x.com/jamesob/status/2138430343497539992
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-31 02:28Z views=275336
+@SawyerMerritt 2026-12-31 02:28Z views=278191
 David Sachs says the @Tesla Cybercab was the best new tech in 2026: "I think people are sleeping on the Cybercab. The product has reached a point where it's amazing now. They just did a rollout of it in Miami and people went nuts for it." https://t.co/t6ZMUxlJeY
 https://x.com/SawyerMerritt/status/2138462208028004575
 
-@SawyerMerritt 2026-12-31 00:11Z views=78376
+@SawyerMerritt 2026-12-31 00:11Z views=78969
 Tesla has released 8 FSD V15 updates just this month. The team is cookin! https://t.co/DVFDuwZaCZ
 https://x.com/SawyerMerritt/status/2138427798847173018
 
-@SawyerMerritt 2026-12-31 02:24Z views=72795
+@SawyerMerritt 2026-12-31 02:24Z views=73400
 Here's my first 24-minute drive on @Tesla FSD V15.2.1 tonight. I go over some of the updated parking and speed stuff. https://t.co/deKWbnwEtu
 https://x.com/SawyerMerritt/status/2138461272689480184
 
-@SawyerMerritt 2026-12-31 01:35Z views=64043
+@SawyerMerritt 2026-12-31 01:35Z views=64788
 98-year old Grandma experiencing @Tesla FSD for the first time (V15 with Reality View): "God, that is fabulous. You could go to sleep haha." https://t.co/58VZz0ErCH
 https://x.com/SawyerMerritt/status/2138449035803447564
 
-@SawyerMerritt 2026-12-31 00:00Z views=54783
+@SawyerMerritt 2026-12-31 00:00Z views=54958
 Tesla FSD V15.2.1 is now starting to roll out. Downloading now on my Model Y. This version comes with speed and parking improvements. https://t.co/uwOx23bud9
 https://x.com/SawyerMerritt/status/2138425087435079829
 
-@Teslarati 2026-12-31 01:37Z views=15199
-Tesla is a trillion dollar company that grinds like a startup that’s begging investors for money ✅ Rolled out the most revolutionary update to parking while on FSD on Christmas night ✅ One day before NYE, Tesla pushed its NINTH, yes, NINTH FSD update of the month
-https://x.com/Teslarati/status/2138449510493770228
-
-@Teslarati 2026-12-31 01:39Z views=10540
-Tesla Gigafactory Texas on FSD Reality View https://t.co/xhd9DhB9ed
-https://x.com/Teslarati/status/2138449830825623784
-
-@Teslarati 2026-12-31 01:14Z views=8373
-Tesla FSD v15.2.1 downloaded! Testing tomorrow…a little under the weather this evening 🤒 https://t.co/QQJ42pGYip
-https://x.com/Teslarati/status/2138443652112269415
-
 Reply candidates since 2026-12-31 (7):
-@giacomozucco 2026-12-31 12:01 reply_candidate views=977
+@giacomozucco 2026-12-31 12:01 reply_candidate views=1401
 This is still the best proposal.  Bikeshadding is Bitcoin's superpower, defending it from hostile takeovers, rushed mistakes, psychosis-driven development, political corruption, de
 https://x.com/giacomozucco/status/2138606353430004140
 
-@SimplyBitcoin 2026-12-31 11:00 reply_candidate views=2214
+@SimplyBitcoin 2026-12-31 11:00 reply_candidate views=2377
 BITCOIN DECLARES WAR ON FIAT
 https://x.com/SimplyBitcoin/status/2138591025933214023
 
-@getAlby 2026-12-31 09:40 reply_candidate views=445
+@getAlby 2026-12-31 09:40 reply_candidate views=461
 Goldfish turns Piggy!   Great work by the Lightning Piggy community. 🙌
 https://x.com/getAlby/status/2138570923511066746
 
-@BTCPrague 2026-12-31 08:27 reply_candidate views=635
+@BTCPrague 2026-12-31 08:27 reply_candidate views=656
 Bitcoin's story is mostly written by people you've never heard of.  Thanks for being one of them. 🧡
 https://x.com/BTCPrague/status/2138552516883165523
 
-@SimplyBitcoin 2026-12-31 08:03 reply_candidate views=2672
+@SimplyBitcoin 2026-12-31 08:03 reply_candidate views=2728
 The quantum computer that was going to kill it is still on backorder.
 https://x.com/SimplyBitcoin/status/2138546550292849041
 
-@Blockstream 2026-12-31 06:37 reply_candidate views=2519
+@Blockstream 2026-12-31 06:37 reply_candidate views=2561
 Bitcoin's security already rests on a secure hash function. It powers mining, links every block to the last and sits behind your addresses. @kudinov_mikhail of @blksresearch on why
 https://x.com/Blockstream/status/2138524899069321340
 
-@Blockstream 2026-12-31 06:24 reply_candidate views=2518
+@Blockstream 2026-12-31 06:24 reply_candidate views=2584
 Standard in the Blockstream app.
 https://x.com/Blockstream/status/2138521685796221171
 
