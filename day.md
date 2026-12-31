@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-31 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-31T06:00:06.913Z
+Updated: 2026-12-31T06:15:05.643Z
 
 Analysis
 Topic
@@ -22,38 +22,42 @@ What prior total makes this "$1 billion more," and does "Coinbase" mean Grogan o
 
 Viral posts:
 Bitcoin viral originals since 2026-12-31, views at least 8000:
-None.
+@jamesob 2026-12-31 00:21 views=12223
+The workers of Hashstone are (in some vague order)  @reardencode  @evoskuil  @francispouliot_  @dario_nakamoto  @giacomozucco  @jonatack  @brian_trollz  @Rob1Ham  @zkchesterton  J A @hugomofn  @andrew_s_toth  @Fundamenta
+https://x.com/jamesob/status/2138430343497539992
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-31 02:28Z views=183752
+@SawyerMerritt 2026-12-31 02:28Z views=189938
 David Sachs says the @Tesla Cybercab was the best new tech in 2026: "I think people are sleeping on the Cybercab. The product has reached a point where it's amazing now. They just did a rollout of it in Miami and people went nuts for it." https://t.co/t6ZMUxlJeY
 https://x.com/SawyerMerritt/status/2138462208028004575
 
-@SawyerMerritt 2026-12-31 00:11Z views=64258
+@SawyerMerritt 2026-12-31 00:11Z views=64949
 Tesla has released 8 FSD V15 updates just this month. The team is cookin! https://t.co/DVFDuwZaCZ
 https://x.com/SawyerMerritt/status/2138427798847173018
 
-@SawyerMerritt 2026-12-31 02:24Z views=57293
+@SawyerMerritt 2026-12-31 02:24Z views=58392
 Here's my first 24-minute drive on @Tesla FSD V15.2.1 tonight. I go over some of the updated parking and speed stuff. https://t.co/deKWbnwEtu
 https://x.com/SawyerMerritt/status/2138461272689480184
 
-@SawyerMerritt 2026-12-31 00:00Z views=48856
+@SawyerMerritt 2026-12-31 00:00Z views=49163
 Tesla FSD V15.2.1 is now starting to roll out. Downloading now on my Model Y. This version comes with speed and parking improvements. https://t.co/uwOx23bud9
 https://x.com/SawyerMerritt/status/2138425087435079829
 
-@SawyerMerritt 2026-12-31 01:35Z views=47443
+@SawyerMerritt 2026-12-31 01:35Z views=48193
 98-year old Grandma experiencing @Tesla FSD for the first time (V15 with Reality View): "God, that is fabulous. You could go to sleep haha." https://t.co/58VZz0ErCH
 https://x.com/SawyerMerritt/status/2138449035803447564
 
-@Teslarati 2026-12-31 01:37Z views=9189
+@Teslarati 2026-12-31 01:37Z views=9466
 Tesla is a trillion dollar company that grinds like a startup that’s begging investors for money ✅ Rolled out the most revolutionary update to parking while on FSD on Christmas night ✅ One day before NYE, Tesla pushed its NINTH, yes, NINTH FSD update of the month
 https://x.com/Teslarati/status/2138449510493770228
 
 Reply candidates since 2026-12-31 (0):
 None.
 
-Highlights since 2026-12-31, every original at 8000 views or more (0):
-None.
+Highlights since 2026-12-31, every original at 8000 views or more (1):
+@jamesob 2026-12-31 00:21 views=12223
+The workers of Hashstone are (in some vague order)  @reardencode  @evoskuil  @francispouliot_  @dario_nakamoto  @giacomozucco  @jonatack  @brian_trollz  @Rob1Ham  @zkchesterton  J 
+https://x.com/jamesob/status/2138430343497539992
 
 Breaking since 2026-12-31 (0):
 None.
