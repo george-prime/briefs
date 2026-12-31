@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-31 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-31T03:45:06.360Z
+Updated: 2026-12-31T04:00:05.832Z
 
 Analysis
 Topic
@@ -25,23 +25,23 @@ Bitcoin viral originals since 2026-12-31, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-31 00:11Z views=55073
-Tesla has released 8 FSD V15 updates just this month. The team is cookin! https://t.co/DVFDuwZaCZ
-https://x.com/SawyerMerritt/status/2138427798847173018
-
-@SawyerMerritt 2026-12-31 00:00Z views=44332
-Tesla FSD V15.2.1 is now starting to roll out. Downloading now on my Model Y. This version comes with speed and parking improvements. https://t.co/uwOx23bud9
-https://x.com/SawyerMerritt/status/2138425087435079829
-
-@SawyerMerritt 2026-12-31 02:28Z views=39750
+@SawyerMerritt 2026-12-31 02:28Z views=81599
 David Sachs says the @Tesla Cybercab was the best new tech in 2026: "I think people are sleeping on the Cybercab. The product has reached a point where it's amazing now. They just did a rollout of it in Miami and people went nuts for it." https://t.co/t6ZMUxlJeY
 https://x.com/SawyerMerritt/status/2138462208028004575
 
-@SawyerMerritt 2026-12-31 01:35Z views=36476
+@SawyerMerritt 2026-12-31 00:11Z views=56481
+Tesla has released 8 FSD V15 updates just this month. The team is cookin! https://t.co/DVFDuwZaCZ
+https://x.com/SawyerMerritt/status/2138427798847173018
+
+@SawyerMerritt 2026-12-31 00:00Z views=45023
+Tesla FSD V15.2.1 is now starting to roll out. Downloading now on my Model Y. This version comes with speed and parking improvements. https://t.co/uwOx23bud9
+https://x.com/SawyerMerritt/status/2138425087435079829
+
+@SawyerMerritt 2026-12-31 01:35Z views=38298
 98-year old Grandma experiencing @Tesla FSD for the first time (V15 with Reality View): "God, that is fabulous. You could go to sleep haha." https://t.co/58VZz0ErCH
 https://x.com/SawyerMerritt/status/2138449035803447564
 
-@SawyerMerritt 2026-12-31 02:24Z views=32466
+@SawyerMerritt 2026-12-31 02:24Z views=34908
 Here's my first 24-minute drive on @Tesla FSD V15.2.1 tonight. I go over some of the updated parking and speed stuff. https://t.co/deKWbnwEtu
 https://x.com/SawyerMerritt/status/2138461272689480184
 
