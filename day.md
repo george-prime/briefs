@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-31 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-31T16:00:05.973Z
+Updated: 2026-12-31T16:15:05.802Z
 
 Analysis
 Topic
@@ -22,7 +22,7 @@ What prior total makes this "$1 billion more," and does "Coinbase" mean Grogan o
 
 Viral posts:
 Bitcoin viral originals since 2026-12-31, views at least 8000:
-@adam3us 2026-12-31 15:11 views=22165
+@adam3us 2026-12-31 15:11 views=29127
 a read of yesterdays NIST/NSA advisory from applied cryptography, bitcoin perspective:  applied cryptography practice is to not expand use of security margin deprecated algorithms (even though NIST SP800-131a allows it w
 https://x.com/adam3us/status/2138654189408432219
 
@@ -34,130 +34,150 @@ https://x.com/pete_rizzo_/status/2138463653078749196
 The workers of Hashstone are (in some vague order)  @reardencode  @evoskuil  @francispouliot_  @dario_nakamoto  @giacomozucco  @jonatack  @brian_trollz  @Rob1Ham  @zkchesterton  J A @hugomofn  @andrew_s_toth  @Fundamenta
 https://x.com/jamesob/status/2138430343497539992
 
-@SimplyBitcoin 2026-12-31 13:00 views=10142
+@SimplyBitcoin 2026-12-31 13:00 views=10199
 Lawrence Lepard with the most EPIC talk on Bitcoin 🔥  “I think Bitcoin was given to us by God to protect us from fiat currency. And it’s not a investment, it’s actually a movement.”  “Bitcoin’s not volatile. The g*ddamn 
 https://x.com/SimplyBitcoin/status/2138621206232486131
 
-@pete_rizzo_ 2026-12-31 12:07 views=8591
+@pete_rizzo_ 2026-12-31 12:07 views=8820
 BREAKING: $1 TRILLION FIDELITY JUST OFFICIALLY APPLIED FOR A CRYPTO STABLECOIN LICENSE   THE GENIUS ACT IS NOW ONLY DAYS AWAY FROM BECOMING FEDERAL LAW IN AMERICA   MAJOR BANKS ARE MOVING FAST  BULLISH FOR #BITCOIN 🔥
 https://x.com/pete_rizzo_/status/2138607859718082616
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-31 02:28Z views=312575
+@SawyerMerritt 2026-12-31 02:28Z views=314705
 David Sachs says the @Tesla Cybercab was the best new tech in 2026: "I think people are sleeping on the Cybercab. The product has reached a point where it's amazing now. They just did a rollout of it in Miami and people went nuts for it." https://t.co/t6ZMUxlJeY
 https://x.com/SawyerMerritt/status/2138462208028004575
 
-@SawyerMerritt 2026-12-31 00:11Z views=87313
+@SawyerMerritt 2026-12-31 00:11Z views=88285
 Tesla has released 8 FSD V15 updates just this month. The team is cookin! https://t.co/DVFDuwZaCZ
 https://x.com/SawyerMerritt/status/2138427798847173018
 
-@SawyerMerritt 2026-12-31 02:24Z views=81350
+@SawyerMerritt 2026-12-31 02:24Z views=81808
 Here's my first 24-minute drive on @Tesla FSD V15.2.1 tonight. I go over some of the updated parking and speed stuff. https://t.co/deKWbnwEtu
 https://x.com/SawyerMerritt/status/2138461272689480184
 
-@SawyerMerritt 2026-12-31 01:35Z views=79719
+@SawyerMerritt 2026-12-31 01:35Z views=80803
 98-year old Grandma experiencing @Tesla FSD for the first time (V15 with Reality View): "God, that is fabulous. You could go to sleep haha." https://t.co/58VZz0ErCH
 https://x.com/SawyerMerritt/status/2138449035803447564
 
-@SawyerMerritt 2026-12-31 00:00Z views=57229
+@SawyerMerritt 2026-12-31 00:00Z views=57401
 Tesla FSD V15.2.1 is now starting to roll out. Downloading now on my Model Y. This version comes with speed and parking improvements. https://t.co/uwOx23bud9
 https://x.com/SawyerMerritt/status/2138425087435079829
 
-@Teslarati 2026-12-31 01:37Z views=19346
+@Teslarati 2026-12-31 01:37Z views=19585
 Tesla is a trillion dollar company that grinds like a startup that’s begging investors for money ✅ Rolled out the most revolutionary update to parking while on FSD on Christmas night ✅ One day before NYE, Tesla pushed its NINTH, yes, NINTH FSD update of the month
 https://x.com/Teslarati/status/2138449510493770228
 
-@Teslarati 2026-12-31 01:39Z views=13652
+@Teslarati 2026-12-31 01:39Z views=13855
 Tesla Gigafactory Texas on FSD Reality View https://t.co/xhd9DhB9ed
 https://x.com/Teslarati/status/2138449830825623784
 
-@alex_avoigt 2026-12-31 09:52Z views=13355
+@alex_avoigt 2026-12-31 09:52Z views=13569
 BMW overpromized and underdelivered
 https://x.com/alex_avoigt/status/2138574048431161738
 
-@Teslarati 2026-12-31 01:14Z views=9350
+@SawyerMerritt 2026-12-31 15:52Z views=13132
+Would be cool if Tesla sold this retractable sunshade for the Model Y to the US too. They introduced it in China earlier this year. I'd get one https://t.co/Ac4NeKJ4sO
+https://x.com/SawyerMerritt/status/2138664527227166812
+
+@SawyerMerritt 2026-12-31 16:00Z views=11470
+Tesla FSD (Supervised) started rolling out to customer cars today in Saudi Arabia, the first country in the Middle East to get it. Here's of the first customer cars with it: https://t.co/H764e0QLvq
+https://x.com/SawyerMerritt/status/2138666694646394973
+
+@Teslarati 2026-12-31 01:14Z views=9407
 Tesla FSD v15.2.1 downloaded! Testing tomorrow…a little under the weather this evening 🤒 https://t.co/QQJ42pGYip
 https://x.com/Teslarati/status/2138443652112269415
 
-Reply candidates since 2026-12-31 (17):
-@SimplyBitcoin 2026-12-31 15:32 reply_candidate views=1554
+Reply candidates since 2026-12-31 (20):
+@SimplyBitcoin 2026-12-31 15:32 reply_candidate views=1788
 JEFF BOOTH: “The natural state of the free market is deflation.”
 https://x.com/SimplyBitcoin/status/2138659676887879745
 
-@adam3us 2026-12-31 15:11 reply_candidate views=22165
+@theinstagibbs 2026-12-31 15:27 reply_candidate views=1214
+Claude sub-opus 5.6 with CVP regularly blocking audits of conformance to specs  Insanity.
+https://x.com/theinstagibbs/status/2138658416990032070
+
+@adam3us 2026-12-31 15:11 reply_candidate views=30271
 a read of yesterdays NIST/NSA advisory from applied cryptography, bitcoin perspective:  applied cryptography practice is to not expand use of security margin deprecated algorithms 
 https://x.com/adam3us/status/2138654189408432219
 
-@pete_rizzo_ 2026-12-31 15:03 reply_candidate views=4208
+@Breez_Tech 2026-12-31 15:06 reply_candidate views=362
+2026 belonged to the builders 🥂  Here's our recap of a year spent powering global money.  Happy New Year from all of us at Breez.
+https://x.com/Breez_Tech/status/2138652904688943563
+
+@pete_rizzo_ 2026-12-31 15:03 reply_candidate views=4827
 BREAKING: PUBLICLY TRADED COMPANIES OFFICIALLY BUY OVER 230,000 #BITCOIN IN 2026  THAT'S OVER $11,000,000,000 WORTH OF BTC   THEY KEPT STACKING BILLIONS IN THE MIDDLE OF ONE OF THE
 https://x.com/pete_rizzo_/status/2138652154306969602
 
-@RobinSeyr 2026-12-31 14:52 reply_candidate views=1525
+@CashuBTC 2026-12-31 15:00 reply_candidate views=702
+The last day of Cashu Wrapped 2026 belongs to the community.  Hackathons, talks around the world and so many new contributors.  Thank you for joining us!
+https://x.com/CashuBTC/status/2138651523982790892
+
+@RobinSeyr 2026-12-31 14:52 reply_candidate views=1697
 $STRC & $SATA both will get back to par. I’m 100% sure!  The question is, how much demand will there be at $100? Will anyone buy a highly volatile instrument at the top?   That’s o
 https://x.com/RobinSeyr/status/2138649555923239108
 
-@compass_mining 2026-12-31 14:06 reply_candidate views=483
+@compass_mining 2026-12-31 14:06 reply_candidate views=499
 Happy last Thursday of the year, miners! ⛏️  Before the countdown, pick one goal for Q1: cut downtime, improve fleet efficiency, or lower your power cost. Write down where you stan
 https://x.com/compass_mining/status/2138637882432815185
 
-@stephanlivera 2026-12-31 13:06 reply_candidate views=3848
+@stephanlivera 2026-12-31 13:06 reply_candidate views=3915
 If you hold bitcoin and you're worried about quantum, what should you actually do today? feat @jamesob
 https://x.com/stephanlivera/status/2138622814676722131
 
-@SimplyBitcoin 2026-12-31 13:00 reply_candidate views=10142
+@SimplyBitcoin 2026-12-31 13:00 reply_candidate views=10199
 Lawrence Lepard with the most EPIC talk on Bitcoin 🔥  “I think Bitcoin was given to us by God to protect us from fiat currency. And it’s not a investment, it’s actually a movement.
 https://x.com/SimplyBitcoin/status/2138621206232486131
 
-@BTCPrague 2026-12-31 12:50 reply_candidate views=697
+@BTCPrague 2026-12-31 12:50 reply_candidate views=734
 If your Bitcoin is on a European exchange, one missing tax number could lock it there from tomorrow.  Some platforms are blocking withdrawals until customers hand over their detail
 https://x.com/BTCPrague/status/2138618810630300142
 
-@blocktrainer 2026-12-31 12:36 reply_candidate views=5950
+@blocktrainer 2026-12-31 12:36 reply_candidate views=6156
 US-Behörden liefern neue Details zu den von KI-Durchbrüchen betroffenen kryptografischen Verfahren. 🧐  Währenddessen steigt die Wahrscheinlichkeit für ein baldiges Post-Quanten-Upg
 https://x.com/blocktrainer/status/2138615212018135156
 
-@pete_rizzo_ 2026-12-31 12:07 reply_candidate views=8591
+@pete_rizzo_ 2026-12-31 12:07 reply_candidate views=8820
 BREAKING: $1 TRILLION FIDELITY JUST OFFICIALLY APPLIED FOR A CRYPTO STABLECOIN LICENSE   THE GENIUS ACT IS NOW ONLY DAYS AWAY FROM BECOMING FEDERAL LAW IN AMERICA   MAJOR BANKS ARE
 https://x.com/pete_rizzo_/status/2138607859718082616
 
-@giacomozucco 2026-12-31 12:01 reply_candidate views=3824
+@giacomozucco 2026-12-31 12:01 reply_candidate views=4025
 This is still the best proposal.  Bikeshadding is Bitcoin's superpower, defending it from hostile takeovers, rushed mistakes, psychosis-driven development, political corruption, de
 https://x.com/giacomozucco/status/2138606353430004140
 
-@SimplyBitcoin 2026-12-31 11:00 reply_candidate views=4156
+@SimplyBitcoin 2026-12-31 11:00 reply_candidate views=4254
 BITCOIN DECLARES WAR ON FIAT
 https://x.com/SimplyBitcoin/status/2138591025933214023
 
-@getAlby 2026-12-31 09:40 reply_candidate views=593
+@getAlby 2026-12-31 09:40 reply_candidate views=607
 Goldfish turns Piggy!   Great work by the Lightning Piggy community. 🙌
 https://x.com/getAlby/status/2138570923511066746
 
-@BTCPrague 2026-12-31 08:27 reply_candidate views=858
+@BTCPrague 2026-12-31 08:27 reply_candidate views=869
 Bitcoin's story is mostly written by people you've never heard of.  Thanks for being one of them. 🧡
 https://x.com/BTCPrague/status/2138552516883165523
 
-@SimplyBitcoin 2026-12-31 08:03 reply_candidate views=3314
+@SimplyBitcoin 2026-12-31 08:03 reply_candidate views=3357
 The quantum computer that was going to kill it is still on backorder.
 https://x.com/SimplyBitcoin/status/2138546550292849041
 
-@Blockstream 2026-12-31 06:37 reply_candidate views=3167
+@Blockstream 2026-12-31 06:37 reply_candidate views=3198
 Bitcoin's security already rests on a secure hash function. It powers mining, links every block to the last and sits behind your addresses. @kudinov_mikhail of @blksresearch on why
 https://x.com/Blockstream/status/2138524899069321340
 
-@Blockstream 2026-12-31 06:24 reply_candidate views=3254
+@Blockstream 2026-12-31 06:24 reply_candidate views=3298
 Standard in the Blockstream app.
 https://x.com/Blockstream/status/2138521685796221171
 
 Highlights since 2026-12-31, every original at 8000 views or more (5):
-@adam3us 2026-12-31 15:11 views=22165
+@adam3us 2026-12-31 15:11 views=30271
 a read of yesterdays NIST/NSA advisory from applied cryptography, bitcoin perspective:  applied cryptography practice is to not expand use of security margin deprecated algorithms 
 https://x.com/adam3us/status/2138654189408432219
 
-@SimplyBitcoin 2026-12-31 13:00 views=10142
+@SimplyBitcoin 2026-12-31 13:00 views=10199
 Lawrence Lepard with the most EPIC talk on Bitcoin 🔥  “I think Bitcoin was given to us by God to protect us from fiat currency. And it’s not a investment, it’s actually a movement.
 https://x.com/SimplyBitcoin/status/2138621206232486131
 
-@pete_rizzo_ 2026-12-31 12:07 views=8591
+@pete_rizzo_ 2026-12-31 12:07 views=8820
 BREAKING: $1 TRILLION FIDELITY JUST OFFICIALLY APPLIED FOR A CRYPTO STABLECOIN LICENSE   THE GENIUS ACT IS NOW ONLY DAYS AWAY FROM BECOMING FEDERAL LAW IN AMERICA   MAJOR BANKS ARE
 https://x.com/pete_rizzo_/status/2138607859718082616
 
@@ -170,11 +190,11 @@ The workers of Hashstone are (in some vague order)  @reardencode  @evoskuil  @fr
 https://x.com/jamesob/status/2138430343497539992
 
 Breaking since 2026-12-31 (4):
-@pete_rizzo_ 2026-12-31 15:03 views=4208
+@pete_rizzo_ 2026-12-31 15:03 views=4827
 BREAKING: PUBLICLY TRADED COMPANIES OFFICIALLY BUY OVER 230,000 #BITCOIN IN 2026  THAT'S OVER $11,000,000,000 WORTH OF BTC   THEY KEPT STACKING BILLIONS IN THE MIDDLE OF ONE OF THE
 https://x.com/pete_rizzo_/status/2138652154306969602
 
-@pete_rizzo_ 2026-12-31 12:07 views=8591
+@pete_rizzo_ 2026-12-31 12:07 views=8820
 BREAKING: $1 TRILLION FIDELITY JUST OFFICIALLY APPLIED FOR A CRYPTO STABLECOIN LICENSE   THE GENIUS ACT IS NOW ONLY DAYS AWAY FROM BECOMING FEDERAL LAW IN AMERICA   MAJOR BANKS ARE
 https://x.com/pete_rizzo_/status/2138607859718082616
 
