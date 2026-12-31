@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2026-12-31 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2026-12-31T06:15:05.643Z
+Updated: 2026-12-31T06:30:04.556Z
 
 Analysis
 Topic
@@ -27,29 +27,25 @@ The workers of Hashstone are (in some vague order)  @reardencode  @evoskuil  @fr
 https://x.com/jamesob/status/2138430343497539992
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2026-12-31 02:28Z views=189938
+@SawyerMerritt 2026-12-31 02:28Z views=195616
 David Sachs says the @Tesla Cybercab was the best new tech in 2026: "I think people are sleeping on the Cybercab. The product has reached a point where it's amazing now. They just did a rollout of it in Miami and people went nuts for it." https://t.co/t6ZMUxlJeY
 https://x.com/SawyerMerritt/status/2138462208028004575
 
-@SawyerMerritt 2026-12-31 00:11Z views=64949
+@SawyerMerritt 2026-12-31 00:11Z views=65667
 Tesla has released 8 FSD V15 updates just this month. The team is cookin! https://t.co/DVFDuwZaCZ
 https://x.com/SawyerMerritt/status/2138427798847173018
 
-@SawyerMerritt 2026-12-31 02:24Z views=58392
+@SawyerMerritt 2026-12-31 02:24Z views=59298
 Here's my first 24-minute drive on @Tesla FSD V15.2.1 tonight. I go over some of the updated parking and speed stuff. https://t.co/deKWbnwEtu
 https://x.com/SawyerMerritt/status/2138461272689480184
 
-@SawyerMerritt 2026-12-31 00:00Z views=49163
+@SawyerMerritt 2026-12-31 00:00Z views=49500
 Tesla FSD V15.2.1 is now starting to roll out. Downloading now on my Model Y. This version comes with speed and parking improvements. https://t.co/uwOx23bud9
 https://x.com/SawyerMerritt/status/2138425087435079829
 
-@SawyerMerritt 2026-12-31 01:35Z views=48193
+@SawyerMerritt 2026-12-31 01:35Z views=48898
 98-year old Grandma experiencing @Tesla FSD for the first time (V15 with Reality View): "God, that is fabulous. You could go to sleep haha." https://t.co/58VZz0ErCH
 https://x.com/SawyerMerritt/status/2138449035803447564
-
-@Teslarati 2026-12-31 01:37Z views=9466
-Tesla is a trillion dollar company that grinds like a startup that’s begging investors for money ✅ Rolled out the most revolutionary update to parking while on FSD on Christmas night ✅ One day before NYE, Tesla pushed its NINTH, yes, NINTH FSD update of the month
-https://x.com/Teslarati/status/2138449510493770228
 
 Reply candidates since 2026-12-31 (0):
 None.
@@ -61,3 +57,25 @@ https://x.com/jamesob/status/2138430343497539992
 
 Breaking since 2026-12-31 (0):
 None.
+
+Viral hooks detected:
+
+1. Ein oder zwei Zeilen, Frage am Ende
+Beispiel: https://x.com/100xdump/status/2130302169031254131
+Text: Tengo todos mis ahorros, el 100% en Bitcoin. Locura o Genialidad ? 😮‍💨
+Wie es funktioniert: Eine Behauptung, dann eine Frage mit zwei Seiten. Keine Liste, kein Bild, kein Link. Der Leser muss sich entscheiden.
+
+2. Foto, Text nur als Rahmen
+Beispiel: https://x.com/BittyCoinware/status/2129973638891815392
+Text: Zwischen Weihnachtstrubel und Jahresendspurt genau die richtige Lektüre: „Money Load – Der unsichtbare Stress im Familienleben“ von @susannedroeber. 🧡📖 Gerade zum Jahresende merkt man oft, wie viel mentaler Ballast rund ums Thema Geld im Alltag mitschwingt. Freue mich aufs https:
+Wie es funktioniert: Das Bild trägt den Post. Der Text nennt nur, was man sehen soll.
+
+3. Mehrere Zeilen, konkrete Frage
+Beispiel: https://x.com/renatoenfisema/status/2130743860662026526
+Text: Tengo una Jade que usa una cuenta con direcciones que empiezan por 3 (Nested Segwit). Debería mover los fondos a una cuenta que use direcciones Native Segwit (bc1q) Por qué? @Alvaro_DMaria @BtcAndres @Lunaticoin
+Wie es funktioniert: Erst die Lage, dann die Frage. Keine Liste, keine Medien. Am Ende werden ein paar Accounts angesprochen.
+
+4. Kurzer Satz über einem Quote
+Beispiel: https://x.com/Loop_XXI/status/2130692280348533166
+Text: Buy/Work to get Bitcoin
+Wie es funktioniert: Eine Zeile eigene Meinung. Der zitierte Post liefert den Kontext.
