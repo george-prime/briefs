@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-01 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-01T15:15:05.565Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2027-01-01T15:17:05.648Z
 
 Analysis
 Topic: Next few hours only. One Bitcoin cryptography note. Tesla-account posts on Cybercab registrations, a 2026 recap, a party, and Zoox.
