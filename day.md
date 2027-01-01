@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-01 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-01T08:00:06.639Z
+Updated: 2027-01-01T08:15:04.552Z
 
 Analysis
 Topic: Next few hours only. One Bitcoin cryptography note. Tesla-account posts on Cybercab registrations, a 2026 recap, a party, and Zoox.
@@ -22,9 +22,7 @@ Translation: @adam3us is saying that Bitcoin's curve is probably still hard to b
 https://x.com/Excellion/status/2138852256254664973
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla_Optimus 2027-01-01 03:10Z views=114554
-🍑 https://t.co/yWSVjj7a6H
-https://x.com/Tesla_Optimus/status/2138835099554906609
+None.
 
 Reply candidates since 2027-01-01 (0):
 None.
