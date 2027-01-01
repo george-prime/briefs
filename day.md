@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-01 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-01T02:00:06.847Z
+Updated: 2027-01-01T02:15:05.860Z
 
 Analysis
 Topic
@@ -25,15 +25,15 @@ Bitcoin viral originals since 2027-01-01, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-01 00:36Z views=48732
+@SawyerMerritt 2027-01-01 00:36Z views=58198
 Amazon's Zoox Robotaxis are out in full force tonight on New Year's Eve. https://t.co/DrJ2aXEt3H
 https://x.com/SawyerMerritt/status/2138796506496868499
 
-@SawyerMerritt 2026-12-31 23:07Z views=43180
+@SawyerMerritt 2026-12-31 23:07Z views=44299
 Nice recap video from Tesla of their Robotaxi accomplishments in 2026. 2027 is going to be a big year for Cybercab https://t.co/w2vJPZh5zG
 https://x.com/SawyerMerritt/status/2138774091247046775
 
-@SawyerMerritt 2027-01-01 01:35Z views=16328
+@SawyerMerritt 2027-01-01 01:35Z views=21148
 Tesla just registered another 219 Cybercabs for its robotaxi fleet in Texas, bringing its total registered Robotaxi fleet in the state to over 3,000 vehicles for the first time (3,081). Cybercabs now account for 76% of Tesla’s registered Robotaxi fleet in Texas. https://t.co/SWIQWuPAsP
 https://x.com/SawyerMerritt/status/2138811346380898393
 
