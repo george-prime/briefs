@@ -1,7 +1,7 @@
 Month Brief
 Window start: 2027-01-01 Europe/Zurich
 Horizon: Long term. What this month is about.
-Updated: 2027-01-01T07:30:14.635Z
+Updated: 2027-01-01T07:45:13.831Z
 
 Analysis
 Topic
@@ -24,23 +24,23 @@ Translation: @adam3us is saying that Bitcoin's curve is probably still hard to b
 https://x.com/Excellion/status/2138852256254664973
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-01 00:36Z views=157384
+@SawyerMerritt 2027-01-01 00:36Z views=160116
 Amazon's Zoox Robotaxis are out in full force tonight on New Year's Eve. https://t.co/DrJ2aXEt3H
 https://x.com/SawyerMerritt/status/2138796506496868499
 
-@SawyerMerritt 2027-01-01 02:44Z views=149359
+@SawyerMerritt 2027-01-01 02:44Z views=152860
 Elon at Trump's New Year's Eve party tonight. https://t.co/BOCdsrRsEc
 https://x.com/SawyerMerritt/status/2138828620676415815
 
-@Tesla_Optimus 2027-01-01 03:10Z views=109073
+@Tesla_Optimus 2027-01-01 03:10Z views=111943
 🍑 https://t.co/yWSVjj7a6H
 https://x.com/Tesla_Optimus/status/2138835099554906609
 
-@SawyerMerritt 2026-12-31 23:07Z views=55292
+@SawyerMerritt 2026-12-31 23:07Z views=55595
 Nice recap video from Tesla of their Robotaxi accomplishments in 2026. 2027 is going to be a big year for Cybercab https://t.co/w2vJPZh5zG
 https://x.com/SawyerMerritt/status/2138774091247046775
 
-@SawyerMerritt 2027-01-01 01:35Z views=52643
+@SawyerMerritt 2027-01-01 01:35Z views=53322
 Tesla just registered another 219 Cybercabs for its robotaxi fleet in Texas, bringing its total registered Robotaxi fleet in the state to over 3,000 vehicles for the first time (3,081). Cybercabs now account for 76% of Tesla’s registered Robotaxi fleet in Texas. https://t.co/SWIQWuPAsP
 https://x.com/SawyerMerritt/status/2138811346380898393
 
