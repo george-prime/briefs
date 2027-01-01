@@ -1,24 +1,19 @@
 Day Brief
 Window start: 2027-01-01 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-01T07:15:05.322Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2027-01-01T07:15:41.181Z
 
 Analysis
-Topic
-Next few hours. Bitcoin lead is a Satoshi holdings recount. Policy lead is a Senate Banking seat. Tesla stays separate: a Cybercab delivery tour and reported FSD approvals.
-Bitcoin
-Bitcoin Magazine (93,827 views) says Coinbase director Conor Grogan's open-source count puts Satoshi at 1,116,702 BTC, $1 billion more than originally thought, worth $53.3 billion. Pete Rizzo repeats 1,116,702 BTC, says Coinbase said it, and adds that Satoshi has never sold a sat. Claims, not checked.
-Rizzo also says Democrat James Talarico joined the Senate Banking Committee, voted twice for a strategic BTC reserve in Texas, and now has a direct say on crypto policy. Caitlin Long says she thinks this committee is likely to push for a CBDC, that Warren wants one, and that Trump would veto. Her post is cut off.
-Excellion says more money is printed daily, Bitcoin is not going up, and the system may be fraudulent. A view, not a new figure.
-Tesla
-Sawyer Merritt (1,896,647 views) reports Marques Brownlee toured a personal Cybercab he took delivery of today. A later post quotes him: FSD is really really good, by far the best point-to-point system, it blends in with humans, and you can watch YouTube fullscreen while driving. The quote stops mid-line. Do not extend it.
-Merritt reports FSD (Supervised) approved in the last 48 hours in Sweden, Thailand, Malaysia, and Saudi Arabia. A separate post says the Robotaxi fleet passed 20 million miles fully autonomously, up from 6 million one month ago, over 380,000 miles a day. Personal delivery, supervised approvals, and fleet miles are three claims.
-What lasts
-A published count can be rerun. A committee seat, if confirmed, outlasts the clip. Country approvals, if confirmed, remain approvals. Mileage holds only until the next update.
-What is noise
-JUST IN labels, legend talk, and the cut-off 2027 line. Excellion's fraud sentence. "Almost every day" as a mood. Stars, SDK ads, and a 17-year difficulty note are outside this window.
-Open questions
-What prior total makes this "$1 billion more," and does "Coinbase" mean Grogan or the firm. Is Talarico seated, and is there CBDC text or only Long's expectation. On Tesla, posts do not say the personal Cybercab is in the Robotaxi fleet, or that supervised FSD and "fully autonomously" are the same system.
+Topic: Next few hours only. One Bitcoin cryptography note. Tesla-account posts on Cybercab registrations, a 2026 recap, a party, and Zoox.
+Bitcoin: @Excellion at 04:18, 10,786 views. Also the highlight and the breaking item. No reply candidates. It is a translation of @adam3us, reported not verified. Reported claim: Bitcoin's curve is probably still hard to break, just not hard enough by expert standards. Good cryptography is built to be far stronger than it needs to be. The supplied text stops at the standard of "128 bits". No price and no second Bitcoin post.
+Tesla: All four are @SawyerMerritt. Claims as posted, not checked.
+00:36Z, 154,411 views: Amazon Zoox robotaxis out on New Year's Eve. Not a Tesla fleet fact.
+01:35Z, 51,864 views: another 219 Cybercabs registered in Texas. Reported state Robotaxi fleet over 3,000 for the first time, at 3,081. Cybercabs reported as 76% of that registered fleet.
+02:44Z, 145,481 views: Elon at Trump's New Year's Eve party.
+23:07Z on Dec 31, 54,948 views: Tesla recap video of 2026 Robotaxi work. Poster says 2027 will be a big year for Cybercab.
+What lasts: The Texas registration figures are the only concrete numbers, and they are still unverified. The Bitcoin note is a standards comment, not a market event.
+What is noise: The party post and the Zoox post. High views, no Tesla operating update. The "big year" line is a forecast, not a fact for the next hours.
+Open questions: What did adam3us say after "128 bits", and is the translation fair? Where do 219, 3,081, and 76% come from?
 
 Viral posts:
 Bitcoin viral originals since 2027-01-01, views at least 8000:
@@ -34,10 +29,6 @@ https://x.com/SawyerMerritt/status/2138796506496868499
 @SawyerMerritt 2027-01-01 02:44Z views=145481
 Elon at Trump's New Year's Eve party tonight. https://t.co/BOCdsrRsEc
 https://x.com/SawyerMerritt/status/2138828620676415815
-
-@Tesla_Optimus 2027-01-01 03:10Z views=106348
-🍑 https://t.co/yWSVjj7a6H
-https://x.com/Tesla_Optimus/status/2138835099554906609
 
 @SawyerMerritt 2026-12-31 23:07Z views=54948
 Nice recap video from Tesla of their Robotaxi accomplishments in 2026. 2027 is going to be a big year for Cybercab https://t.co/w2vJPZh5zG

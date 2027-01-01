@@ -1,32 +1,21 @@
 Month Brief
 Window start: 2027-01-01 Europe/Zurich
-Horizon: Long term. What this month is about.
-Updated: 2027-01-01T07:15:13.459Z
+Horizon: Long term. What this month is about. Ignore one-day noise.
+Updated: 2027-01-01T07:18:25.891Z
 
 Analysis
 Topic
-Long term, this month is quantum and AI fear versus upgrade work and coins leaving exposed public keys. One-day price moves are not the story.
-
+Long term read of the supplied set only. No month long theme is shown. One Bitcoin post, dated 2027-01-01. No Tesla posts.
 Bitcoin
-Reported in the supplied posts, not verified. Pompliano calls quantum the new FUD. A DocumentingBTC post says Bill Gates claims AI can break Bitcoin's algorithms. SimplyBitcoin says a rumor that AI had cracked the math knocked price, and that nobody had. Saylor says a classical attack on one of Satoshi's keys would still need about 20 billion years.
-
-Adam Back says Bitcoin is working on an AI/PQ upgrade, proposals targeted for end of January, and that a 10-person Blockstream research team has worked on PQ for 18 months. Posts claim Yale and NYU cryptographers sent a quantum-safe mainnet transaction with hash-based signatures, no soft fork, and that Osuntokun published quantum-safe code. Jimmy Song asks what if PQ outputs are a dud and a soft fork only burdens wallets.
-
-Reported custody figures: Coinbase says 92% of its Bitcoin is quantum-resistant, targeting 100% by 19 January 2027. Gemini says 99.87% of its Bitcoin and UTXO assets sit in unexposed-key addresses. BitGo says more than 87% of custodial Bitcoin is in such addresses. A post says Binance moved 506,428 bitcoin to hidden-key addresses. Another says 1.8 million BTC moved that way in a month and exposed supply is down to 27.9%.
-
-Also reported, not checked: Coinbase says a quantum computer would need to be planet-sized to crack one key. Morgan Stanley says AI and quantum threats do not invalidate the case. Charles Schwab is quoted calling a modern wallet already quantum proof. Saylor's 2140 line: the last bitcoin is mined, the next block comes anyway, Satoshi's coins have not moved.
-
+@Excellion, 2027-01-01, 10786 views, posted a translation of @adam3us: https://x.com/Excellion/status/2138852256254664973. Reported, not verified. The supplied text says Bitcoin's curve is probably still hard to break, just not hard enough by expert standards, and that good cryptography is built to be far stronger than it needs to be. The visible text stops at "128 bits". The cutoff is not the full claim.
 Tesla
-No Tesla originals in the supplied posts.
-
+No originals in the supplied watched set.
 What lasts
-Whether the end-of-January proposals become a consensus change, and what a soft fork costs if the scare fades. The reported shift off exposed keys, if the figures hold. Issuance ending does not, on Saylor's telling, stop the chain.
-
+Only the unanswered question of curve strength against expert margins. One partial translation does not settle it.
 What is noise
-The one-day rumor drop. Claims that Satoshi will move his coins. Christmas imagery, train-station cash buys, bank allocation percentages, single-day ETF prints, and price targets. Cycle charts filing this scare next to 2014, 2018, and 2022. Jack's one-word reply.
-
+One post, its view count, and treating a truncated translation as a verdict. That is one day circulation.
 Open questions
-Does the proposal set need a soft fork, or can hash-based signatures stay optional? If users skip PQ outputs, who pays the wallet cost? How much hidden-key flow is exchanges reorganizing? Freeze abandoned coins or leave them: Alden's lost-gold comparison is only a reported view. Nothing here dates a real quantum break.
+What @adam3us said after "128 bits". Whether the translation matches the source. Whether any later primary posts exist outside this set.
 
 Viral posts:
 Bitcoin viral originals since 2027-01-01, views at least 8000:
@@ -35,25 +24,7 @@ Translation: @adam3us is saying that Bitcoin's curve is probably still hard to b
 https://x.com/Excellion/status/2138852256254664973
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-01 00:36Z views=154411
-Amazon's Zoox Robotaxis are out in full force tonight on New Year's Eve. https://t.co/DrJ2aXEt3H
-https://x.com/SawyerMerritt/status/2138796506496868499
-
-@SawyerMerritt 2027-01-01 02:44Z views=145481
-Elon at Trump's New Year's Eve party tonight. https://t.co/BOCdsrRsEc
-https://x.com/SawyerMerritt/status/2138828620676415815
-
-@Tesla_Optimus 2027-01-01 03:10Z views=106435
-🍑 https://t.co/yWSVjj7a6H
-https://x.com/Tesla_Optimus/status/2138835099554906609
-
-@SawyerMerritt 2026-12-31 23:07Z views=54948
-Nice recap video from Tesla of their Robotaxi accomplishments in 2026. 2027 is going to be a big year for Cybercab https://t.co/w2vJPZh5zG
-https://x.com/SawyerMerritt/status/2138774091247046775
-
-@SawyerMerritt 2027-01-01 01:35Z views=51864
-Tesla just registered another 219 Cybercabs for its robotaxi fleet in Texas, bringing its total registered Robotaxi fleet in the state to over 3,000 vehicles for the first time (3,081). Cybercabs now account for 76% of Tesla’s registered Robotaxi fleet in Texas. https://t.co/SWIQWuPAsP
-https://x.com/SawyerMerritt/status/2138811346380898393
+None.
 
 Reply candidates since 2027-01-01 (0):
 None.
