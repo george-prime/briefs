@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-01 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-01T03:15:06.232Z
+Updated: 2027-01-01T03:30:06.644Z
 
 Analysis
 Topic
@@ -25,23 +25,23 @@ Bitcoin viral originals since 2027-01-01, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-01 00:36Z views=86483
+@SawyerMerritt 2027-01-01 00:36Z views=92361
 Amazon's Zoox Robotaxis are out in full force tonight on New Year's Eve. https://t.co/DrJ2aXEt3H
 https://x.com/SawyerMerritt/status/2138796506496868499
 
-@SawyerMerritt 2026-12-31 23:07Z views=47603
+@SawyerMerritt 2026-12-31 23:07Z views=48243
 Nice recap video from Tesla of their Robotaxi accomplishments in 2026. 2027 is going to be a big year for Cybercab https://t.co/w2vJPZh5zG
 https://x.com/SawyerMerritt/status/2138774091247046775
 
-@SawyerMerritt 2027-01-01 01:35Z views=33256
-Tesla just registered another 219 Cybercabs for its robotaxi fleet in Texas, bringing its total registered Robotaxi fleet in the state to over 3,000 vehicles for the first time (3,081). Cybercabs now account for 76% of Tesla’s registered Robotaxi fleet in Texas. https://t.co/SWIQWuPAsP
-https://x.com/SawyerMerritt/status/2138811346380898393
-
-@SawyerMerritt 2027-01-01 02:44Z views=30531
+@SawyerMerritt 2027-01-01 02:44Z views=41278
 Elon at Trump's New Year's Eve party tonight. https://t.co/BOCdsrRsEc
 https://x.com/SawyerMerritt/status/2138828620676415815
 
-@Tesla_Optimus 2027-01-01 03:10Z views=9272
+@SawyerMerritt 2027-01-01 01:35Z views=35207
+Tesla just registered another 219 Cybercabs for its robotaxi fleet in Texas, bringing its total registered Robotaxi fleet in the state to over 3,000 vehicles for the first time (3,081). Cybercabs now account for 76% of Tesla’s registered Robotaxi fleet in Texas. https://t.co/SWIQWuPAsP
+https://x.com/SawyerMerritt/status/2138811346380898393
+
+@Tesla_Optimus 2027-01-01 03:10Z views=23972
 🍑 https://t.co/yWSVjj7a6H
 https://x.com/Tesla_Optimus/status/2138835099554906609
 
