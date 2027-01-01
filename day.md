@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-01 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-01T16:30:05.681Z
+Updated: 2027-01-01T16:45:08.383Z
 
 Analysis
 Topic: Next few hours only. One Bitcoin cryptography note. Tesla-account posts on Cybercab registrations, a 2026 recap, a party, and Zoox.
@@ -17,11 +17,11 @@ Open questions: What did adam3us say after "128 bits", and is the translation fa
 
 Viral posts:
 Bitcoin viral originals since 2027-01-01, views at least 8000:
-@RobinSeyr 2027-01-01 09:34 views=20417
+@RobinSeyr 2027-01-01 09:34 views=20990
 The fact that Dylan understands the Strategy of @saylor so well, makes me want to buy some mp.   Congrats Dylan, few seem to get that:
 https://x.com/RobinSeyr/status/2138931813636608203
 
-@pete_rizzo_ 2027-01-01 10:01 views=17078
+@pete_rizzo_ 2027-01-01 10:01 views=17534
 GOOGLE PAPER CONFIRMS CRACKING A SINGLE #BITCOIN KEY WOULD TAKE 13 QUANTUM COMPUTERS  NOT EVEN ONE QUANTUM COMPUTER EXISTS TODAY  IMAGINE PANIC SELLING OVER A THREAT THIS FAR AWAY  QUANTUM FUD IS DEAD 🔥
 https://x.com/pete_rizzo_/status/2138938532869914977
 
@@ -30,53 +30,85 @@ Translation: @adam3us is saying that Bitcoin's curve is probably still hard to b
 https://x.com/Excellion/status/2138852256254664973
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@Tesla_Optimus 2027-01-01 03:10Z views=206461
+@SawyerMerritt 2027-01-01 00:36Z views=336126
+Amazon's Zoox Robotaxis are out in full force tonight on New Year's Eve. https://t.co/DrJ2aXEt3H
+https://x.com/SawyerMerritt/status/2138796506496868499
+
+@SawyerMerritt 2027-01-01 02:44Z views=233517
+Elon at Trump's New Year's Eve party tonight. https://t.co/BOCdsrRsEc
+https://x.com/SawyerMerritt/status/2138828620676415815
+
+@Tesla_Optimus 2027-01-01 03:10Z views=208796
 🍑 https://t.co/yWSVjj7a6H
 https://x.com/Tesla_Optimus/status/2138835099554906609
 
-Reply candidates since 2027-01-01 (9):
-@TFTC21 2027-01-01 14:45 reply_candidate views=2190
+@SawyerMerritt 2027-01-01 15:34Z views=134269
+The Tesla Model Y was the #1 bestselling car across all powertrains in France in December 2026. Tesla just had its best month and best year ever in France, setting new sales records for both December and the full year of 2026. Tesla’s new-car registrations in France rose 608% in https://t.co/yqzYY8iwPo
+https://x.com/SawyerMerritt/status/2139022399509008493
+
+@SawyerMerritt 2027-01-01 01:35Z views=73122
+Tesla just registered another 219 Cybercabs for its robotaxi fleet in Texas, bringing its total registered Robotaxi fleet in the state to over 3,000 vehicles for the first time (3,081). Cybercabs now account for 76% of Tesla’s registered Robotaxi fleet in Texas. https://t.co/SWIQWuPAsP
+https://x.com/SawyerMerritt/status/2138811346380898393
+
+@SawyerMerritt 2026-12-31 23:07Z views=67830
+Nice recap video from Tesla of their Robotaxi accomplishments in 2026. 2027 is going to be a big year for Cybercab https://t.co/w2vJPZh5zG
+https://x.com/SawyerMerritt/status/2138774091247046775
+
+@Teslarati 2027-01-01 12:14Z views=9906
+Happy New Year!
+https://x.com/Teslarati/status/2138972130628808881
+
+@Teslarati 2027-01-01 13:16Z views=8372
+Absolutely hilarious
+https://x.com/Teslarati/status/2138987676204192110
+
+Reply candidates since 2027-01-01 (10):
+@BTCPrague 2027-01-01 16:00 reply_candidate views=321
+The Czech National Bank bought Bitcoin over a year ago, and it still hasn't said how much it holds or what it paid.  The coins sit in a $1 million test portfolio, separate from the
+https://x.com/BTCPrague/status/2139028878933078259
+
+@TFTC21 2027-01-01 14:45 reply_candidate views=2330
 Bitcoin ended 2026 about 14.6% easier to mine than it started, the first down year for mining difficulty on record. Even in 2018, when the price lost roughly 70%, difficulty went u
 https://x.com/TFTC21/status/2139010109967589783
 
-@getAlby 2027-01-01 14:13 reply_candidate views=1296
+@getAlby 2027-01-01 14:13 reply_candidate views=1331
 Bitcoin multisig on a single ~$20 off-the-shelf device 🤯   Another great video from @ForrestHODL walking through a 2-of-3 multisig setup using Goldfish and Dove.  https://www.youtu
 https://x.com/getAlby/status/2139002123610415115
 
-@BTCPrague 2027-01-01 13:00 reply_candidate views=540
+@BTCPrague 2027-01-01 13:00 reply_candidate views=552
 From today, Greece takes 10% of your profit when you sell Bitcoin.  If you make €500 or less in a year, you owe nothing. Go over that and the whole gain is taxed, from the first eu
 https://x.com/BTCPrague/status/2138983597029904581
 
-@bitcoinoptech 2027-01-01 12:39 reply_candidate views=1756
+@bitcoinoptech 2027-01-01 12:39 reply_candidate views=1827
 Bitcoin Optech newsletter #437 is here:  - announces an Optech workshop on wallet support for a cryptography upgrade - describes a draft BIP for FROST signing fields in PSBTs - sum
 https://x.com/bitcoinoptech/status/2138978326043652440
 
-@BTCPrague 2027-01-01 12:30 reply_candidate views=849
+@BTCPrague 2027-01-01 12:30 reply_candidate views=864
 Christine Lagarde is helping to build a digital euro, and she still keeps banknotes at home for when her grandchildren visit.  We'd only add a hardware wallet to the drawer.
 https://x.com/BTCPrague/status/2138976030731743268
 
-@SimplyBitcoin 2027-01-01 12:03 reply_candidate views=4401
+@SimplyBitcoin 2027-01-01 12:03 reply_candidate views=4537
 NOBODY KEEPS A NEW YEAR'S RESOLUTION LIKE THE FEDERAL RESERVE.  Last year the goal was to make your money worth 2% less. They got it to 3.7%.  Same goal this year.
 https://x.com/SimplyBitcoin/status/2138969289516302712
 
-@pete_rizzo_ 2027-01-01 10:01 reply_candidate views=17078
+@pete_rizzo_ 2027-01-01 10:01 reply_candidate views=17534
 GOOGLE PAPER CONFIRMS CRACKING A SINGLE #BITCOIN KEY WOULD TAKE 13 QUANTUM COMPUTERS  NOT EVEN ONE QUANTUM COMPUTER EXISTS TODAY  IMAGINE PANIC SELLING OVER A THREAT THIS FAR AWAY 
 https://x.com/pete_rizzo_/status/2138938532869914977
 
-@RobinSeyr 2027-01-01 09:34 reply_candidate views=20417
+@RobinSeyr 2027-01-01 09:34 reply_candidate views=20990
 The fact that Dylan understands the Strategy of @saylor so well, makes me want to buy some mp.   Congrats Dylan, few seem to get that:
 https://x.com/RobinSeyr/status/2138931813636608203
 
-@relai_app 2027-01-01 08:08 reply_candidate views=1283
+@relai_app 2027-01-01 08:08 reply_candidate views=1293
 Friday market update:  1 BTC = 1 BTC
 https://x.com/relai_app/status/2138910316201222547
 
 Highlights since 2027-01-01, every original at 8000 views or more (3):
-@pete_rizzo_ 2027-01-01 10:01 views=17078
+@pete_rizzo_ 2027-01-01 10:01 views=17534
 GOOGLE PAPER CONFIRMS CRACKING A SINGLE #BITCOIN KEY WOULD TAKE 13 QUANTUM COMPUTERS  NOT EVEN ONE QUANTUM COMPUTER EXISTS TODAY  IMAGINE PANIC SELLING OVER A THREAT THIS FAR AWAY 
 https://x.com/pete_rizzo_/status/2138938532869914977
 
-@RobinSeyr 2027-01-01 09:34 views=20417
+@RobinSeyr 2027-01-01 09:34 views=20990
 The fact that Dylan understands the Strategy of @saylor so well, makes me want to buy some mp.   Congrats Dylan, few seem to get that:
 https://x.com/RobinSeyr/status/2138931813636608203
 
