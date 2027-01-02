@@ -1,19 +1,24 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
-Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T07:15:03.931Z
+Horizon: Short term. What matters in the next hours. Ignore last month.
+Updated: 2027-01-02T07:16:05.059Z
 
 Analysis
-Topic: Next few hours only. One Bitcoin cryptography note. Tesla-account posts on Cybercab registrations, a 2026 recap, a party, and Zoox.
-Bitcoin: @Excellion at 04:18, 10,786 views. Also the highlight and the breaking item. No reply candidates. It is a translation of @adam3us, reported not verified. Reported claim: Bitcoin's curve is probably still hard to break, just not hard enough by expert standards. Good cryptography is built to be far stronger than it needs to be. The supplied text stops at the standard of "128 bits". No price and no second Bitcoin post.
-Tesla: All four are @SawyerMerritt. Claims as posted, not checked.
-00:36Z, 154,411 views: Amazon Zoox robotaxis out on New Year's Eve. Not a Tesla fleet fact.
-01:35Z, 51,864 views: another 219 Cybercabs registered in Texas. Reported state Robotaxi fleet over 3,000 for the first time, at 3,081. Cybercabs reported as 76% of that registered fleet.
-02:44Z, 145,481 views: Elon at Trump's New Year's Eve party.
-23:07Z on Dec 31, 54,948 views: Tesla recap video of 2026 Robotaxi work. Poster says 2027 will be a big year for Cybercab.
-What lasts: The Texas registration figures are the only concrete numbers, and they are still unverified. The Bitcoin note is a standards comment, not a market event.
-What is noise: The party post and the Zoox post. High views, no Tesla operating update. The "big year" line is a forecast, not a fact for the next hours.
-Open questions: What did adam3us say after "128 bits", and is the translation fair? Where do 219, 3,081, and 76% come from?
+Topic
+Alby reports a security incident. Hosted Alby Hub instances are affected and systems are shut down, per @getAlby. A Stacker News PSA claims hubs are being hacked and stolen from. That theft line is not verified here.
+Bitcoin
+@stacker_news at 01:00, 8560 views: PSA that Alby Hub nodes are being hacked and stolen from. Links a Stacker News item with 9453 sats and 59 comments.
+@getAlby at 03:41, 11629 views: investigating. Attackers gained access to some systems. Hosted Alby Hub instances affected. Systems shut down during the investigation. Supplied text cuts off.
+@DocumentingBTC at 02:58, 10834 views: visualization of 2026 on the Bitcoin blockchain. Not relevant to the next hours.
+@pete_rizzo_ at 03:15, 6176 views, listed as breaking: says Kalshi odds that Satoshi will not move his bitcoin this year rose to 75%, up nearly 10% in two weeks, and that quantum fear is fading. Below the 8000 view bar. Unverified. Not a next-hours driver.
+Tesla
+No Tesla originals from watched accounts.
+What lasts
+Only the Alby shutdown can matter in the next hours, and only for people on hosted Alby Hub. If the access claim holds, hosted funds are the exposure. The 2026 chain graphic is not time sensitive.
+What is noise
+Satoshi movement odds, a two-week odds change, and quantum fear commentary. Also the 2026 visualization. None of these are confirmed here, and none change the next hours.
+Open questions
+Full Alby statement is not in the supplied text. Does Alby confirm theft, or only access and a shutdown? Are self-hosted hubs included? Any scope, user impact, or restore timing? No reply candidates supplied.
 
 Viral posts:
 Bitcoin viral originals since 2027-01-02, views at least 8000:
