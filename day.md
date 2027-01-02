@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T02:00:08.732Z
+Updated: 2027-01-02T02:15:06.179Z
 
 Analysis
 Topic: Next few hours only. One Bitcoin cryptography note. Tesla-account posts on Cybercab registrations, a 2026 recap, a party, and Zoox.
@@ -20,7 +20,7 @@ Bitcoin viral originals since 2027-01-02, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-02 01:10Z views=22292
+@SawyerMerritt 2027-01-02 01:10Z views=25472
 Time to cook 👨‍🍳 https://t.co/llgInUEjB8
 https://x.com/SawyerMerritt/status/2139167522700054992
 
