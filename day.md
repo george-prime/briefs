@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T08:00:06.618Z
+Updated: 2027-01-02T08:15:03.752Z
 
 Analysis
 Topic
@@ -35,25 +35,7 @@ PSA: Alby Hub nodes are being hacked and stolen from  by clr in ~bitcoin, ~light
 https://x.com/stacker_news/status/2139164790211670128
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-02 01:10Z views=49310
-Time to cook 👨‍🍳 https://t.co/llgInUEjB8
-https://x.com/SawyerMerritt/status/2139167522700054992
-
-@SawyerMerritt 2027-01-02 06:26Z views=38083
-I just made a quick Cybercab game from scratch with Grok 5 where you can drive around downtown Austin. Grok 5 is the best model I've ever used for game creation. This was made with a single prompt. It has dynamic weather, pedestrians walking, destinations, self-driving, https://t.co/RheKw5qKlP
-https://x.com/SawyerMerritt/status/2139246857159077971
-
-@Teslarati 2027-01-02 01:32Z views=26647
-I am considering tinting the windshield of my Tesla Model Y PA law says 70% is the max on a windshield, with any darkness allowed on the top three inches. I would go closer to 50%. Does anyone have their Tesla windshield tinted? Any information on your experience with it is
-https://x.com/Teslarati/status/2139172851164881323
-
-@Teslarati 2027-01-02 00:20Z views=20513
-Muralist Marlon Pruz has his newest piece started: https://t.co/dHCg1qpGEu
-https://x.com/Teslarati/status/2139154710406078551
-
-@Teslarati 2027-01-02 00:48Z views=12790
-🚨 Tesla previously commissioned Pruz to hand-paint a Cybertruck during Art Basel 2026. It is on display in Tesla's showroom in the Miami Design District. Given the Pink and Blue he's using and the fact that he has done Miami-inspired murals for Tesla before, it's probably safe https://t.co/KUbhGqaIiq
-https://x.com/Teslarati/status/2139161795600253177
+None.
 
 Reply candidates since 2027-01-02 (0):
 None.
