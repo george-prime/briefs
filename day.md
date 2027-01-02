@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T02:30:06.534Z
+Updated: 2027-01-02T02:45:06.130Z
 
 Analysis
 Topic: Next few hours only. One Bitcoin cryptography note. Tesla-account posts on Cybercab registrations, a 2026 recap, a party, and Zoox.
@@ -20,13 +20,17 @@ Bitcoin viral originals since 2027-01-02, views at least 8000:
 None.
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-02 01:10Z views=27882
+@SawyerMerritt 2027-01-02 01:10Z views=29902
 Time to cook 👨‍🍳 https://t.co/llgInUEjB8
 https://x.com/SawyerMerritt/status/2139167522700054992
 
-@Teslarati 2027-01-02 00:20Z views=10888
+@Teslarati 2027-01-02 00:20Z views=11581
 Muralist Marlon Pruz has his newest piece started: https://t.co/dHCg1qpGEu
 https://x.com/Teslarati/status/2139154710406078551
+
+@Teslarati 2027-01-02 01:32Z views=10577
+I am considering tinting the windshield of my Tesla Model Y PA law says 70% is the max on a windshield, with any darkness allowed on the top three inches. I would go closer to 50%. Does anyone have their Tesla windshield tinted? Any information on your experience with it is
+https://x.com/Teslarati/status/2139172851164881323
 
 Reply candidates since 2027-01-02 (0):
 None.
