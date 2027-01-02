@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T14:15:06.568Z
+Updated: 2027-01-02T14:30:04.649Z
 
 Analysis
 Topic
@@ -22,11 +22,11 @@ Full Alby statement is not in the supplied text. Does Alby confirm theft, or onl
 
 Viral posts:
 Bitcoin viral originals since 2027-01-02, views at least 8000:
-@BitcoinMagazine 2027-01-02 13:35 views=21671
+@BitcoinMagazine 2027-01-02 13:35 views=23700
 NEW: 2026 was the biggest year ever for developers working on Bitcoin, according to Galaxy Research.   "1,140 people wrote 44,510 commits across the 96 open-source repos" 👏
 https://x.com/BitcoinMagazine/status/2139354956427583779
 
-@getAlby 2027-01-02 10:35 views=12683
+@getAlby 2027-01-02 10:35 views=13579
 Update: The whole team is still investigating the extent of the attack and exactly what was affected. We will contact affected users directly.  Some Alby Cloud users are affected and, painfully, funds have been drained. 
 https://x.com/getAlby/status/2139309567246848318
 
@@ -38,114 +38,110 @@ https://x.com/getAlby/status/2139205525745320300
 Visualization of 2026 on the Bitcoin blockchain
 https://x.com/DocumentingBTC/status/2139194520545755333
 
-@pete_rizzo_ 2027-01-02 08:11 views=9325
-YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINISHING BY THE DAY 🔥
-https://x.com/pete_rizzo_/status/2139273237490262209
-
-@DocumentingBTC 2027-01-02 13:15 views=9224
+@DocumentingBTC 2027-01-02 13:15 views=10115
 Bitcoin successfully mined one block every 604.17 seconds on average in the year 2026. This beautiful animation shows the entire year on the Bitcoin blockchain, recording 52,197 blocks, 26 difficulty adjustments, and mor
 https://x.com/DocumentingBTC/status/2139349919664107851
+
+@pete_rizzo_ 2027-01-02 08:11 views=9463
+YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINISHING BY THE DAY 🔥
+https://x.com/pete_rizzo_/status/2139273237490262209
 
 @stacker_news 2027-01-02 01:00 views=8560
 PSA: Alby Hub nodes are being hacked and stolen from  by clr in ~bitcoin, ~lightning, ~security 9,453 sats and 59 comments so far  https://stacker.news/items/1640493
 https://x.com/stacker_news/status/2139164790211670128
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-02 06:26Z views=236854
+@SawyerMerritt 2027-01-02 06:26Z views=245060
 I just made a quick Cybercab game from scratch with Grok 5 where you can drive around downtown Austin. Grok 5 is the best model I've ever used for game creation. This was made with a single prompt. It has dynamic weather, pedestrians walking, destinations, self-driving, https://t.co/RheKw5qKlP
 https://x.com/SawyerMerritt/status/2139246857159077971
 
-@SawyerMerritt 2027-01-02 01:10Z views=58368
+@SawyerMerritt 2027-01-02 01:10Z views=58852
 Time to cook 👨‍🍳 https://t.co/llgInUEjB8
 https://x.com/SawyerMerritt/status/2139167522700054992
 
-@Teslarati 2027-01-02 01:32Z views=32289
-I am considering tinting the windshield of my Tesla Model Y PA law says 70% is the max on a windshield, with any darkness allowed on the top three inches. I would go closer to 50%. Does anyone have their Tesla windshield tinted? Any information on your experience with it is
-https://x.com/Teslarati/status/2139172851164881323
-
-@Teslarati 2027-01-02 00:20Z views=27064
-Muralist Marlon Pruz has his newest piece started: https://t.co/dHCg1qpGEu
-https://x.com/Teslarati/status/2139154710406078551
-
-@SawyerMerritt 2027-01-02 14:02Z views=20555
+@SawyerMerritt 2027-01-02 14:02Z views=40532
 BREAKING: Tesla delivered 511,037 vehicles in Q4, +22% YoY, their best delivery quarter of all-time and their first half a million unit quarter ever. Wall Street was expecting 482,000. Total Q4 production was 506,455. Tesla delivered 1,835,718 vehicles in all of 2026, the https://t.co/9SJEK0mFEi
 https://x.com/SawyerMerritt/status/2139361795802358157
 
-@Teslarati 2027-01-02 00:48Z views=15774
-🚨 Tesla previously commissioned Pruz to hand-paint a Cybertruck during Art Basel 2026. It is on display in Tesla's showroom in the Miami Design District. Given the Pink and Blue he's using and the fact that he has done Miami-inspired murals for Tesla before, it's probably safe https://t.co/KUbhGqaIiq
-https://x.com/Teslarati/status/2139161795600253177
-
-@SawyerMerritt 2027-01-02 14:08Z views=8817
+@SawyerMerritt 2027-01-02 14:08Z views=16574
 Tesla deployed a whopping 20.7 GWh of energy storage in Q4 2026, by far company's best quarter ever and smashing Wall St expectations of 16.8 GWh. Tesla Energy is absolutely killing it. https://t.co/9X3ao2WuPi
 https://x.com/SawyerMerritt/status/2139363251595174053
 
+@SawyerMerritt 2027-01-02 14:12Z views=13581
+Tesla deployed an all-time high 56.7 GWh of battery energy storage in 2026. Both Megapack and Powerwall production output are at all-time highs. https://t.co/nROT0yNpZP
+https://x.com/SawyerMerritt/status/2139364142846738432
+
+@SawyerMerritt 2027-01-02 14:13Z views=12397
+Tesla has now delivered over 10.7 million vehicles globally. https://t.co/XrHwUN5znL
+https://x.com/SawyerMerritt/status/2139364574721712569
+
 Reply candidates since 2027-01-02 (13):
-@BitcoinMagazine 2027-01-02 13:35 reply_candidate views=21671
+@BitcoinMagazine 2027-01-02 13:35 reply_candidate views=23970
 NEW: 2026 was the biggest year ever for developers working on Bitcoin, according to Galaxy Research.   "1,140 people wrote 44,510 commits across the 96 open-source repos" 👏
 https://x.com/BitcoinMagazine/status/2139354956427583779
 
-@DocumentingBTC 2027-01-02 13:15 reply_candidate views=9352
+@DocumentingBTC 2027-01-02 13:15 reply_candidate views=10115
 Bitcoin successfully mined one block every 604.17 seconds on average in the year 2026. This beautiful animation shows the entire year on the Bitcoin blockchain, recording 52,197 bl
 https://x.com/DocumentingBTC/status/2139349919664107851
 
-@SimplyBitcoin 2027-01-02 13:00 reply_candidate views=2325
+@SimplyBitcoin 2027-01-02 13:00 reply_candidate views=2505
 What do think is the best way to self custody Bitcoin?  @LawrenceLepard @boomer_btc @Jethroe111 @GaryLeland
 https://x.com/SimplyBitcoin/status/2139345977563836488
 
-@BTCPrague 2027-01-02 12:30 reply_candidate views=414
+@BTCPrague 2027-01-02 12:30 reply_candidate views=434
 US brokers can now withhold 24% of the proceeds from certain Bitcoin sales if they don’t have the required taxpayer ID. That’s money held back, not a new tax rate on Bitcoin gains.
 https://x.com/BTCPrague/status/2139338420308848810
 
-@SimplyBitcoin 2027-01-02 12:00 reply_candidate views=3775
+@SimplyBitcoin 2027-01-02 12:00 reply_candidate views=4050
 Bitcoin Mining Heats A $50 Million Solar-Covered Swiss Villa  @Braiins @KristianCsep
 https://x.com/SimplyBitcoin/status/2139330880074379454
 
-@getAlby 2027-01-02 10:35 reply_candidate views=12683
+@getAlby 2027-01-02 10:35 reply_candidate views=13579
 Update: The whole team is still investigating the extent of the attack and exactly what was affected. We will contact affected users directly.  Some Alby Cloud users are affected a
 https://x.com/getAlby/status/2139309567246848318
 
-@BTCPrague 2027-01-02 10:00 reply_candidate views=485
+@BTCPrague 2027-01-02 10:00 reply_candidate views=489
 Bitwise’s European Bitcoin ETP raised its annual fee from 0.05% to 0.08% on New Year’s Day. On €10,000, that’s €8 a year instead of €5.  Is the annual fee what would make you switc
 https://x.com/BTCPrague/status/2139300682381644144
 
-@SimplyBitcoin 2027-01-02 09:46 reply_candidate views=3890
+@SimplyBitcoin 2027-01-02 09:46 reply_candidate views=4027
 They will use the cyberattacks as justification to get you to use a CBDC.
 https://x.com/SimplyBitcoin/status/2139297212580450627
 
-@derHelper 2027-01-02 08:57 reply_candidate views=697
+@derHelper 2027-01-02 08:57 reply_candidate views=708
 Eine Bank, ein Scheck und ein Briefumschlag aus Durchschlagpapier: So funktioniert eCash.  Fedimint-Entwickler Elsirion erklärt mir, wie du damit Bitcoin anonym versenden kannst: D
 https://x.com/derhelper/status/2139284906727678039
 
-@BTCPrague 2027-01-02 08:43 reply_candidate views=634
+@BTCPrague 2027-01-02 08:43 reply_candidate views=640
 Romania has finally put its financial watchdog in charge of licensing Bitcoin exchanges under MiCA. A Romanian firm can now seek a licence at home and use it to serve customers acr
 https://x.com/BTCPrague/status/2139281339203657849
 
-@pete_rizzo_ 2027-01-02 08:11 reply_candidate views=9325
+@pete_rizzo_ 2027-01-02 08:11 reply_candidate views=9463
 YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINI
 https://x.com/pete_rizzo_/status/2139273237490262209
 
-@relai_app 2027-01-02 08:08 reply_candidate views=2775
+@relai_app 2027-01-02 08:08 reply_candidate views=2871
 We don't need mass adoption.  We need mass education.  Bitcoin
 https://x.com/relai_app/status/2139272715865645317
 
-@SimplyBitcoin 2027-01-02 08:03 reply_candidate views=3823
+@SimplyBitcoin 2027-01-02 08:03 reply_candidate views=3880
 Me buying the sats you sold
 https://x.com/SimplyBitcoin/status/2139271305052487714
 
 Highlights since 2027-01-02, every original at 8000 views or more (7):
-@BitcoinMagazine 2027-01-02 13:35 views=21671
+@BitcoinMagazine 2027-01-02 13:35 views=23970
 NEW: 2026 was the biggest year ever for developers working on Bitcoin, according to Galaxy Research.   "1,140 people wrote 44,510 commits across the 96 open-source repos" 👏
 https://x.com/BitcoinMagazine/status/2139354956427583779
 
-@DocumentingBTC 2027-01-02 13:15 views=9352
+@DocumentingBTC 2027-01-02 13:15 views=10115
 Bitcoin successfully mined one block every 604.17 seconds on average in the year 2026. This beautiful animation shows the entire year on the Bitcoin blockchain, recording 52,197 bl
 https://x.com/DocumentingBTC/status/2139349919664107851
 
-@getAlby 2027-01-02 10:35 views=12683
+@getAlby 2027-01-02 10:35 views=13579
 Update: The whole team is still investigating the extent of the attack and exactly what was affected. We will contact affected users directly.  Some Alby Cloud users are affected a
 https://x.com/getAlby/status/2139309567246848318
 
-@pete_rizzo_ 2027-01-02 08:11 views=9325
+@pete_rizzo_ 2027-01-02 08:11 views=9463
 YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINI
 https://x.com/pete_rizzo_/status/2139273237490262209
 
