@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
-Horizon: Short term. What matters in the next hours. Ignore last month.
-Updated: 2027-01-02T07:16:05.059Z
+Horizon: Short term. What matters in the next hours.
+Updated: 2027-01-02T07:30:03.853Z
 
 Analysis
 Topic
