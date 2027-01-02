@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T11:00:04.829Z
+Updated: 2027-01-02T11:15:06.980Z
 
 Analysis
 Topic
@@ -35,52 +35,56 @@ PSA: Alby Hub nodes are being hacked and stolen from  by clr in ~bitcoin, ~light
 https://x.com/stacker_news/status/2139164790211670128
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-02 06:26Z views=69547
+@SawyerMerritt 2027-01-02 06:26Z views=71410
 I just made a quick Cybercab game from scratch with Grok 5 where you can drive around downtown Austin. Grok 5 is the best model I've ever used for game creation. This was made with a single prompt. It has dynamic weather, pedestrians walking, destinations, self-driving, https://t.co/RheKw5qKlP
 https://x.com/SawyerMerritt/status/2139246857159077971
 
-@SawyerMerritt 2027-01-02 01:10Z views=53376
+@SawyerMerritt 2027-01-02 01:10Z views=53667
 Time to cook 👨‍🍳 https://t.co/llgInUEjB8
 https://x.com/SawyerMerritt/status/2139167522700054992
 
-@Teslarati 2027-01-02 01:32Z views=28070
+@Teslarati 2027-01-02 01:32Z views=28209
 I am considering tinting the windshield of my Tesla Model Y PA law says 70% is the max on a windshield, with any darkness allowed on the top three inches. I would go closer to 50%. Does anyone have their Tesla windshield tinted? Any information on your experience with it is
 https://x.com/Teslarati/status/2139172851164881323
 
-@Teslarati 2027-01-02 00:20Z views=23568
+@Teslarati 2027-01-02 00:20Z views=23802
 Muralist Marlon Pruz has his newest piece started: https://t.co/dHCg1qpGEu
 https://x.com/Teslarati/status/2139154710406078551
 
-@Teslarati 2027-01-02 00:48Z views=14398
+@Teslarati 2027-01-02 00:48Z views=14493
 🚨 Tesla previously commissioned Pruz to hand-paint a Cybertruck during Art Basel 2026. It is on display in Tesla's showroom in the Miami Design District. Given the Pink and Blue he's using and the fact that he has done Miami-inspired murals for Tesla before, it's probably safe https://t.co/KUbhGqaIiq
 https://x.com/Teslarati/status/2139161795600253177
 
-Reply candidates since 2027-01-02 (7):
-@BTCPrague 2027-01-02 10:00 reply_candidate views=313
+Reply candidates since 2027-01-02 (8):
+@getAlby 2027-01-02 10:35 reply_candidate views=2094
+Update: The whole team is still investigating the extent of the attack and exactly what was affected. We will contact affected users directly.  Some Alby Cloud users are affected a
+https://x.com/getAlby/status/2139309567246848318
+
+@BTCPrague 2027-01-02 10:00 reply_candidate views=345
 Bitwise’s European Bitcoin ETP raised its annual fee from 0.05% to 0.08% on New Year’s Day. On €10,000, that’s €8 a year instead of €5.  Is the annual fee what would make you switc
 https://x.com/BTCPrague/status/2139300682381644144
 
-@SimplyBitcoin 2027-01-02 09:46 reply_candidate views=2188
+@SimplyBitcoin 2027-01-02 09:46 reply_candidate views=2375
 They will use the cyberattacks as justification to get you to use a CBDC.
 https://x.com/SimplyBitcoin/status/2139297212580450627
 
-@derHelper 2027-01-02 08:57 reply_candidate views=405
+@derHelper 2027-01-02 08:57 reply_candidate views=430
 Eine Bank, ein Scheck und ein Briefumschlag aus Durchschlagpapier: So funktioniert eCash.  Fedimint-Entwickler Elsirion erklärt mir, wie du damit Bitcoin anonym versenden kannst: D
 https://x.com/derhelper/status/2139284906727678039
 
-@BTCPrague 2027-01-02 08:43 reply_candidate views=518
+@BTCPrague 2027-01-02 08:43 reply_candidate views=533
 Romania has finally put its financial watchdog in charge of licensing Bitcoin exchanges under MiCA. A Romanian firm can now seek a licence at home and use it to serve customers acr
 https://x.com/BTCPrague/status/2139281339203657849
 
-@pete_rizzo_ 2027-01-02 08:11 reply_candidate views=6452
+@pete_rizzo_ 2027-01-02 08:11 reply_candidate views=6912
 YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINI
 https://x.com/pete_rizzo_/status/2139273237490262209
 
-@relai_app 2027-01-02 08:08 reply_candidate views=1176
+@relai_app 2027-01-02 08:08 reply_candidate views=1333
 We don't need mass adoption.  We need mass education.  Bitcoin
 https://x.com/relai_app/status/2139272715865645317
 
-@SimplyBitcoin 2027-01-02 08:03 reply_candidate views=2936
+@SimplyBitcoin 2027-01-02 08:03 reply_candidate views=2962
 Me buying the sats you sold
 https://x.com/SimplyBitcoin/status/2139271305052487714
 
