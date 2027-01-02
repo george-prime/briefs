@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T06:00:05.772Z
+Updated: 2027-01-02T06:15:06.107Z
 
 Analysis
 Topic: Next few hours only. One Bitcoin cryptography note. Tesla-account posts on Cybercab registrations, a 2026 recap, a party, and Zoox.
@@ -17,30 +17,50 @@ Open questions: What did adam3us say after "128 bits", and is the translation fa
 
 Viral posts:
 Bitcoin viral originals since 2027-01-02, views at least 8000:
-None.
+@getAlby 2027-01-02 03:41 views=11629
+We are investigating a security incident in our infrastructure.  Attackers have gained access to some of our systems, and hosted Alby Hub instances are affected.  We have shut down our systems while we investigate.  We w
+https://x.com/getAlby/status/2139205525745320300
+
+@DocumentingBTC 2027-01-02 02:58 views=10834
+Visualization of 2026 on the Bitcoin blockchain
+https://x.com/DocumentingBTC/status/2139194520545755333
+
+@stacker_news 2027-01-02 01:00 views=8560
+PSA: Alby Hub nodes are being hacked and stolen from  by clr in ~bitcoin, ~lightning, ~security 9,453 sats and 59 comments so far  https://stacker.news/items/1640493
+https://x.com/stacker_news/status/2139164790211670128
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-02 01:10Z views=44803
+@SawyerMerritt 2027-01-02 01:10Z views=45552
 Time to cook 👨‍🍳 https://t.co/llgInUEjB8
 https://x.com/SawyerMerritt/status/2139167522700054992
 
-@Teslarati 2027-01-02 01:32Z views=24521
+@Teslarati 2027-01-02 01:32Z views=24986
 I am considering tinting the windshield of my Tesla Model Y PA law says 70% is the max on a windshield, with any darkness allowed on the top three inches. I would go closer to 50%. Does anyone have their Tesla windshield tinted? Any information on your experience with it is
 https://x.com/Teslarati/status/2139172851164881323
 
-@Teslarati 2027-01-02 00:20Z views=18133
+@Teslarati 2027-01-02 00:20Z views=18496
 Muralist Marlon Pruz has his newest piece started: https://t.co/dHCg1qpGEu
 https://x.com/Teslarati/status/2139154710406078551
 
-@Teslarati 2027-01-02 00:48Z views=11219
+@Teslarati 2027-01-02 00:48Z views=11464
 🚨 Tesla previously commissioned Pruz to hand-paint a Cybertruck during Art Basel 2026. It is on display in Tesla's showroom in the Miami Design District. Given the Pink and Blue he's using and the fact that he has done Miami-inspired murals for Tesla before, it's probably safe https://t.co/KUbhGqaIiq
 https://x.com/Teslarati/status/2139161795600253177
 
 Reply candidates since 2027-01-02 (0):
 None.
 
-Highlights since 2027-01-02, every original at 8000 views or more (0):
-None.
+Highlights since 2027-01-02, every original at 8000 views or more (3):
+@getAlby 2027-01-02 03:41 views=11629
+We are investigating a security incident in our infrastructure.  Attackers have gained access to some of our systems, and hosted Alby Hub instances are affected.  We have shut down
+https://x.com/getAlby/status/2139205525745320300
+
+@DocumentingBTC 2027-01-02 02:58 views=10834
+Visualization of 2026 on the Bitcoin blockchain
+https://x.com/DocumentingBTC/status/2139194520545755333
+
+@stacker_news 2027-01-02 01:00 views=8560
+PSA: Alby Hub nodes are being hacked and stolen from  by clr in ~bitcoin, ~lightning, ~security 9,453 sats and 59 comments so far  https://stacker.news/items/1640493
+https://x.com/stacker_news/status/2139164790211670128
 
 Breaking since 2027-01-02 (0):
 None.
