@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T13:15:06.239Z
+Updated: 2027-01-02T13:30:04.855Z
 
 Analysis
 Topic
@@ -26,15 +26,15 @@ Bitcoin viral originals since 2027-01-02, views at least 8000:
 We are investigating a security incident in our infrastructure.  Attackers have gained access to some of our systems, and hosted Alby Hub instances are affected.  We have shut down our systems while we investigate.  We w
 https://x.com/getAlby/status/2139205525745320300
 
+@getAlby 2027-01-02 10:35 views=10895
+Update: The whole team is still investigating the extent of the attack and exactly what was affected. We will contact affected users directly.  Some Alby Cloud users are affected and, painfully, funds have been drained. 
+https://x.com/getAlby/status/2139309567246848318
+
 @DocumentingBTC 2027-01-02 02:58 views=10834
 Visualization of 2026 on the Bitcoin blockchain
 https://x.com/DocumentingBTC/status/2139194520545755333
 
-@getAlby 2027-01-02 10:35 views=10007
-Update: The whole team is still investigating the extent of the attack and exactly what was affected. We will contact affected users directly.  Some Alby Cloud users are affected and, painfully, funds have been drained. 
-https://x.com/getAlby/status/2139309567246848318
-
-@pete_rizzo_ 2027-01-02 08:11 views=8635
+@pete_rizzo_ 2027-01-02 08:11 views=8826
 YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINISHING BY THE DAY 🔥
 https://x.com/pete_rizzo_/status/2139273237490262209
 
@@ -43,61 +43,61 @@ PSA: Alby Hub nodes are being hacked and stolen from  by clr in ~bitcoin, ~light
 https://x.com/stacker_news/status/2139164790211670128
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-02 06:26Z views=195771
+@SawyerMerritt 2027-01-02 06:26Z views=207373
 I just made a quick Cybercab game from scratch with Grok 5 where you can drive around downtown Austin. Grok 5 is the best model I've ever used for game creation. This was made with a single prompt. It has dynamic weather, pedestrians walking, destinations, self-driving, https://t.co/RheKw5qKlP
 https://x.com/SawyerMerritt/status/2139246857159077971
 
-@SawyerMerritt 2027-01-02 01:10Z views=56362
+@SawyerMerritt 2027-01-02 01:10Z views=56767
 Time to cook 👨‍🍳 https://t.co/llgInUEjB8
 https://x.com/SawyerMerritt/status/2139167522700054992
 
 Reply candidates since 2027-01-02 (10):
-@BTCPrague 2027-01-02 12:30 reply_candidate views=302
+@BTCPrague 2027-01-02 12:30 reply_candidate views=339
 US brokers can now withhold 24% of the proceeds from certain Bitcoin sales if they don’t have the required taxpayer ID. That’s money held back, not a new tax rate on Bitcoin gains.
 https://x.com/BTCPrague/status/2139338420308848810
 
-@SimplyBitcoin 2027-01-02 12:00 reply_candidate views=2672
+@SimplyBitcoin 2027-01-02 12:00 reply_candidate views=2959
 Bitcoin Mining Heats A $50 Million Solar-Covered Swiss Villa  @Braiins @KristianCsep
 https://x.com/SimplyBitcoin/status/2139330880074379454
 
-@getAlby 2027-01-02 10:35 reply_candidate views=10135
+@getAlby 2027-01-02 10:35 reply_candidate views=10895
 Update: The whole team is still investigating the extent of the attack and exactly what was affected. We will contact affected users directly.  Some Alby Cloud users are affected a
 https://x.com/getAlby/status/2139309567246848318
 
-@BTCPrague 2027-01-02 10:00 reply_candidate views=453
+@BTCPrague 2027-01-02 10:00 reply_candidate views=466
 Bitwise’s European Bitcoin ETP raised its annual fee from 0.05% to 0.08% on New Year’s Day. On €10,000, that’s €8 a year instead of €5.  Is the annual fee what would make you switc
 https://x.com/BTCPrague/status/2139300682381644144
 
-@SimplyBitcoin 2027-01-02 09:46 reply_candidate views=3386
+@SimplyBitcoin 2027-01-02 09:46 reply_candidate views=3557
 They will use the cyberattacks as justification to get you to use a CBDC.
 https://x.com/SimplyBitcoin/status/2139297212580450627
 
-@derHelper 2027-01-02 08:57 reply_candidate views=658
+@derHelper 2027-01-02 08:57 reply_candidate views=666
 Eine Bank, ein Scheck und ein Briefumschlag aus Durchschlagpapier: So funktioniert eCash.  Fedimint-Entwickler Elsirion erklärt mir, wie du damit Bitcoin anonym versenden kannst: D
 https://x.com/derhelper/status/2139284906727678039
 
-@BTCPrague 2027-01-02 08:43 reply_candidate views=610
+@BTCPrague 2027-01-02 08:43 reply_candidate views=614
 Romania has finally put its financial watchdog in charge of licensing Bitcoin exchanges under MiCA. A Romanian firm can now seek a licence at home and use it to serve customers acr
 https://x.com/BTCPrague/status/2139281339203657849
 
-@pete_rizzo_ 2027-01-02 08:11 reply_candidate views=8635
+@pete_rizzo_ 2027-01-02 08:11 reply_candidate views=8826
 YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINI
 https://x.com/pete_rizzo_/status/2139273237490262209
 
-@relai_app 2027-01-02 08:08 reply_candidate views=2472
+@relai_app 2027-01-02 08:08 reply_candidate views=2559
 We don't need mass adoption.  We need mass education.  Bitcoin
 https://x.com/relai_app/status/2139272715865645317
 
-@SimplyBitcoin 2027-01-02 08:03 reply_candidate views=3598
+@SimplyBitcoin 2027-01-02 08:03 reply_candidate views=3667
 Me buying the sats you sold
 https://x.com/SimplyBitcoin/status/2139271305052487714
 
 Highlights since 2027-01-02, every original at 8000 views or more (5):
-@getAlby 2027-01-02 10:35 views=10135
+@getAlby 2027-01-02 10:35 views=10895
 Update: The whole team is still investigating the extent of the attack and exactly what was affected. We will contact affected users directly.  Some Alby Cloud users are affected a
 https://x.com/getAlby/status/2139309567246848318
 
-@pete_rizzo_ 2027-01-02 08:11 views=8635
+@pete_rizzo_ 2027-01-02 08:11 views=8826
 YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINI
 https://x.com/pete_rizzo_/status/2139273237490262209
 
