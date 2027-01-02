@@ -1,7 +1,7 @@
 Day Brief
 Window start: 2027-01-02 Europe/Zurich
 Horizon: Short term. What matters in the next hours.
-Updated: 2027-01-02T09:15:06.356Z
+Updated: 2027-01-02T09:30:06.867Z
 
 Analysis
 Topic
@@ -35,32 +35,40 @@ PSA: Alby Hub nodes are being hacked and stolen from  by clr in ~bitcoin, ~light
 https://x.com/stacker_news/status/2139164790211670128
 
 Tesla watched accounts, originals since then. Views at least 8000, or views unknown:
-@SawyerMerritt 2027-01-02 06:26Z views=54815
+@SawyerMerritt 2027-01-02 06:26Z views=57262
 I just made a quick Cybercab game from scratch with Grok 5 where you can drive around downtown Austin. Grok 5 is the best model I've ever used for game creation. This was made with a single prompt. It has dynamic weather, pedestrians walking, destinations, self-driving, https://t.co/RheKw5qKlP
 https://x.com/SawyerMerritt/status/2139246857159077971
 
-@SawyerMerritt 2027-01-02 01:10Z views=51231
+@SawyerMerritt 2027-01-02 01:10Z views=51552
 Time to cook 👨‍🍳 https://t.co/llgInUEjB8
 https://x.com/SawyerMerritt/status/2139167522700054992
 
-@Teslarati 2027-01-02 01:32Z views=27314
+@Teslarati 2027-01-02 01:32Z views=27441
 I am considering tinting the windshield of my Tesla Model Y PA law says 70% is the max on a windshield, with any darkness allowed on the top three inches. I would go closer to 50%. Does anyone have their Tesla windshield tinted? Any information on your experience with it is
 https://x.com/Teslarati/status/2139172851164881323
 
-@Teslarati 2027-01-02 00:20Z views=21836
+@Teslarati 2027-01-02 00:20Z views=22100
 Muralist Marlon Pruz has his newest piece started: https://t.co/dHCg1qpGEu
 https://x.com/Teslarati/status/2139154710406078551
 
-@Teslarati 2027-01-02 00:48Z views=13588
+@Teslarati 2027-01-02 00:48Z views=13723
 🚨 Tesla previously commissioned Pruz to hand-paint a Cybertruck during Art Basel 2026. It is on display in Tesla's showroom in the Miami Design District. Given the Pink and Blue he's using and the fact that he has done Miami-inspired murals for Tesla before, it's probably safe https://t.co/KUbhGqaIiq
 https://x.com/Teslarati/status/2139161795600253177
 
-Reply candidates since 2027-01-02 (2):
-@relai_app 2027-01-02 08:08 reply_candidate views=628
+Reply candidates since 2027-01-02 (4):
+@BTCPrague 2027-01-02 08:43 reply_candidate views=355
+Romania has finally put its financial watchdog in charge of licensing Bitcoin exchanges under MiCA. A Romanian firm can now seek a licence at home and use it to serve customers acr
+https://x.com/BTCPrague/status/2139281339203657849
+
+@pete_rizzo_ 2027-01-02 08:11 reply_candidate views=4565
+YALE AND NYU CRYPTOGRAPHERS OFFICIALLY SEND A QUANTUM-SAFE #BITCOIN TRANSACTION ON MAINNET  NO SOFT FORK NEEDED  SIGNS IN UNDER 20 SECONDS ON A LAPTOP  THE QUANTUM THREAT IS DIMINI
+https://x.com/pete_rizzo_/status/2139273237490262209
+
+@relai_app 2027-01-02 08:08 reply_candidate views=692
 We don't need mass adoption.  We need mass education.  Bitcoin
 https://x.com/relai_app/status/2139272715865645317
 
-@SimplyBitcoin 2027-01-02 08:03 reply_candidate views=2157
+@SimplyBitcoin 2027-01-02 08:03 reply_candidate views=2287
 Me buying the sats you sold
 https://x.com/SimplyBitcoin/status/2139271305052487714
 
